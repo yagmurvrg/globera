@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portföy | GLOBERA</title>
+
+    <meta name="description"
+          content="GLOBERA portföyü. İhracat, uluslararası pazar, lojistik, dijital ticaret ve dış ticaret alanlarındaki çözüm yaklaşımımız.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================================
+           GLOBERA - PORTFÖY
+        ===================================================== */
+
+        .portfolio-page {
+            background: #ffffff;
+            color: #101828;
+        }
+
+        .portfolio-container {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .portfolio-hero {
+            position: relative;
+            min-height: 580px;
+
+            display: flex;
+            align-items: center;
+
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at 82% 28%,
+                    rgba(139, 23, 53, 0.30),
+                    transparent 32%
+                ),
+                linear-gradient(
+                    120deg,
+                    #050c16 0%,
+                    #091525 55%,
+                    #111d30 100%
+                );
+        }
+
+        .portfolio-hero::before {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(3, 8, 15, 0.97) 0%,
+                    rgba(3, 8, 15, 0.82) 45%,
+                    rgba(3, 8, 15, 0.20) 100%
+                );
+        }
+
+        .portfolio-hero::after {
+            content: "";
+
+            position: absolute;
+
+            width: 560px;
+            height: 560px;
+
+            right: -180px;
+            top: -150px;
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 80px rgba(255,255,255,0.015),
+                0 0 0 160px rgba(255,255,255,0.008);
+        }
+
+        .portfolio-hero-content {
+            position: relative;
+            z-index: 2;
+
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 100px 0;
+        }
+
+        .portfolio-kicker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            color: #d7a3b0;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            margin-bottom: 24px;
+        }
+
+        .portfolio-kicker::before {
+            content: "";
+
+            width: 42px;
+            height: 1px;
+
+            background: #8b1735;
+        }
+
+        .portfolio-hero h1 {
+            max-width: 880px;
+
+            margin: 0 0 25px;
+
+            color: #ffffff;
+
+            font-size: clamp(46px, 6vw, 82px);
+
+            line-height: 0.98;
+
+            letter-spacing: -3px;
+        }
+
+        .portfolio-hero h1 span {
+            color: #b3284b;
+        }
+
+        .portfolio-hero-description {
+            max-width: 680px;
+
+            margin: 0;
+
+            color: rgba(255,255,255,0.68);
+
+            font-size: 18px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           INTRO
+        ===================================================== */
+
+        .portfolio-intro {
+            padding: 110px 0;
+
+            background: #ffffff;
+        }
+
+        .portfolio-intro-grid {
+            display: grid;
+
+            grid-template-columns: 0.75fr 1.4fr;
+
+            gap: 90px;
+        }
+
+        .portfolio-label {
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 2.5px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 18px;
+        }
+
+        .portfolio-intro h2 {
+            margin: 0;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 55px);
+
+            line-height: 1.08;
+
+            letter-spacing: -2px;
+        }
+
+        .portfolio-intro h2 span {
+            color: #8b1735;
+        }
+
+        .portfolio-intro-text {
+            margin: 0 0 22px;
+
+            color: #667085;
+
+            font-size: 17px;
+
+            line-height: 1.9;
+        }
+
+        .portfolio-intro-text:last-child {
+            margin-bottom: 0;
+        }
+
+
+        /* =====================================================
+           PORTFOLIO AREAS
+        ===================================================== */
+
+        .portfolio-areas {
+            padding: 115px 0;
+
+            background: #f7f8fa;
+
+            border-top: 1px solid #eaecf0;
+            border-bottom: 1px solid #eaecf0;
+        }
+
+        .portfolio-heading {
+            max-width: 720px;
+
+            margin-bottom: 55px;
+        }
+
+        .portfolio-heading h2 {
+            margin: 0 0 17px;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 52px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .portfolio-heading p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 16px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           FEATURE GRID
+        ===================================================== */
+
+        .portfolio-grid {
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 20px;
+        }
+
+        .portfolio-card {
+            position: relative;
+
+            min-height: 370px;
+
+            padding: 38px;
+
+            overflow: hidden;
+
+            background: #ffffff;
+
+            border: 1px solid #e2e6eb;
+
+            transition: 0.35s ease;
+        }
+
+        .portfolio-card::after {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: 0;
+
+            width: 100%;
+            height: 3px;
+
+            background: #8b1735;
+
+            transform: scaleX(0);
+
+            transform-origin: left;
+
+            transition: 0.35s ease;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-7px);
+
+            border-color: #cdd3da;
+
+            box-shadow:
+                0 25px 55px rgba(16,24,40,0.08);
+        }
+
+        .portfolio-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .portfolio-card-number {
+            color: #b7bec8;
+
+            font-size: 13px;
+            font-weight: 800;
+
+            letter-spacing: 1px;
+
+            margin-bottom: 70px;
+        }
+
+        .portfolio-card-category {
+            display: block;
+
+            color: #8b1735;
+
+            font-size: 11px;
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 12px;
+        }
+
+        .portfolio-card h3 {
+            margin: 0 0 16px;
+
+            color: #101828;
+
+            font-size: 27px;
+
+            line-height: 1.15;
+
+            letter-spacing: -0.5px;
+        }
+
+        .portfolio-card p {
+            max-width: 520px;
+
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 14px;
+
+            line-height: 1.8;
+        }
+
+        .portfolio-card-arrow {
+            position: absolute;
+
+            right: 32px;
+            bottom: 30px;
+
+            width: 44px;
+            height: 44px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border: 1px solid #dfe3e8;
+
+            color: #8b1735;
+
+            transition: 0.3s ease;
+        }
+
+        .portfolio-card:hover .portfolio-card-arrow {
+            background: #8b1735;
+
+            color: #ffffff;
+
+            border-color: #8b1735;
+
+            transform: translateX(5px);
+        }
+
+
+        /* =====================================================
+           PROCESS
+        ===================================================== */
+
+        .portfolio-process {
+            padding: 115px 0;
+
+            background: #ffffff;
+        }
+
+        .portfolio-process-heading {
+            max-width: 700px;
+
+            margin-bottom: 60px;
+        }
+
+        .portfolio-process-heading h2 {
+            margin: 0 0 17px;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 52px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .portfolio-process-heading p {
+            margin: 0;
+
+            color: #667085;
+
+            line-height: 1.8;
+        }
+
+        .portfolio-process-list {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            border-top: 1px solid #dfe3e8;
+            border-bottom: 1px solid #dfe3e8;
+        }
+
+        .portfolio-process-item {
+            padding: 38px 28px;
+
+            border-right: 1px solid #dfe3e8;
+        }
+
+        .portfolio-process-item:first-child {
+            padding-left: 0;
+        }
+
+        .portfolio-process-item:last-child {
+            border-right: none;
+        }
+
+        .process-number {
+            display: block;
+
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+
+            margin-bottom: 42px;
+        }
+
+        .portfolio-process-item h3 {
+            margin: 0 0 13px;
+
+            color: #101828;
+
+            font-size: 20px;
+        }
+
+        .portfolio-process-item p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           GLOBAL IMPACT
+        ===================================================== */
+
+        .portfolio-impact {
+            padding: 105px 0;
+
+            background: #07111f;
+
+            color: #ffffff;
+        }
+
+        .portfolio-impact-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 90px;
+
+            align-items: center;
+        }
+
+        .portfolio-impact-label {
+            color: #d7a3b0;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 2.5px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 20px;
+        }
+
+        .portfolio-impact h2 {
+            margin: 0 0 20px;
+
+            color: #ffffff;
+
+            font-size: clamp(35px, 4vw, 55px);
+
+            line-height: 1.08;
+
+            letter-spacing: -2px;
+        }
+
+        .portfolio-impact h2 span {
+            color: #b3284b;
+        }
+
+        .portfolio-impact-text {
+            max-width: 560px;
+
+            margin: 0;
+
+            color: rgba(255,255,255,0.62);
+
+            font-size: 16px;
+
+            line-height: 1.85;
+        }
+
+        .impact-boxes {
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 14px;
+        }
+
+        .impact-box {
+            min-height: 155px;
+
+            padding: 28px;
+
+            border: 1px solid rgba(255,255,255,0.12);
+
+            background: rgba(255,255,255,0.035);
+        }
+
+        .impact-box strong {
+            display: block;
+
+            margin-bottom: 12px;
+
+            color: #ffffff;
+
+            font-size: 30px;
+        }
+
+        .impact-box span {
+            color: rgba(255,255,255,0.55);
+
+            font-size: 13px;
+
+            line-height: 1.5;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .portfolio-cta {
+            padding: 90px 0;
+
+            background: #ffffff;
+        }
+
+        .portfolio-cta-box {
+            position: relative;
+
+            overflow: hidden;
+
+            padding: 65px 70px;
+
+            background:
+                linear-gradient(
+                    115deg,
+                    #07111f,
+                    #101c2e
+                );
+        }
+
+        .portfolio-cta-box::after {
+            content: "";
+
+            position: absolute;
+
+            width: 380px;
+            height: 380px;
+
+            right: -150px;
+            top: -180px;
+
+            border-radius: 50%;
+
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .portfolio-cta-box h2 {
+            position: relative;
+            z-index: 2;
+
+            max-width: 720px;
+
+            margin: 0 0 18px;
+
+            color: #ffffff;
+
+            font-size: clamp(32px, 4vw, 50px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .portfolio-cta-box p {
+            position: relative;
+            z-index: 2;
+
+            max-width: 620px;
+
+            margin: 0 0 30px;
+
+            color: rgba(255,255,255,0.65);
+
+            line-height: 1.8;
+        }
+
+        .portfolio-cta-button {
+            position: relative;
+            z-index: 2;
+
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            padding: 15px 25px;
+
+            background: #8b1735;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .portfolio-cta-button:hover {
+            background: #a92143;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .portfolio-footer {
+            padding: 38px 0;
+
+            background: #050b13;
+
+            color: rgba(255,255,255,0.55);
+        }
+
+        .portfolio-footer-inner {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 25px;
+        }
+
+        .portfolio-footer-logo {
+            color: #ffffff;
+
+            font-size: 20px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+        }
+
+        .portfolio-footer-links {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 22px;
+        }
+
+        .portfolio-footer-links a {
+            color: rgba(255,255,255,0.55);
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            transition: 0.25s ease;
+        }
+
+        .portfolio-footer-links a:hover {
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 900px) {
+
+            .portfolio-intro-grid {
+                grid-template-columns: 1fr;
+
+                gap: 40px;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-process-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .portfolio-process-item:nth-child(2) {
+                border-right: none;
+            }
+
+            .portfolio-process-item:nth-child(3),
+            .portfolio-process-item:nth-child(4) {
+                border-top: 1px solid #dfe3e8;
+            }
+
+            .portfolio-impact-grid {
+                grid-template-columns: 1fr;
+
+                gap: 50px;
+            }
+
+            .portfolio-footer-inner {
+                flex-direction: column;
+
+                align-items: flex-start;
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .portfolio-hero {
+                min-height: 520px;
+            }
+
+            .portfolio-hero-content {
+                padding: 80px 0;
+            }
+
+            .portfolio-hero h1 {
+                font-size: 48px;
+
+                letter-spacing: -2px;
+            }
+
+            .portfolio-hero-description {
+                font-size: 16px;
+            }
+
+            .portfolio-intro,
+            .portfolio-areas,
+            .portfolio-process,
+            .portfolio-impact {
+                padding: 80px 0;
+            }
+
+            .portfolio-card {
+                min-height: 330px;
+
+                padding: 30px;
+            }
+
+            .portfolio-card-number {
+                margin-bottom: 55px;
+            }
+
+            .portfolio-process-list {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-process-item,
+            .portfolio-process-item:first-child,
+            .portfolio-process-item:nth-child(2),
+            .portfolio-process-item:nth-child(3) {
+                padding: 30px 0;
+
+                border-right: none;
+
+                border-bottom: 1px solid #dfe3e8;
+
+                border-top: none;
+            }
+
+            .portfolio-process-item:last-child {
+                border-bottom: none;
+            }
+
+            .impact-boxes {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-cta-box {
+                padding: 45px 30px;
+            }
+
+            .portfolio-footer-links {
+                gap: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body class="portfolio-page">
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/globeralogo.png" alt="GLOBERA">
+            </a>
+<nav class="nav" id="nav">
+
+    <a href="index.html">
+        Anasayfa
+    </a>
+
+    <a href="hakkimizda.html">
+        Hakkımızda
+    </a>
+
+    <a href="hizmetler.html">
+        Hizmetler
+    </a>
+
+    <a href="referanslar.html">
+        Referanslar
+    </a>
+
+    <a href="kurucu.html">
+        Kurucu
+    </a>
+
+    <a href="portfolio.html" class="active">
+        Portföy
+    </a>
+
+    <a href="yorumlar.html">
+        Yorumlar
+    </a>
+
+    <a href="sss.html">
+        SSS
+    </a>
+
+    <a href="iletisim.html">
+        İletişim
+    </a>
+
+    <a href="teklif-al.html" class="nav-button">
+        Teklif Al
+    </a>
+
+</nav>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Menüyü Aç">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ===================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================= -->
+
+        <section class="portfolio-hero">
+
+            <div class="portfolio-hero-content">
+
+                <div class="portfolio-kicker">
+                    GLOBERA / PORTFÖY
+                </div>
+
+                <h1>
+                    Fikirden
+                    <span>global pazara.</span>
+                </h1>
+
+                <p class="portfolio-hero-description">
+                    GLOBERA'nın uzmanlık alanlarını, çözüm yaklaşımını
+                    ve işletmeler için oluşturduğu stratejik değer
+                    alanlarını keşfedin.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INTRO
+        ================================================= -->
+
+        <section class="portfolio-intro">
+
+            <div class="portfolio-container">
+
+                <div class="portfolio-intro-grid">
+
+                    <div>
+
+                        <div class="portfolio-label">
+                            Portföyümüz
+                        </div>
+
+                        <h2>
+                            Global büyüme için
+                            <span>doğru yapı.</span>
+                        </h2>
+
+                    </div>
+
+                    <div>
+
+                        <p class="portfolio-intro-text">
+                            GLOBERA'nın portföyü yalnızca sunduğu
+                            hizmetlerden oluşmaz. Her hizmet,
+                            işletmenin uluslararası büyüme yolculuğunun
+                            belirli bir aşamasına değer katacak şekilde
+                            tasarlanmıştır.
+                        </p>
+
+                        <p class="portfolio-intro-text">
+                            Pazar araştırmasından ihracat operasyonuna,
+                            lojistikten dijital ticarete kadar farklı
+                            alanları bir bütün olarak ele alıyor ve
+                            işletmelerin ihtiyaçlarına göre stratejik
+                            çözümler oluşturuyoruz.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             PORTFOLIO AREAS
+        ================================================= -->
+
+        <section class="portfolio-areas">
+
+            <div class="portfolio-container">
+
+                <div class="portfolio-heading">
+
+                    <div class="portfolio-label">
+                        Uzmanlık Alanlarımız
+                    </div>
+
+                    <h2>
+                        İşletmenizin global
+                        yolculuğunun her aşamasında.
+                    </h2>
+
+                    <p>
+                        Farklı ihtiyaçları tek bir stratejik bakış
+                        altında birleştirerek uçtan uca dış ticaret
+                        çözümleri sunuyoruz.
+                    </p>
+
+                </div>
+
+
+                <div class="portfolio-grid">
+
+
+                    <!-- 01 -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-card-number">
+                            01 / 04
+                        </div>
+
+                        <span class="portfolio-card-category">
+                            İHRACAT & DIŞ TİCARET
+                        </span>
+
+                        <h3>
+                            İhracat Stratejisi
+                            ve Süreç Yönetimi
+                        </h3>
+
+                        <p>
+                            İşletmelerin ihracata hazırlanması,
+                            dış ticaret süreçlerinin planlanması
+                            ve sürdürülebilir bir ihracat altyapısı
+                            oluşturulması.
+                        </p>
+
+                        <div class="portfolio-card-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                    <!-- 02 -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-card-number">
+                            02 / 04
+                        </div>
+
+                        <span class="portfolio-card-category">
+                            PAZAR & STRATEJİ
+                        </span>
+
+                        <h3>
+                            Uluslararası Pazar
+                            Araştırması
+                        </h3>
+
+                        <p>
+                            Hedef pazarların analiz edilmesi,
+                            rakiplerin incelenmesi ve işletme için
+                            doğru pazar fırsatlarının belirlenmesi.
+                        </p>
+
+                        <div class="portfolio-card-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                    <!-- 03 -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-card-number">
+                            03 / 04
+                        </div>
+
+                        <span class="portfolio-card-category">
+                            LOJİSTİK & OPERASYON
+                        </span>
+
+                        <h3>
+                            Lojistik ve Operasyon
+                            Planlaması
+                        </h3>
+
+                        <p>
+                            Uluslararası ticaret operasyonlarının,
+                            lojistik rotaların ve operasyonel
+                            evrak süreçlerinin daha verimli
+                            yönetilmesine yönelik çözümler.
+                        </p>
+
+                        <div class="portfolio-card-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                    <!-- 04 -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-card-number">
+                            04 / 04
+                        </div>
+
+                        <span class="portfolio-card-category">
+                            DİJİTAL TİCARET
+                        </span>
+
+                        <h3>
+                            E-İhracat ve
+                            Dijital Pazarlama
+                        </h3>
+
+                        <p>
+                            Dijital kanallar üzerinden uluslararası
+                            müşterilere ulaşmak, marka görünürlüğünü
+                            artırmak ve e-ihracat potansiyelini
+                            geliştirmek.
+                        </p>
+
+                        <div class="portfolio-card-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             PROCESS
+        ================================================= -->
+
+        <section class="portfolio-process">
+
+            <div class="portfolio-container">
+
+                <div class="portfolio-process-heading">
+
+                    <div class="portfolio-label">
+                        Çalışma Modelimiz
+                    </div>
+
+                    <h2>
+                        Stratejiden
+                        <strong>sonuca.</strong>
+                    </h2>
+
+                    <p>
+                        GLOBERA projelerinde her aşama birbirini
+                        tamamlayan sistematik bir süreç içerisinde
+                        ilerler.
+                    </p>
+
+                </div>
+
+
+                <div class="portfolio-process-list">
+
+
+                    <article class="portfolio-process-item">
+
+                        <span class="process-number">
+                            01 / KEŞİF
+                        </span>
+
+                        <h3>
+                            İhtiyacı Anlıyoruz
+                        </h3>
+
+                        <p>
+                            İşletmenin mevcut durumunu, ürünlerini,
+                            hedeflerini ve ihtiyaçlarını analiz ediyoruz.
+                        </p>
+
+                    </article>
+
+
+                    <article class="portfolio-process-item">
+
+                        <span class="process-number">
+                            02 / ANALİZ
+                        </span>
+
+                        <h3>
+                            Pazarı İnceliyoruz
+                        </h3>
+
+                        <p>
+                            Hedef pazar, rakipler, maliyetler ve
+                            fırsatlar üzerinden kapsamlı analiz
+                            gerçekleştiriyoruz.
+                        </p>
+
+                    </article>
+
+
+                    <article class="portfolio-process-item">
+
+                        <span class="process-number">
+                            03 / STRATEJİ
+                        </span>
+
+                        <h3>
+                            Yol Haritası Oluşturuyoruz
+                        </h3>
+
+                        <p>
+                            İşletmeye özel uygulanabilir bir
+                            uluslararası büyüme stratejisi
+                            geliştiriyoruz.
+                        </p>
+
+                    </article>
+
+
+                    <article class="portfolio-process-item">
+
+                        <span class="process-number">
+                            04 / UYGULAMA
+                        </span>
+
+                        <h3>
+                            Sonuç Odaklı İlerliyoruz
+                        </h3>
+
+                        <p>
+                            Belirlenen stratejiyi uyguluyor,
+                            süreçleri takip ediyor ve gelişimi
+                            ölçüyoruz.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             IMPACT
+        ================================================= -->
+
+        <section class="portfolio-impact">
+
+            <div class="portfolio-container">
+
+                <div class="portfolio-impact-grid">
+
+                    <div>
+
+                        <div class="portfolio-impact-label">
+                            GLOBERA FARKI
+                        </div>
+
+                        <h2>
+                            Yerel gücü
+                            <span>global değere</span>
+                            dönüştürüyoruz.
+                        </h2>
+
+                        <p class="portfolio-impact-text">
+                            İşletmelerin sahip olduğu ürün, bilgi,
+                            üretim gücü ve potansiyeli uluslararası
+                            pazarlardaki fırsatlarla buluşturuyoruz.
+                            Hedefimiz yalnızca ihracat yapmak değil,
+                            sürdürülebilir bir global büyüme sistemi
+                            oluşturmaktır.
+                        </p>
+
+                    </div>
+
+
+                    <div class="impact-boxes">
+
+                        <div class="impact-box">
+
+                            <strong>
+                                16+
+                            </strong>
+
+                            <span>
+                                Dış ticaret ve ihracat hizmeti
+                            </span>
+
+                        </div>
+
+
+                        <div class="impact-box">
+
+                            <strong>
+                                360°
+                            </strong>
+
+                            <span>
+                                Uçtan uca danışmanlık yaklaşımı
+                            </span>
+
+                        </div>
+
+
+                        <div class="impact-box">
+
+                            <strong>
+                                1:1
+                            </strong>
+
+                            <span>
+                                İşletmeye özel strateji
+                            </span>
+
+                        </div>
+
+
+                        <div class="impact-box">
+
+                            <strong>
+                                GLOBAL
+                            </strong>
+
+                            <span>
+                                Uluslararası pazar odaklı bakış
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================= -->
+
+        <section class="portfolio-cta">
+
+            <div class="portfolio-container">
+
+                <div class="portfolio-cta-box">
+
+                    <h2>
+                        İşletmenizin global
+                        potansiyelini birlikte keşfedelim.
+                    </h2>
+
+                    <p>
+                        Hedeflerinizi değerlendirelim, mevcut
+                        durumunuzu analiz edelim ve size özel
+                        bir uluslararası büyüme yol haritası
+                        oluşturalım.
+                    </p>
+
+                    <a
+                        href="teklif-al.html"
+                        class="portfolio-cta-button">
+
+                        Teklif Al →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="portfolio-footer">
+
+        <div class="portfolio-footer-inner">
+
+            <div class="portfolio-footer-logo">
+                GLOBERA
+            </div>
+
+            <div class="portfolio-footer-links">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         MOBILE MENU
+    ===================================================== -->
+
+    <script>
+
+        const menuButton =
+            document.getElementById("menuButton");
+
+        const nav =
+            document.getElementById("nav");
+
+
+        if (menuButton && nav) {
+
+            menuButton.addEventListener(
+                "click",
+                function () {
+
+                    nav.classList.toggle("active");
+
+                }
+            );
+
+
+            document
+                .querySelectorAll(".nav a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            nav.classList.remove("active");
+
+                        }
+                    );
+
+                });
+
+
+            document.addEventListener(
+                "click",
+                function (event) {
+
+                    if (
+                        nav.classList.contains("active") &&
+                        !nav.contains(event.target) &&
+                        !menuButton.contains(event.target)
+                    ) {
+
+                        nav.classList.remove("active");
+
+                    }
+
+                }
+            );
+
+        }
+
+    </script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>

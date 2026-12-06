@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hizmet Sepeti | GLOBERA</title>
+
+    <meta
+        name="description"
+        content="GLOBERA hizmet sepetiniz. Seçtiğiniz dış ticaret ve ihracat danışmanlığı hizmetlerini inceleyin ve teklif talebi oluşturun."
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =========================================================
+           GLOBERA - SEPET SAYFASI
+           ========================================================= */
+
+        body.cart-page {
+            background: #f8fafc;
+            color: #111827;
+            padding-top: 82px !important;
+        }
+
+
+        /* =========================================================
+           HERO
+           ========================================================= */
+
+        .cart-page .cart-hero {
+            background:
+                linear-gradient(
+                    135deg,
+                    #f8fafc 0%,
+                    #ffffff 55%,
+                    #f7f1f3 100%
+                );
+
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .cart-page .cart-hero-inner {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: 75px 0 65px;
+        }
+
+        .cart-page .cart-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+
+            margin-bottom: 18px;
+            padding: 8px 13px;
+
+            border: 1px solid rgba(125, 31, 50, 0.16);
+            border-radius: 999px;
+
+            background: rgba(125, 31, 50, 0.05);
+
+            color: #7d1f32;
+
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+        }
+
+        .cart-page .cart-label::before {
+            content: "";
+
+            width: 7px;
+            height: 7px;
+
+            border-radius: 50%;
+
+            background: #7d1f32;
+        }
+
+        .cart-page .cart-hero h1 {
+            margin: 0 0 15px;
+
+            color: #111827;
+
+            font-size: clamp(40px, 5vw, 60px);
+            line-height: 1.05;
+            letter-spacing: -2px;
+        }
+
+        .cart-page .cart-hero h1 span {
+            color: #7d1f32;
+        }
+
+        .cart-page .cart-hero p {
+            max-width: 700px;
+
+            margin: 0;
+
+            color: #64748b;
+
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+
+        /* =========================================================
+           MAIN
+           ========================================================= */
+
+        .cart-page .cart-main {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 60px 0 90px;
+        }
+
+
+        /* =========================================================
+           CART LAYOUT
+           ========================================================= */
+
+        .cart-page .cart-layout {
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1fr)
+                350px;
+
+            gap: 28px;
+
+            align-items: start;
+        }
+
+
+        /* =========================================================
+           CART ITEMS
+           ========================================================= */
+
+        .cart-page .cart-items-box {
+            background: #ffffff;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 18px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 8px 30px rgba(15, 23, 42, 0.05);
+        }
+
+        .cart-page .cart-box-header {
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 20px;
+
+            padding: 23px 25px;
+
+            border-bottom: 1px solid #edf0f3;
+        }
+
+        .cart-page .cart-box-header h2 {
+            margin: 0;
+
+            color: #111827;
+
+            font-size: 20px;
+        }
+
+        .cart-page .cart-box-header span {
+            color: #94a3b8;
+
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+
+        /* =========================================================
+           ITEM
+           ========================================================= */
+
+        .cart-page .cart-item {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 20px;
+
+            padding: 24px 25px;
+
+            border-bottom: 1px solid #edf0f3;
+        }
+
+        .cart-page .cart-item:last-child {
+            border-bottom: 0;
+        }
+
+        .cart-page .cart-item-info {
+            min-width: 0;
+        }
+
+        .cart-page .cart-item-category {
+            display: inline-block;
+
+            margin-bottom: 7px;
+
+            color: #7d1f32;
+
+            font-size: 10px;
+            font-weight: 800;
+
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .cart-page .cart-item-name {
+            margin: 0 0 7px;
+
+            color: #111827;
+
+            font-size: 17px;
+            font-weight: 800;
+
+            line-height: 1.35;
+        }
+
+        .cart-page .cart-item-description {
+            margin: 0;
+
+            color: #64748b;
+
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .cart-page .cart-item-right {
+            display: flex;
+
+            align-items: center;
+
+            gap: 20px;
+
+            flex-shrink: 0;
+        }
+
+        .cart-page .cart-item-price {
+            color: #111827;
+
+            font-size: 17px;
+            font-weight: 800;
+
+            white-space: nowrap;
+        }
+
+        .cart-page .cart-item-price small {
+            display: block;
+
+            margin-top: 3px;
+
+            color: #94a3b8;
+
+            font-size: 10px;
+            font-weight: 600;
+
+            text-align: right;
+        }
+
+        .cart-page .remove-item {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            width: 35px;
+            height: 35px;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+
+            background: #ffffff;
+
+            color: #64748b;
+
+            font-size: 15px;
+
+            cursor: pointer;
+
+            transition: all 0.2s ease;
+        }
+
+        .cart-page .remove-item:hover {
+            border-color: #ef4444;
+
+            background: #fef2f2;
+
+            color: #dc2626;
+        }
+
+
+        /* =========================================================
+           EMPTY CART
+           ========================================================= */
+
+        .cart-page .empty-cart {
+            display: none;
+
+            padding: 70px 30px;
+
+            text-align: center;
+        }
+
+        .cart-page .empty-cart.show {
+            display: block;
+        }
+
+        .cart-page .empty-icon {
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            width: 70px;
+            height: 70px;
+
+            margin: 0 auto 20px;
+
+            border-radius: 50%;
+
+            background: #f8eef1;
+
+            color: #7d1f32;
+
+            font-size: 28px;
+        }
+
+        .cart-page .empty-cart h3 {
+            margin: 0 0 10px;
+
+            color: #111827;
+
+            font-size: 23px;
+        }
+
+        .cart-page .empty-cart p {
+            max-width: 450px;
+
+            margin: 0 auto 25px;
+
+            color: #64748b;
+
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .cart-page .go-services {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            min-height: 45px;
+
+            padding: 0 20px;
+
+            border-radius: 8px;
+
+            background: #7d1f32;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 13px;
+            font-weight: 800;
+
+            transition: all 0.25s ease;
+        }
+
+        .cart-page .go-services:hover {
+            background: #5f1726;
+
+            transform: translateY(-1px);
+        }
+
+
+        /* =========================================================
+           SUMMARY
+           ========================================================= */
+
+        .cart-page .cart-summary {
+            position: sticky;
+
+            top: 105px;
+
+            background: #ffffff;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 18px;
+
+            padding: 25px;
+
+            box-shadow:
+                0 8px 30px rgba(15, 23, 42, 0.05);
+        }
+
+        .cart-page .summary-label {
+            margin-bottom: 8px;
+
+            color: #7d1f32;
+
+            font-size: 10px;
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .cart-page .cart-summary h2 {
+            margin: 0 0 25px;
+
+            color: #111827;
+
+            font-size: 24px;
+        }
+
+        .cart-page .summary-row {
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 20px;
+
+            padding: 14px 0;
+
+            border-bottom: 1px solid #edf0f3;
+
+            color: #64748b;
+
+            font-size: 13px;
+        }
+
+        .cart-page .summary-row strong {
+            color: #111827;
+        }
+
+        .cart-page .summary-total {
+            display: flex;
+
+            align-items: flex-end;
+            justify-content: space-between;
+
+            gap: 20px;
+
+            padding: 22px 0 20px;
+        }
+
+        .cart-page .summary-total span {
+            color: #475569;
+
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .cart-page .summary-total strong {
+            color: #7d1f32;
+
+            font-size: 28px;
+            font-weight: 900;
+        }
+
+        .cart-page .summary-note {
+            margin: 0 0 18px;
+
+            padding: 12px;
+
+            border-radius: 9px;
+
+            background: #f8fafc;
+
+            color: #64748b;
+
+            font-size: 11px;
+
+            line-height: 1.6;
+        }
+
+        .cart-page .quote-button {
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            width: 100%;
+
+            min-height: 50px;
+
+            border: 0;
+            border-radius: 9px;
+
+            background: #7d1f32;
+
+            color: #ffffff;
+
+            font-family: inherit;
+
+            font-size: 13px;
+            font-weight: 800;
+
+            text-decoration: none;
+
+            cursor: pointer;
+
+            transition: all 0.25s ease;
+        }
+
+        .cart-page .quote-button:hover {
+            background: #5f1726;
+
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 10px 25px rgba(125, 31, 50, 0.18);
+        }
+
+        .cart-page .quote-button.disabled {
+            opacity: 0.45;
+
+            pointer-events: none;
+        }
+
+        .cart-page .clear-cart {
+            width: 100%;
+
+            margin-top: 10px;
+
+            min-height: 42px;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+
+            background: #ffffff;
+
+            color: #64748b;
+
+            font-family: inherit;
+
+            font-size: 12px;
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: all 0.2s ease;
+        }
+
+        .cart-page .clear-cart:hover {
+            border-color: #ef4444;
+
+            background: #fef2f2;
+
+            color: #dc2626;
+        }
+
+
+        /* =========================================================
+           INFO AREA
+           ========================================================= */
+
+        .cart-page .cart-info {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap: 16px;
+
+            margin-top: 25px;
+        }
+
+        .cart-page .info-card {
+            padding: 20px;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 14px;
+
+            background: #ffffff;
+        }
+
+        .cart-page .info-number {
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            width: 34px;
+            height: 34px;
+
+            margin-bottom: 13px;
+
+            border-radius: 9px;
+
+            background: #f8eef1;
+
+            color: #7d1f32;
+
+            font-size: 12px;
+            font-weight: 900;
+        }
+
+        .cart-page .info-card h3 {
+            margin: 0 0 7px;
+
+            color: #111827;
+
+            font-size: 14px;
+        }
+
+        .cart-page .info-card p {
+            margin: 0;
+
+            color: #64748b;
+
+            font-size: 12px;
+
+            line-height: 1.6;
+        }
+
+
+        /* =========================================================
+           FOOTER
+           ========================================================= */
+
+        .cart-page .site-footer {
+            background: #0f172a;
+            color: #ffffff;
+        }
+
+        .cart-page .footer-inner {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 65px 0 45px;
+
+            display: grid;
+
+            grid-template-columns:
+                1.5fr 1fr 1fr 1.2fr;
+
+            gap: 45px;
+        }
+
+        .cart-page .footer-brand img {
+            width: 145px;
+
+            max-width: 100%;
+
+            height: auto;
+
+            display: block;
+
+            margin-bottom: 20px;
+
+            filter: brightness(0) invert(1);
+        }
+
+        .cart-page .footer-brand p {
+            max-width: 360px;
+
+            margin: 0;
+
+            color: #94a3b8;
+
+            font-size: 13px;
+
+            line-height: 1.8;
+        }
+
+        .cart-page .footer-column h4 {
+            margin: 0 0 18px;
+
+            color: #ffffff;
+
+            font-size: 14px;
+
+            font-weight: 800;
+        }
+
+        .cart-page .footer-column a {
+            display: block;
+
+            margin-bottom: 10px;
+
+            color: #94a3b8;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            transition: color 0.2s ease;
+        }
+
+        .cart-page .footer-column a:hover {
+            color: #ffffff;
+        }
+
+        .cart-page .footer-contact p {
+            margin: 0 0 10px;
+
+            color: #94a3b8;
+
+            font-size: 13px;
+
+            line-height: 1.7;
+        }
+
+        .cart-page .footer-bottom {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 20px 0;
+
+            border-top: 1px solid rgba(255,255,255,0.08);
+
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 20px;
+
+            color: #64748b;
+
+            font-size: 11px;
+        }
+
+
+        /* =========================================================
+           RESPONSIVE
+           ========================================================= */
+
+        @media (max-width: 1100px) {
+
+            body.cart-page {
+                padding-top: 74px !important;
+            }
+
+            .cart-page .cart-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .cart-page .cart-summary {
+                position: static;
+            }
+
+        }
+
+
+        @media (max-width: 800px) {
+
+            .cart-page .cart-info {
+                grid-template-columns: 1fr;
+            }
+
+            .cart-page .footer-inner {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .cart-page .cart-hero-inner {
+                width: calc(100% - 30px);
+
+                padding: 60px 0 50px;
+            }
+
+            .cart-page .cart-hero h1 {
+                font-size: 39px;
+            }
+
+            .cart-page .cart-main {
+                width: calc(100% - 30px);
+
+                padding: 45px 0 65px;
+            }
+
+            .cart-page .cart-item {
+                align-items: flex-start;
+
+                flex-direction: column;
+
+                padding: 20px;
+            }
+
+            .cart-page .cart-item-right {
+                width: 100%;
+
+                justify-content: space-between;
+            }
+
+            .cart-page .cart-item-price small {
+                text-align: left;
+            }
+
+            .cart-page .cart-box-header {
+                padding: 20px;
+            }
+
+            .cart-page .cart-summary {
+                padding: 22px;
+            }
+
+            .cart-page .footer-inner {
+                width: calc(100% - 30px);
+
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+
+                padding: 50px 0 35px;
+            }
+
+            .cart-page .footer-bottom {
+                width: calc(100% - 30px);
+
+                flex-direction: column;
+
+                align-items: flex-start;
+
+                padding: 18px 0;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body class="cart-page">
+
+
+    <!-- =========================================================
+         HEADER
+         ========================================================= -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                <img
+                    src="images/globeralogo.png"
+                    alt="GLOBERA"
+                >
+            </a>
+
+
+            <nav class="nav" id="nav">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="kurucu.html">
+                    Kurucu
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+                <a href="yorumlar.html">
+                    Yorumlar
+                </a>
+
+                <a href="sss.html">
+                    SSS
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+                <a href="teklif-al.html" class="nav-button">
+                    Teklif Al
+                </a>
+
+                <a
+                    href="sepet.html"
+                    class="cart-nav-button active"
+                >
+                    🛒 Sepet
+                    <span id="headerCartCount">0</span>
+                </a>
+
+            </nav>
+
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Menüyü Aç"
+            >
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================================
+         HERO
+         ========================================================= -->
+
+    <section class="cart-hero">
+
+        <div class="cart-hero-inner">
+
+            <span class="cart-label">
+                GLOBERA HİZMET SEPETİ
+            </span>
+
+            <h1>
+                İhtiyacınız olan
+                <span>hizmetleri seçin.</span>
+            </h1>
+
+            <p>
+                GLOBERA'nın sunduğu hizmetlerden size uygun olanları
+                seçerek tek bir teklif talebi oluşturabilirsiniz.
+                Bu sepet bir ödeme alanı değil, teklif hazırlama
+                sürecini kolaylaştıran bir hizmet listesidir.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         MAIN
+         ========================================================= -->
+
+    <main class="cart-main">
+
+
+        <div class="cart-layout">
+
+
+            <!-- =================================================
+                 ITEMS
+                 ================================================= -->
+
+            <section class="cart-items-box">
+
+                <div class="cart-box-header">
+
+                    <h2>
+                        Seçtiğiniz Hizmetler
+                    </h2>
+
+                    <span id="itemCountText">
+                        0 hizmet
+                    </span>
+
+                </div>
+
+
+                <div id="cartItems">
+
+                    <!-- JS BURAYA EKLEYECEK -->
+
+                </div>
+
+
+                <!-- EMPTY -->
+
+                <div
+                    class="empty-cart"
+                    id="emptyCart"
+                >
+
+                    <div class="empty-icon">
+                        🛒
+                    </div>
+
+                    <h3>
+                        Sepetiniz boş
+                    </h3>
+
+                    <p>
+                        Henüz bir hizmet seçmediniz.
+                        İhtiyacınız olan hizmetleri incelemek
+                        için hizmetler sayfasına geçebilirsiniz.
+                    </p>
+
+                    <a
+                        href="hizmetler.html"
+                        class="go-services"
+                    >
+                        Hizmetleri İncele →
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 SUMMARY
+                 ================================================= -->
+
+            <aside class="cart-summary">
+
+                <div class="summary-label">
+                    TEKLİF ÖZETİ
+                </div>
+
+                <h2>
+                    Hizmet Özeti
+                </h2>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Seçilen hizmet
+                    </span>
+
+                    <strong id="summaryCount">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-total">
+
+                    <span>
+                        Tahmini toplam
+                    </span>
+
+                    <strong id="cartTotal">
+                        ₺0
+                    </strong>
+
+                </div>
+
+
+                <p class="summary-note">
+
+                    Gösterilen tutarlar başlangıç
+                    niteliğinde olup projenizin kapsamına,
+                    hedef pazarınıza ve ihtiyaçlarınıza göre
+                    GLOBERA tarafından netleştirilebilir.
+
+                </p>
+
+
+                <a
+                    href="teklif-al.html?fromCart=1"
+                    class="quote-button disabled"
+                    id="quoteButton"
+                >
+                    Teklif Talebi Oluştur →
+                </a>
+
+
+                <button
+                    type="button"
+                    class="clear-cart"
+                    id="clearCart"
+                >
+                    Sepeti Temizle
+                </button>
+
+            </aside>
+
+        </div>
+
+
+        <!-- =====================================================
+             INFO
+             ===================================================== -->
+
+        <div class="cart-info">
+
+
+            <div class="info-card">
+
+                <div class="info-number">
+                    01
+                </div>
+
+                <h3>
+                    Hizmetleri Seçin
+                </h3>
+
+                <p>
+                    İhtiyacınız olan danışmanlık hizmetlerini
+                    hizmetler sayfasından sepetinize ekleyin.
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <div class="info-number">
+                    02
+                </div>
+
+                <h3>
+                    Teklif Talebi Oluşturun
+                </h3>
+
+                <p>
+                    Seçtiğiniz hizmetleri tek bir teklif talebi
+                    içerisinde GLOBERA'ya iletin.
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <div class="info-number">
+                    03
+                </div>
+
+                <h3>
+                    Size Özel Çözüm
+                </h3>
+
+                <p>
+                    Projenizin kapsamı değerlendirildikten sonra
+                    size özel çözüm ve fiyatlandırma hazırlanır.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+
+            <div class="footer-brand">
+
+                <img
+                    src="images/globeralogo.png"
+                    alt="GLOBERA"
+                >
+
+                <p>
+                    Yerelden Küresele, Globera Güvencesiyle.
+                    İşletmelerin uluslararası pazarlara güvenle
+                    açılmasını sağlayan stratejik dış ticaret danışmanlığı.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    GLOBERA
+                </h4>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="kurucu.html">
+                    Kurucu
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    HİZMETLER
+                </h4>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="teklif-al.html">
+                    Teklif Al
+                </a>
+
+                <a href="randevu.html">
+                    Randevu
+                </a>
+
+                <a href="sss.html">
+                    SSS
+                </a>
+
+            </div>
+
+
+            <div class="footer-column footer-contact">
+
+                <h4>
+                    İLETİŞİM
+                </h4>
+
+                <p>
+                    ebraratar992@gmail.com
+                </p>
+
+                <p>
+                    0546 662 34 49
+                </p>
+
+                <p>
+                    Samsun / Türkiye
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 GLOBERA. Tüm hakları saklıdır.
+            </span>
+
+            <span>
+                Yerelden Küresele, Globera Güvencesiyle.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+         ========================================================= -->
+
+    <script src="script.js"></script>
+
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            function () {
+
+
+                /* =================================================
+                   CART
+                   ================================================= */
+
+                const CART_KEY = "globeraCart";
+
+
+                const cartItems =
+                    document.getElementById("cartItems");
+
+                const emptyCart =
+                    document.getElementById("emptyCart");
+
+                const cartTotal =
+                    document.getElementById("cartTotal");
+
+                const summaryCount =
+                    document.getElementById("summaryCount");
+
+                const itemCountText =
+                    document.getElementById("itemCountText");
+
+                const headerCartCount =
+                    document.getElementById("headerCartCount");
+
+                const quoteButton =
+                    document.getElementById("quoteButton");
+
+                const clearCart =
+                    document.getElementById("clearCart");
+
+
+                function getCart() {
+
+                    try {
+
+                        const saved =
+                            localStorage.getItem(CART_KEY);
+
+                        if (!saved) {
+                            return [];
+                        }
+
+                        const parsed =
+                            JSON.parse(saved);
+
+                        return Array.isArray(parsed)
+                            ? parsed
+                            : [];
+
+                    } catch (error) {
+
+                        console.error(
+                            "Sepet okunamadı:",
+                            error
+                        );
+
+                        return [];
+
+                    }
+
+                }
+
+
+                function saveCart(cart) {
+
+                    localStorage.setItem(
+                        CART_KEY,
+                        JSON.stringify(cart)
+                    );
+
+                }
+
+
+                function formatPrice(price) {
+
+                    return new Intl.NumberFormat(
+                        "tr-TR"
+                    ).format(price) + " TL";
+
+                }
+
+
+                function renderCart() {
+
+                    const cart =
+                        getCart();
+
+
+                    cartItems.innerHTML = "";
+
+
+                    /* HEADER COUNT */
+
+                    if (headerCartCount) {
+
+                        headerCartCount.textContent =
+                            cart.length;
+
+                    }
+
+
+                    /* ITEM COUNT */
+
+                    if (summaryCount) {
+
+                        summaryCount.textContent =
+                            cart.length;
+
+                    }
+
+
+                    if (itemCountText) {
+
+                        itemCountText.textContent =
+                            cart.length === 1
+                                ? "1 hizmet"
+                                : cart.length + " hizmet";
+
+                    }
+
+
+                    /* EMPTY */
+
+                    if (cart.length === 0) {
+
+                        emptyCart.classList.add("show");
+
+                        quoteButton.classList.add("disabled");
+
+                        cartTotal.textContent =
+                            "₺0";
+
+                        return;
+
+                    }
+
+
+                    emptyCart.classList.remove("show");
+
+                    quoteButton.classList.remove("disabled");
+
+
+                    /* TOTAL */
+
+                    const total =
+                        cart.reduce(
+                            function (sum, item) {
+
+                                return sum +
+                                    Number(item.price || 0);
+
+                            },
+                            0
+                        );
+
+
+                    cartTotal.textContent =
+                        "₺" +
+                        new Intl.NumberFormat(
+                            "tr-TR"
+                        ).format(total);
+
+
+                    /* ITEMS */
+
+                    cart.forEach(
+                        function (item) {
+
+
+                            const itemElement =
+                                document.createElement("article");
+
+
+                            itemElement.className =
+                                "cart-item";
+
+
+                            itemElement.innerHTML = `
+
+                                <div class="cart-item-info">
+
+                                    <span class="cart-item-category">
+                                        GLOBERA HİZMETİ
+                                    </span>
+
+                                    <h3 class="cart-item-name">
+                                        ${escapeHtml(item.name)}
+                                    </h3>
+
+                                    <p class="cart-item-description">
+                                        Seçilen hizmet teklif talebinize
+                                        dahil edilecektir.
+                                    </p>
+
+                                </div>
+
+
+                                <div class="cart-item-right">
+
+                                    <div class="cart-item-price">
+
+                                        ₺${new Intl.NumberFormat("tr-TR").format(Number(item.price || 0))}
+
+                                        <small>
+                                            Tahmini başlangıç fiyatı
+                                        </small>
+
+                                    </div>
+
+
+                                    <button
+                                        type="button"
+                                        class="remove-item"
+                                        data-remove="${escapeHtml(item.id)}"
+                                        aria-label="${escapeHtml(item.name)} hizmetini kaldır"
+                                        title="Hizmeti kaldır"
+                                    >
+                                        ×
+                                    </button>
+
+                                </div>
+
+                            `;
+
+
+                            cartItems.appendChild(
+                                itemElement
+                            );
+
+                        }
+                    );
+
+
+                    /* REMOVE EVENTS */
+
+                    document
+                        .querySelectorAll("[data-remove]")
+                        .forEach(
+                            function (button) {
+
+                                button.addEventListener(
+                                    "click",
+                                    function () {
+
+                                        const id =
+                                            this.getAttribute(
+                                                "data-remove"
+                                            );
+
+
+                                        let currentCart =
+                                            getCart();
+
+
+                                        currentCart =
+                                            currentCart.filter(
+                                                function (item) {
+
+                                                    return item.id !== id;
+
+                                                }
+                                            );
+
+
+                                        saveCart(
+                                            currentCart
+                                        );
+
+
+                                        renderCart();
+
+                                    }
+                                );
+
+                            }
+                        );
+
+                }
+
+
+                /* =================================================
+                   HTML GÜVENLİĞİ
+                   ================================================= */
+
+                function escapeHtml(value) {
+
+                    return String(value)
+                        .replace(/&/g, "&amp;")
+                        .replace(/</g, "&lt;")
+                        .replace(/>/g, "&gt;")
+                        .replace(/"/g, "&quot;")
+                        .replace(/'/g, "&#039;");
+
+                }
+
+
+                /* =================================================
+                   CLEAR CART
+                   ================================================= */
+
+                clearCart.addEventListener(
+                    "click",
+                    function () {
+
+                        const cart =
+                            getCart();
+
+
+                        if (cart.length === 0) {
+                            return;
+                        }
+
+
+                        const confirmed =
+                            window.confirm(
+                                "Sepetinizdeki tüm hizmetler kaldırılacak. Devam etmek istiyor musunuz?"
+                            );
+
+
+                        if (!confirmed) {
+                            return;
+                        }
+
+
+                        localStorage.removeItem(
+                            CART_KEY
+                        );
+
+
+                        renderCart();
+
+                    }
+                );
+
+
+                /* =================================================
+                   MOBILE MENU
+                   ================================================= */
+
+                const menuButton =
+                    document.getElementById(
+                        "menuButton"
+                    );
+
+                const nav =
+                    document.getElementById(
+                        "nav"
+                    );
+
+
+                if (menuButton && nav) {
+
+                    menuButton.addEventListener(
+                        "click",
+                        function (event) {
+
+                            event.stopPropagation();
+
+                            nav.classList.toggle(
+                                "active"
+                            );
+
+                        }
+                    );
+
+
+                    nav.querySelectorAll("a")
+                        .forEach(
+                            function (link) {
+
+                                link.addEventListener(
+                                    "click",
+                                    function () {
+
+                                        nav.classList.remove(
+                                            "active"
+                                        );
+
+                                    }
+                                );
+
+                            }
+                        );
+
+
+                    document.addEventListener(
+                        "click",
+                        function (event) {
+
+                            if (
+                                nav.classList.contains("active") &&
+                                !nav.contains(event.target) &&
+                                !menuButton.contains(event.target)
+                            ) {
+
+                                nav.classList.remove(
+                                    "active"
+                                );
+
+                            }
+
+                        }
+                    );
+
+                }
+
+
+                /* =================================================
+                   INITIALIZE
+                   ================================================= */
+
+                renderCart();
+
+            }
+        );
+
+    </script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>

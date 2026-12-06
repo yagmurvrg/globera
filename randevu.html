@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Randevu Al | GLOBERA</title>
+
+    <meta name="description"
+          content="GLOBERA ile dış ticaret, ihracat ve uluslararası pazar danışmanlığı için online görüşme randevusu oluşturun.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================================
+           GLOBERA - RANDEVU
+        ===================================================== */
+
+        .appointment-page {
+            background: #f7f8fa;
+            color: #101828;
+        }
+
+        .appointment-container {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .appointment-hero {
+            position: relative;
+
+            min-height: 510px;
+
+            display: flex;
+            align-items: center;
+
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at 85% 25%,
+                    rgba(139, 23, 53, .34),
+                    transparent 30%
+                ),
+                linear-gradient(
+                    120deg,
+                    #050b14 0%,
+                    #0a1524 55%,
+                    #111e31 100%
+                );
+        }
+
+        .appointment-hero::after {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(3,8,15,.98),
+                    rgba(3,8,15,.70),
+                    rgba(3,8,15,.18)
+                );
+        }
+
+        .appointment-hero-content {
+            position: relative;
+
+            z-index: 2;
+
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 100px 0;
+        }
+
+        .appointment-kicker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            margin-bottom: 25px;
+
+            color: #d9a6b2;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+        }
+
+        .appointment-kicker::before {
+            content: "";
+
+            width: 42px;
+            height: 1px;
+
+            background: #8b1735;
+        }
+
+        .appointment-hero h1 {
+            max-width: 850px;
+
+            margin: 0 0 25px;
+
+            color: #ffffff;
+
+            font-size: clamp(48px, 6vw, 78px);
+
+            line-height: .98;
+
+            letter-spacing: -3px;
+        }
+
+        .appointment-hero h1 span {
+            color: #b3284b;
+        }
+
+        .appointment-hero-description {
+            max-width: 680px;
+
+            margin: 0;
+
+            color: rgba(255,255,255,.68);
+
+            font-size: 18px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           MAIN
+        ===================================================== */
+
+        .appointment-main {
+            padding: 100px 0 120px;
+        }
+
+        .appointment-layout {
+            display: grid;
+
+            grid-template-columns: .72fr 1.5fr;
+
+            gap: 70px;
+
+            align-items: start;
+        }
+
+
+        /* =====================================================
+           LEFT SIDE
+        ===================================================== */
+
+        .appointment-side {
+            position: sticky;
+
+            top: 110px;
+        }
+
+        .appointment-label {
+            margin-bottom: 18px;
+
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 2.5px;
+
+            text-transform: uppercase;
+        }
+
+        .appointment-side h2 {
+            margin: 0 0 20px;
+
+            color: #101828;
+
+            font-size: clamp(32px, 4vw, 48px);
+
+            line-height: 1.08;
+
+            letter-spacing: -2px;
+        }
+
+        .appointment-side h2 span {
+            color: #8b1735;
+        }
+
+        .appointment-side > p {
+            margin: 0 0 35px;
+
+            color: #667085;
+
+            font-size: 15px;
+
+            line-height: 1.85;
+        }
+
+
+        /* =====================================================
+           PROCESS
+        ===================================================== */
+
+        .appointment-process {
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 17px;
+
+            margin-bottom: 35px;
+        }
+
+        .appointment-process-item {
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 14px;
+        }
+
+        .appointment-process-number {
+            flex-shrink: 0;
+
+            width: 36px;
+            height: 36px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            background: #f1e4e8;
+
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .appointment-process-text strong {
+            display: block;
+
+            margin-bottom: 3px;
+
+            color: #101828;
+
+            font-size: 14px;
+        }
+
+        .appointment-process-text span {
+            color: #667085;
+
+            font-size: 13px;
+
+            line-height: 1.5;
+        }
+
+
+        /* =====================================================
+           DIRECT CONTACT
+        ===================================================== */
+
+        .appointment-direct {
+            padding: 22px;
+
+            background: #ffffff;
+
+            border: 1px solid #e2e6eb;
+        }
+
+        .appointment-direct-title {
+            margin-bottom: 10px;
+
+            color: #101828;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 1px;
+
+            text-transform: uppercase;
+        }
+
+        .appointment-direct a {
+            display: block;
+
+            margin-bottom: 5px;
+
+            color: #8b1735;
+
+            text-decoration: none;
+
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .appointment-direct a:last-child {
+            margin-bottom: 0;
+        }
+
+
+        /* =====================================================
+           FORM
+        ===================================================== */
+
+        .appointment-form-wrapper {
+            padding: 45px;
+
+            background: #ffffff;
+
+            border: 1px solid #e2e6eb;
+
+            box-shadow:
+                0 25px 70px rgba(16,24,40,.07);
+        }
+
+        .appointment-form-header {
+            padding-bottom: 30px;
+
+            margin-bottom: 30px;
+
+            border-bottom: 1px solid #eaecf0;
+        }
+
+        .appointment-form-header h2 {
+            margin: 0 0 10px;
+
+            color: #101828;
+
+            font-size: 27px;
+
+            letter-spacing: -1px;
+        }
+
+        .appointment-form-header p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           FORM GRID
+        ===================================================== */
+
+        .appointment-form-grid {
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 22px;
+        }
+
+        .appointment-group {
+            display: flex;
+
+            flex-direction: column;
+        }
+
+        .appointment-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .appointment-group label {
+            margin-bottom: 8px;
+
+            color: #344054;
+
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .appointment-group label span {
+            color: #8b1735;
+        }
+
+        .appointment-group input,
+        .appointment-group select,
+        .appointment-group textarea {
+            width: 100%;
+
+            box-sizing: border-box;
+
+            padding: 14px 15px;
+
+            border: 1px solid #d0d5dd;
+
+            background: #ffffff;
+
+            color: #101828;
+
+            outline: none;
+
+            font-family: inherit;
+
+            font-size: 14px;
+
+            transition: .25s ease;
+        }
+
+        .appointment-group input,
+        .appointment-group select {
+            height: 50px;
+        }
+
+        .appointment-group textarea {
+            min-height: 125px;
+
+            resize: vertical;
+        }
+
+        .appointment-group input::placeholder,
+        .appointment-group textarea::placeholder {
+            color: #98a2b3;
+        }
+
+        .appointment-group input:focus,
+        .appointment-group select:focus,
+        .appointment-group textarea:focus {
+            border-color: #8b1735;
+
+            box-shadow:
+                0 0 0 3px rgba(139,23,53,.08);
+        }
+
+
+        /* =====================================================
+           DATE / TIME
+        ===================================================== */
+
+        .appointment-date-info {
+            margin-top: 8px;
+
+            color: #98a2b3;
+
+            font-size: 11px;
+
+            line-height: 1.5;
+        }
+
+        .appointment-time-title {
+            margin: 30px 0 14px;
+
+            color: #101828;
+
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .appointment-times {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 10px;
+        }
+
+        .time-option {
+            position: relative;
+        }
+
+        .time-option input {
+            position: absolute;
+
+            opacity: 0;
+
+            pointer-events: none;
+        }
+
+        .time-option label {
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            min-height: 45px;
+
+            padding: 8px;
+
+            border: 1px solid #d0d5dd;
+
+            background: #ffffff;
+
+            color: #344054;
+
+            font-size: 13px;
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: .25s ease;
+        }
+
+        .time-option label:hover {
+            border-color: #8b1735;
+
+            color: #8b1735;
+        }
+
+        .time-option input:checked + label {
+            background: #8b1735;
+
+            border-color: #8b1735;
+
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           CONSENT
+        ===================================================== */
+
+        .appointment-consent {
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 11px;
+
+            margin-top: 27px;
+
+            color: #667085;
+
+            font-size: 12px;
+
+            line-height: 1.6;
+        }
+
+        .appointment-consent input {
+            flex-shrink: 0;
+
+            width: 17px;
+            height: 17px;
+
+            margin-top: 1px;
+
+            accent-color: #8b1735;
+        }
+
+        .appointment-consent a {
+            color: #8b1735;
+
+            text-decoration: none;
+
+            font-weight: 700;
+        }
+
+
+        /* =====================================================
+           SUBMIT
+        ===================================================== */
+
+        .appointment-submit {
+            width: 100%;
+
+            margin-top: 28px;
+
+            padding: 17px 24px;
+
+            border: none;
+
+            background: #8b1735;
+
+            color: #ffffff;
+
+            font-family: inherit;
+
+            font-size: 14px;
+            font-weight: 800;
+
+            cursor: pointer;
+
+            transition: .3s ease;
+        }
+
+        .appointment-submit:hover {
+            background: #a92143;
+
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 12px 25px rgba(139,23,53,.18);
+        }
+
+        .appointment-submit:disabled {
+            opacity: .65;
+
+            cursor: wait;
+
+            transform: none;
+        }
+
+
+        /* =====================================================
+           SUCCESS
+        ===================================================== */
+
+        .appointment-success {
+            display: none;
+
+            margin-top: 22px;
+
+            padding: 22px;
+
+            background: #f0fdf4;
+
+            border: 1px solid #bbf7d0;
+
+            color: #166534;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+        .appointment-success.show {
+            display: block;
+        }
+
+        .appointment-success strong {
+            display: block;
+
+            margin-bottom: 5px;
+
+            font-size: 15px;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .appointment-footer {
+            padding: 38px 0;
+
+            background: #050b13;
+
+            color: rgba(255,255,255,.55);
+        }
+
+        .appointment-footer-inner {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 25px;
+        }
+
+        .appointment-footer-logo {
+            color: #ffffff;
+
+            font-size: 20px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+        }
+
+        .appointment-footer-links {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 22px;
+        }
+
+        .appointment-footer-links a {
+            color: rgba(255,255,255,.55);
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            transition: .25s ease;
+        }
+
+        .appointment-footer-links a:hover {
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 950px) {
+
+            .appointment-layout {
+                grid-template-columns: 1fr;
+
+                gap: 55px;
+            }
+
+            .appointment-side {
+                position: static;
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            .appointment-container,
+            .appointment-hero-content {
+                width: min(100% - 28px, 1180px);
+            }
+
+            .appointment-hero {
+                min-height: 500px;
+            }
+
+            .appointment-hero h1 {
+                font-size: 48px;
+
+                letter-spacing: -2px;
+            }
+
+            .appointment-main {
+                padding: 70px 0 85px;
+            }
+
+            .appointment-form-wrapper {
+                padding: 25px 20px;
+            }
+
+            .appointment-form-grid {
+                grid-template-columns: 1fr;
+
+                gap: 18px;
+            }
+
+            .appointment-group.full {
+                grid-column: auto;
+            }
+
+            .appointment-times {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .appointment-footer-inner {
+                flex-direction: column;
+
+                align-items: flex-start;
+            }
+
+            .appointment-footer-links {
+                gap: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body class="appointment-page">
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/globeralogo.png" alt="GLOBERA">
+            </a>
+
+            <nav class="nav" id="nav">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+                <a href="kurucu.html">
+                    Kurucu
+                </a>
+
+                <a href="yorumlar.html">
+                    Yorumlar
+                </a>
+
+                <a href="sss.html">
+                    SSS
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+            </nav>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Menüyü Aç">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ===================================================== -->
+
+    <section class="appointment-hero">
+
+        <div class="appointment-hero-content">
+
+            <div class="appointment-kicker">
+                GLOBERA / RANDEVU
+            </div>
+
+            <h1>
+                Doğru zamanda,
+                <span>doğru adım.</span>
+            </h1>
+
+            <p class="appointment-hero-description">
+                GLOBERA uzmanlarıyla işletmenizin ihracat,
+                dış ticaret ve uluslararası büyüme hedeflerini
+                birlikte değerlendirmek için görüşme randevusu
+                oluşturun.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         MAIN
+    ===================================================== -->
+
+    <main class="appointment-main">
+
+        <div class="appointment-container">
+
+            <div class="appointment-layout">
+
+
+                <!-- =================================================
+                     LEFT
+                ================================================= -->
+
+                <aside class="appointment-side">
+
+                    <div class="appointment-label">
+                        GLOBERA / GÖRÜŞME
+                    </div>
+
+                    <h2>
+                        İlk görüşmeden
+                        <span>sonuca.</span>
+                    </h2>
+
+                    <p>
+                        Randevunuzu oluşturun. Görüşmede mevcut
+                        durumunuzu, hedef pazarlarınızı ve ihtiyaç
+                        duyduğunuz danışmanlık alanlarını birlikte
+                        değerlendirelim.
+                    </p>
+
+
+                    <div class="appointment-process">
+
+
+                        <div class="appointment-process-item">
+
+                            <div class="appointment-process-number">
+                                01
+                            </div>
+
+                            <div class="appointment-process-text">
+
+                                <strong>
+                                    Tarih ve Saatinizi Seçin
+                                </strong>
+
+                                <span>
+                                    Size uygun görüşme zamanını
+                                    belirleyin.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="appointment-process-item">
+
+                            <div class="appointment-process-number">
+                                02
+                            </div>
+
+                            <div class="appointment-process-text">
+
+                                <strong>
+                                    Bilgilerinizi Paylaşın
+                                </strong>
+
+                                <span>
+                                    Görüşme öncesinde ihtiyaçlarınızı
+                                    kısaca aktarın.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="appointment-process-item">
+
+                            <div class="appointment-process-number">
+                                03
+                            </div>
+
+                            <div class="appointment-process-text">
+
+                                <strong>
+                                    Görüşmeyi Netleştirelim
+                                </strong>
+
+                                <span>
+                                    Randevu talebiniz WhatsApp üzerinden
+                                    GLOBERA'ya iletilsin.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="appointment-direct">
+
+                        <div class="appointment-direct-title">
+                            Alternatif İletişim
+                        </div>
+
+                        <a href="mailto:ebraratar992@gmail.com">
+                            ebraratar992@gmail.com
+                        </a>
+
+                        <a href="tel:+905466623449">
+                            0546 662 34 49
+                        </a>
+
+                    </div>
+
+                </aside>
+
+
+                <!-- =================================================
+                     FORM
+                ================================================= -->
+
+                <section class="appointment-form-wrapper">
+
+                    <div class="appointment-form-header">
+
+                        <h2>
+                            Görüşme Randevusu
+                        </h2>
+
+                        <p>
+                            Aşağıdaki bilgileri doldurarak randevu
+                            talebinizi oluşturabilirsiniz.
+                        </p>
+
+                    </div>
+
+
+                    <form id="appointmentForm">
+
+
+                        <div class="appointment-form-grid">
+
+
+                            <!-- AD -->
+
+                            <div class="appointment-group">
+
+                                <label>
+                                    Ad Soyad <span>*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="appointmentName"
+                                    placeholder="Adınız ve soyadınız"
+                                    required>
+
+                            </div>
+
+
+                            <!-- FİRMA -->
+
+                            <div class="appointment-group">
+
+                                <label>
+                                    Firma Adı
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="appointmentCompany"
+                                    placeholder="Firma adınız">
+
+                            </div>
+
+
+                            <!-- TELEFON -->
+
+                            <div class="appointment-group">
+
+                                <label>
+                                    Telefon <span>*</span>
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="appointmentPhone"
+                                    placeholder="05XX XXX XX XX"
+                                    required>
+
+                            </div>
+
+
+                            <!-- E-POSTA -->
+
+                            <div class="appointment-group">
+
+                                <label>
+                                    E-posta <span>*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="appointmentEmail"
+                                    placeholder="ornek@firma.com"
+                                    required>
+
+                            </div>
+
+
+                            <!-- HİZMET -->
+
+                            <div class="appointment-group">
+
+                                <label>
+                                    Görüşme Konusu <span>*</span>
+                                </label>
+
+                                <select
+                                    id="appointmentService"
+                                    required>
+
+                                    <option value="">
+                                        Konu seçiniz
+                                    </option>
+
+                                    <option>
+                                        İhracat Danışmanlığı
+                                    </option>
+
+                                    <option>
+                                        İhracat Pazarına Giriş
+                                    </option>
+
+                                    <option>
+                                        Uluslararası Pazar Araştırması
+                                    </option>
+
+                                    <option>
+                                        Dış Ticaret Stratejisi
+                                    </option>
+
+                                    <option>
+                                        İhracat Süreç Yönetimi
+                                    </option>
+
+                                    <option>
+                                        Gümrük ve Lojistik Planlama
+                                    </option>
+
+                                    <option>
+                                        Devlet Destekleri
+                                    </option>
+
+                                    <option>
+                                        E-İhracat Danışmanlığı
+                                    </option>
+
+                                    <option>
+                                        B2B Dijital Pazarlama
+                                    </option>
+
+                                    <option>
+                                        Genel Danışmanlık
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- GÖRÜŞME TÜRÜ -->
+
+                            <div class="appointment-group">
+
+                                <label>
+                                    Görüşme Türü
+                                </label>
+
+                                <select
+                                    id="appointmentType">
+
+                                    <option>
+                                        Online Görüşme
+                                    </option>
+
+                                    <option>
+                                        Telefon Görüşmesi
+                                    </option>
+
+                                    <option>
+                                        Yüz Yüze Görüşme
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- TARİH -->
+
+                            <div class="appointment-group">
+
+                                <label>
+                                    Tercih Edilen Tarih <span>*</span>
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="appointmentDate"
+                                    required>
+
+                                <div class="appointment-date-info">
+                                    Hafta içi görüşme tarihi seçebilirsiniz.
+                                </div>
+
+                            </div>
+
+
+                            <!-- SAAT -->
+
+                            <div class="appointment-group">
+
+                                <label>
+                                    Görüşme Saati <span>*</span>
+                                </label>
+
+                                <div class="appointment-times">
+
+
+                                    <div class="time-option">
+
+                                        <input
+                                            type="radio"
+                                            name="appointmentTime"
+                                            id="time1"
+                                            value="10:00"
+                                            required>
+
+                                        <label for="time1">
+                                            10:00
+                                        </label>
+
+                                    </div>
+
+
+                                    <div class="time-option">
+
+                                        <input
+                                            type="radio"
+                                            name="appointmentTime"
+                                            id="time2"
+                                            value="11:00">
+
+                                        <label for="time2">
+                                            11:00
+                                        </label>
+
+                                    </div>
+
+
+                                    <div class="time-option">
+
+                                        <input
+                                            type="radio"
+                                            name="appointmentTime"
+                                            id="time3"
+                                            value="13:00">
+
+                                        <label for="time3">
+                                            13:00
+                                        </label>
+
+                                    </div>
+
+
+                                    <div class="time-option">
+
+                                        <input
+                                            type="radio"
+                                            name="appointmentTime"
+                                            id="time4"
+                                            value="14:00">
+
+                                        <label for="time4">
+                                            14:00
+                                        </label>
+
+                                    </div>
+
+
+                                    <div class="time-option">
+
+                                        <input
+                                            type="radio"
+                                            name="appointmentTime"
+                                            id="time5"
+                                            value="15:00">
+
+                                        <label for="time5">
+                                            15:00
+                                        </label>
+
+                                    </div>
+
+
+                                    <div class="time-option">
+
+                                        <input
+                                            type="radio"
+                                            name="appointmentTime"
+                                            id="time6"
+                                            value="16:00">
+
+                                        <label for="time6">
+                                            16:00
+                                        </label>
+
+                                    </div>
+
+
+                                    <div class="time-option">
+
+                                        <input
+                                            type="radio"
+                                            name="appointmentTime"
+                                            id="time7"
+                                            value="17:00">
+
+                                        <label for="time7">
+                                            17:00
+                                        </label>
+
+                                    </div>
+
+
+                                    <div class="time-option">
+
+                                        <input
+                                            type="radio"
+                                            name="appointmentTime"
+                                            id="time8"
+                                            value="18:00">
+
+                                        <label for="time8">
+                                            18:00
+                                        </label>
+
+                                    </div>
+
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- NOT -->
+
+                            <div class="appointment-group full">
+
+                                <label>
+                                    Görüşme Notunuz
+                                </label>
+
+                                <textarea
+                                    id="appointmentMessage"
+                                    placeholder="Görüşmede özellikle konuşmak istediğiniz konu veya hedefiniz varsa kısaca yazabilirsiniz."></textarea>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <!-- ONAY -->
+
+                        <label class="appointment-consent">
+
+                            <input
+                                type="checkbox"
+                                id="appointmentConsent"
+                                required>
+
+                            <span>
+                                Randevu talebimin değerlendirilmesi
+                                amacıyla paylaştığım iletişim bilgilerim
+                                üzerinden benimle iletişime geçilmesini
+                                kabul ediyorum.
+                                <a href="iletisim.html">
+                                    İletişim
+                                </a>
+                            </span>
+
+                        </label>
+
+
+                        <!-- SUBMIT -->
+
+                        <button
+                            type="submit"
+                            class="appointment-submit"
+                            id="appointmentSubmit">
+
+                            Randevu Talebi Oluştur →
+
+                        </button>
+
+
+                        <!-- SUCCESS -->
+
+                        <div
+                            class="appointment-success"
+                            id="appointmentSuccess">
+
+                            <strong>
+                                Randevu talebiniz hazırlandı.
+                            </strong>
+
+                            Seçtiğiniz tarih ve saat bilgileri
+                            WhatsApp üzerinden GLOBERA'ya
+                            iletilmek üzere hazırlanıyor.
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="appointment-footer">
+
+        <div class="appointment-footer-inner">
+
+            <div class="appointment-footer-logo">
+                GLOBERA
+            </div>
+
+            <div class="appointment-footer-links">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+                <a href="sss.html">
+                    SSS
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ===================================================== -->
+
+    <script>
+
+
+        /* =====================================================
+           MOBİL MENÜ
+        ===================================================== */
+
+        const menuButton =
+            document.getElementById("menuButton");
+
+        const nav =
+            document.getElementById("nav");
+
+
+        if (menuButton && nav) {
+
+            menuButton.addEventListener(
+                "click",
+                function () {
+
+                    nav.classList.toggle("active");
+
+                }
+            );
+
+
+            document
+                .querySelectorAll(".nav a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            nav.classList.remove("active");
+
+                        }
+                    );
+
+                });
+
+
+            document.addEventListener(
+                "click",
+                function (event) {
+
+                    if (
+                        nav.classList.contains("active") &&
+                        !nav.contains(event.target) &&
+                        !menuButton.contains(event.target)
+                    ) {
+
+                        nav.classList.remove("active");
+
+                    }
+
+                }
+            );
+
+        }
+
+
+        /* =====================================================
+           BUGÜNDEN ÖNCEKİ TARİHLERİ KAPAT
+        ===================================================== */
+
+        const dateInput =
+            document.getElementById("appointmentDate");
+
+
+        const today =
+            new Date();
+
+
+        const year =
+            today.getFullYear();
+
+        const month =
+            String(today.getMonth() + 1)
+                .padStart(2, "0");
+
+        const day =
+            String(today.getDate())
+                .padStart(2, "0");
+
+
+        const todayString =
+            `${year}-${month}-${day}`;
+
+
+        dateInput.min = todayString;
+
+
+        /* =====================================================
+           PAZAR GÜNÜNÜ ENGELLE
+        ===================================================== */
+
+        dateInput.addEventListener(
+            "change",
+            function () {
+
+                if (!this.value) return;
+
+
+                const selectedDate =
+                    new Date(
+                        this.value + "T00:00:00"
+                    );
+
+
+                const dayOfWeek =
+                    selectedDate.getDay();
+
+
+                if (dayOfWeek === 0) {
+
+                    alert(
+                        "Pazar günleri için randevu oluşturulamamaktadır. Lütfen hafta içi bir tarih seçin."
+                    );
+
+                    this.value = "";
+
+                }
+
+            }
+        );
+
+
+        /* =====================================================
+           FORM
+        ===================================================== */
+
+        const appointmentForm =
+            document.getElementById(
+                "appointmentForm"
+            );
+
+        const submitButton =
+            document.getElementById(
+                "appointmentSubmit"
+            );
+
+        const successBox =
+            document.getElementById(
+                "appointmentSuccess"
+            );
+
+
+        appointmentForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+
+                const name =
+                    document
+                        .getElementById(
+                            "appointmentName"
+                        )
+                        .value
+                        .trim();
+
+
+                const company =
+                    document
+                        .getElementById(
+                            "appointmentCompany"
+                        )
+                        .value
+                        .trim();
+
+
+                const phone =
+                    document
+                        .getElementById(
+                            "appointmentPhone"
+                        )
+                        .value
+                        .trim();
+
+
+                const email =
+                    document
+                        .getElementById(
+                            "appointmentEmail"
+                        )
+                        .value
+                        .trim();
+
+
+                const service =
+                    document
+                        .getElementById(
+                            "appointmentService"
+                        )
+                        .value;
+
+
+                const type =
+                    document
+                        .getElementById(
+                            "appointmentType"
+                        )
+                        .value;
+
+
+                const date =
+                    document
+                        .getElementById(
+                            "appointmentDate"
+                        )
+                        .value;
+
+
+                const message =
+                    document
+                        .getElementById(
+                            "appointmentMessage"
+                        )
+                        .value
+                        .trim();
+
+
+                const selectedTime =
+                    document.querySelector(
+                        'input[name="appointmentTime"]:checked'
+                    );
+
+
+                if (!selectedTime) {
+
+                    alert(
+                        "Lütfen görüşme saatinizi seçin."
+                    );
+
+                    return;
+
+                }
+
+
+                const time =
+                    selectedTime.value;
+
+
+                /* =================================================
+                   TARİHİ TÜRKÇE FORMATLA
+                ================================================= */
+
+                const selectedDate =
+                    new Date(
+                        date + "T00:00:00"
+                    );
+
+
+                const formattedDate =
+                    selectedDate.toLocaleDateString(
+                        "tr-TR",
+                        {
+                            day: "2-digit",
+                            month: "2-digit",
+                            year: "numeric"
+                        }
+                    );
+
+
+                /* =================================================
+                   BUTON
+                ================================================= */
+
+                submitButton.disabled = true;
+
+                submitButton.textContent =
+                    "Randevu hazırlanıyor...";
+
+
+                /* =================================================
+                   WHATSAPP MESAJI
+                ================================================= */
+
+                const whatsappMessage =
+
+`GLOBERA RANDEVU TALEBİ
+
+Ad Soyad:
+${name}
+
+Firma:
+${company || "Belirtilmedi"}
+
+Telefon:
+${phone}
+
+E-posta:
+${email}
+
+Görüşme Konusu:
+${service}
+
+Görüşme Türü:
+${type}
+
+Tercih Edilen Tarih:
+${formattedDate}
+
+Tercih Edilen Saat:
+${time}
+
+Görüşme Notu:
+${message || "Belirtilmedi"}`;
+
+
+                const encodedMessage =
+                    encodeURIComponent(
+                        whatsappMessage
+                    );
+
+
+                /* =================================================
+                   GLOBERA WHATSAPP
+                ================================================= */
+
+                const whatsappNumber =
+                    "905466623449";
+
+
+                const whatsappURL =
+                    "https://wa.me/" +
+                    whatsappNumber +
+                    "?text=" +
+                    encodedMessage;
+
+
+                /* =================================================
+                   BAŞARI MESAJI
+                ================================================= */
+
+                successBox.classList.add(
+                    "show"
+                );
+
+
+                successBox.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+
+
+                /* =================================================
+                   WHATSAPP'I AÇ
+                ================================================= */
+
+                setTimeout(
+                    function () {
+
+                        window.open(
+                            whatsappURL,
+                            "_blank"
+                        );
+
+
+                        submitButton.disabled =
+                            false;
+
+
+                        submitButton.textContent =
+                            "Randevu Talebi Oluştur →";
+
+                    },
+                    700
+                );
+
+            }
+        );
+
+    </script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>

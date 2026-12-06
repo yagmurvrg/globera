@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SSS | GLOBERA</title>
+
+    <meta name="description"
+          content="GLOBERA sıkça sorulan sorular. İhracat danışmanlığı, dış ticaret, uluslararası pazar araştırması ve danışmanlık süreçleri hakkında merak edilenler.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================================
+           GLOBERA - SSS
+        ===================================================== */
+
+        .faq-page {
+            background: #ffffff;
+            color: #101828;
+        }
+
+        .faq-container {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .faq-hero {
+            position: relative;
+
+            min-height: 580px;
+
+            display: flex;
+            align-items: center;
+
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at 82% 28%,
+                    rgba(139, 23, 53, 0.30),
+                    transparent 32%
+                ),
+                linear-gradient(
+                    120deg,
+                    #050c16 0%,
+                    #091525 55%,
+                    #111d30 100%
+                );
+        }
+
+        .faq-hero::before {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(3, 8, 15, 0.97) 0%,
+                    rgba(3, 8, 15, 0.82) 45%,
+                    rgba(3, 8, 15, 0.20) 100%
+                );
+        }
+
+        .faq-hero::after {
+            content: "";
+
+            position: absolute;
+
+            width: 560px;
+            height: 560px;
+
+            right: -180px;
+            top: -150px;
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 80px rgba(255,255,255,0.015),
+                0 0 0 160px rgba(255,255,255,0.008);
+        }
+
+        .faq-hero-content {
+            position: relative;
+            z-index: 2;
+
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 100px 0;
+        }
+
+        .faq-kicker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            color: #d7a3b0;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 24px;
+        }
+
+        .faq-kicker::before {
+            content: "";
+
+            width: 42px;
+            height: 1px;
+
+            background: #8b1735;
+        }
+
+        .faq-hero h1 {
+            max-width: 850px;
+
+            margin: 0 0 25px;
+
+            color: #ffffff;
+
+            font-size: clamp(46px, 6vw, 82px);
+
+            line-height: 0.98;
+
+            letter-spacing: -3px;
+        }
+
+        .faq-hero h1 span {
+            color: #b3284b;
+        }
+
+        .faq-hero-description {
+            max-width: 680px;
+
+            margin: 0;
+
+            color: rgba(255,255,255,0.68);
+
+            font-size: 18px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           INTRO
+        ===================================================== */
+
+        .faq-intro {
+            padding: 110px 0;
+
+            background: #ffffff;
+        }
+
+        .faq-intro-grid {
+            display: grid;
+
+            grid-template-columns: 0.75fr 1.4fr;
+
+            gap: 90px;
+        }
+
+        .faq-label {
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 2.5px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 18px;
+        }
+
+        .faq-intro h2 {
+            margin: 0;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 55px);
+
+            line-height: 1.08;
+
+            letter-spacing: -2px;
+        }
+
+        .faq-intro h2 span {
+            color: #8b1735;
+        }
+
+        .faq-intro-text {
+            margin: 0 0 22px;
+
+            color: #667085;
+
+            font-size: 17px;
+
+            line-height: 1.9;
+        }
+
+        .faq-intro-text:last-child {
+            margin-bottom: 0;
+        }
+
+
+        /* =====================================================
+           FAQ SECTION
+        ===================================================== */
+
+        .faq-section {
+            padding: 115px 0;
+
+            background: #f7f8fa;
+
+            border-top: 1px solid #eaecf0;
+            border-bottom: 1px solid #eaecf0;
+        }
+
+        .faq-heading {
+            max-width: 760px;
+
+            margin-bottom: 55px;
+        }
+
+        .faq-heading h2 {
+            margin: 0 0 17px;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 52px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .faq-heading p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 16px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           CATEGORY
+        ===================================================== */
+
+        .faq-category {
+            margin-bottom: 55px;
+        }
+
+        .faq-category:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-category-title {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+
+            margin-bottom: 18px;
+
+            color: #101828;
+
+            font-size: 18px;
+            font-weight: 800;
+        }
+
+        .faq-category-title::before {
+            content: "";
+
+            width: 28px;
+            height: 2px;
+
+            background: #8b1735;
+        }
+
+
+        /* =====================================================
+           FAQ ITEMS
+        ===================================================== */
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+
+            gap: 8px;
+        }
+
+        .faq-item {
+            background: #ffffff;
+
+            border: 1px solid #e2e6eb;
+
+            transition: 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: #cdd3da;
+        }
+
+        .faq-question {
+            width: 100%;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 25px;
+
+            padding: 25px 28px;
+
+            border: none;
+
+            background: transparent;
+
+            color: #101828;
+
+            text-align: left;
+
+            font-family: inherit;
+
+            font-size: 15px;
+            font-weight: 700;
+
+            cursor: pointer;
+        }
+
+        .faq-question span {
+            flex-shrink: 0;
+
+            width: 34px;
+            height: 34px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border: 1px solid #dfe3e8;
+
+            color: #8b1735;
+
+            font-size: 20px;
+            font-weight: 400;
+
+            transition: 0.3s ease;
+        }
+
+        .faq-item.open .faq-question span {
+            background: #8b1735;
+
+            border-color: #8b1735;
+
+            color: #ffffff;
+        }
+
+        .faq-answer {
+            max-height: 0;
+
+            overflow: hidden;
+
+            transition:
+                max-height 0.35s ease,
+                padding 0.35s ease;
+        }
+
+        .faq-answer-inner {
+            padding: 0 28px 26px;
+
+            max-width: 850px;
+
+            color: #667085;
+
+            font-size: 14px;
+
+            line-height: 1.8;
+        }
+
+        .faq-item.open .faq-answer {
+            max-height: 400px;
+        }
+
+
+        /* =====================================================
+           QUICK INFO
+        ===================================================== */
+
+        .faq-info {
+            padding: 110px 0;
+
+            background: #ffffff;
+        }
+
+        .faq-info-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 18px;
+        }
+
+        .faq-info-card {
+            min-height: 230px;
+
+            padding: 32px;
+
+            background: #ffffff;
+
+            border: 1px solid #e2e6eb;
+
+            transition: 0.3s ease;
+        }
+
+        .faq-info-card:hover {
+            transform: translateY(-5px);
+
+            box-shadow:
+                0 20px 45px rgba(16,24,40,0.07);
+        }
+
+        .faq-info-number {
+            display: block;
+
+            margin-bottom: 45px;
+
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+        }
+
+        .faq-info-card h3 {
+            margin: 0 0 12px;
+
+            color: #101828;
+
+            font-size: 20px;
+        }
+
+        .faq-info-card p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .faq-cta {
+            padding: 90px 0;
+
+            background: #ffffff;
+        }
+
+        .faq-cta-box {
+            position: relative;
+
+            overflow: hidden;
+
+            padding: 65px 70px;
+
+            background:
+                linear-gradient(
+                    115deg,
+                    #07111f,
+                    #101c2e
+                );
+        }
+
+        .faq-cta-box::after {
+            content: "";
+
+            position: absolute;
+
+            width: 380px;
+            height: 380px;
+
+            right: -150px;
+            top: -180px;
+
+            border-radius: 50%;
+
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .faq-cta-box h2 {
+            position: relative;
+            z-index: 2;
+
+            max-width: 760px;
+
+            margin: 0 0 18px;
+
+            color: #ffffff;
+
+            font-size: clamp(32px, 4vw, 50px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .faq-cta-box p {
+            position: relative;
+            z-index: 2;
+
+            max-width: 620px;
+
+            margin: 0 0 30px;
+
+            color: rgba(255,255,255,0.65);
+
+            line-height: 1.8;
+        }
+
+        .faq-cta-button {
+            position: relative;
+            z-index: 2;
+
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            padding: 15px 25px;
+
+            background: #8b1735;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .faq-cta-button:hover {
+            background: #a92143;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .faq-footer {
+            padding: 38px 0;
+
+            background: #050b13;
+
+            color: rgba(255,255,255,0.55);
+        }
+
+        .faq-footer-inner {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 25px;
+        }
+
+        .faq-footer-logo {
+            color: #ffffff;
+
+            font-size: 20px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+        }
+
+        .faq-footer-links {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 22px;
+        }
+
+        .faq-footer-links a {
+            color: rgba(255,255,255,0.55);
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            transition: 0.25s ease;
+        }
+
+        .faq-footer-links a:hover {
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 900px) {
+
+            .faq-intro-grid {
+                grid-template-columns: 1fr;
+
+                gap: 40px;
+            }
+
+            .faq-info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .faq-footer-inner {
+                flex-direction: column;
+
+                align-items: flex-start;
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .faq-hero {
+                min-height: 520px;
+            }
+
+            .faq-hero-content {
+                padding: 80px 0;
+            }
+
+            .faq-hero h1 {
+                font-size: 48px;
+
+                letter-spacing: -2px;
+            }
+
+            .faq-hero-description {
+                font-size: 16px;
+            }
+
+            .faq-intro,
+            .faq-section,
+            .faq-info {
+                padding: 80px 0;
+            }
+
+            .faq-question {
+                padding: 20px;
+
+                font-size: 14px;
+            }
+
+            .faq-answer-inner {
+                padding: 0 20px 22px;
+            }
+
+            .faq-cta-box {
+                padding: 45px 30px;
+            }
+
+            .faq-footer-links {
+                gap: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body class="faq-page">
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/globeralogo.png" alt="GLOBERA">
+            </a>
+<nav class="nav" id="nav">
+
+    <a href="index.html">
+        Anasayfa
+    </a>
+
+    <a href="hakkimizda.html">
+        Hakkımızda
+    </a>
+
+    <a href="hizmetler.html">
+        Hizmetler
+    </a>
+
+    <a href="referanslar.html">
+        Referanslar
+    </a>
+
+    <a href="kurucu.html">
+        Kurucu
+    </a>
+
+    <a href="portfolio.html">
+        Portföy
+    </a>
+
+    <a href="yorumlar.html">
+        Yorumlar
+    </a>
+
+    <a href="sss.html" class="active">
+        SSS
+    </a>
+
+    <a href="iletisim.html">
+        İletişim
+    </a>
+
+    <a href="teklif-al.html" class="nav-button">
+        Teklif Al
+    </a>
+
+</nav>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Menüyü Aç">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ===================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================= -->
+
+        <section class="faq-hero">
+
+            <div class="faq-hero-content">
+
+                <div class="faq-kicker">
+                    GLOBERA / SSS
+                </div>
+
+                <h1>
+                    Merak
+                    <span>ettikleriniz.</span>
+                </h1>
+
+                <p class="faq-hero-description">
+                    GLOBERA'nın hizmetleri, çalışma modeli ve dış ticaret
+                    danışmanlığı süreçleri hakkında en sık merak edilen
+                    soruların cevaplarını keşfedin.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INTRO
+        ================================================= -->
+
+        <section class="faq-intro">
+
+            <div class="faq-container">
+
+                <div class="faq-intro-grid">
+
+                    <div>
+
+                        <div class="faq-label">
+                            Sıkça Sorulan Sorular
+                        </div>
+
+                        <h2>
+                            Doğru bilgi,
+                            <span>doğru karar.</span>
+                        </h2>
+
+                    </div>
+
+                    <div>
+
+                        <p class="faq-intro-text">
+                            Uluslararası ticaret ve ihracat süreçleri
+                            birçok farklı aşamadan oluşabilir. Bu nedenle
+                            işletmelerin süreç hakkında doğru ve anlaşılır
+                            bilgiye ulaşması önemlidir.
+                        </p>
+
+                        <p class="faq-intro-text">
+                            Aşağıda GLOBERA'nın hizmetleri ve çalışma
+                            yaklaşımıyla ilgili temel sorulara
+                            ulaşabilirsiniz.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             FAQ
+        ================================================= -->
+
+        <section class="faq-section">
+
+            <div class="faq-container">
+
+                <div class="faq-heading">
+
+                    <div class="faq-label">
+                        Sorularınızın Cevapları
+                    </div>
+
+                    <h2>
+                        En çok merak edilenler.
+                    </h2>
+
+                    <p>
+                        Sorunuza aşağıdaki başlıklardan ulaşabilir,
+                        cevabı görmek için ilgili soruya tıklayabilirsiniz.
+                    </p>
+
+                </div>
+
+
+                <!-- =========================================
+                     CATEGORY 01
+                ========================================== -->
+
+                <div class="faq-category">
+
+                    <div class="faq-category-title">
+                        GLOBERA & Danışmanlık
+                    </div>
+
+                    <div class="faq-list">
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                GLOBERA hangi alanlarda danışmanlık sunuyor?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    GLOBERA; ihracat danışmanlığı,
+                                    uluslararası pazar araştırması,
+                                    ihracat süreç yönetimi, lojistik
+                                    planlama, devlet destekleri,
+                                    e-ihracat, dijital pazarlama ve
+                                    diğer dış ticaret süreçlerinde
+                                    danışmanlık hizmetleri sunmaktadır.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                Danışmanlık hizmeti kimler için uygundur?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    İhracata yeni başlamak isteyen
+                                    işletmelerden mevcut ihracat
+                                    faaliyetlerini geliştirmek isteyen
+                                    firmalara kadar farklı ölçekteki
+                                    işletmeler için danışmanlık
+                                    çözümleri oluşturulabilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                İşletmeye özel danışmanlık sunuyor musunuz?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    Evet. Her işletmenin ürünü,
+                                    hedefi, mevcut altyapısı ve
+                                    hedef pazarı farklı olduğu için
+                                    danışmanlık yaklaşımı işletmenin
+                                    ihtiyaçlarına göre şekillendirilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================================
+                     CATEGORY 02
+                ========================================== -->
+
+                <div class="faq-category">
+
+                    <div class="faq-category-title">
+                        İhracat & Pazar
+                    </div>
+
+                    <div class="faq-list">
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                İhracata başlamak için nereden başlamalıyım?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    Öncelikle işletmenin mevcut durumu,
+                                    ürünü, kapasitesi ve hedefleri
+                                    değerlendirilir. Ardından uygun
+                                    hedef pazarlar, rekabet koşulları,
+                                    fiyatlandırma ve ihracat süreci
+                                    birlikte planlanabilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                Hedef pazar nasıl belirleniyor?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    Hedef pazar belirlenirken ürünün
+                                    özellikleri, talep durumu, rekabet,
+                                    ithalat verileri, pazar büyüklüğü,
+                                    maliyetler ve işletmenin hedefleri
+                                    birlikte değerlendirilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                Tek bir ülkeye mi odaklanılıyor?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    Her proje için aynı yaklaşım
+                                    kullanılmaz. İşletmenin ürününe ve
+                                    hedeflerine göre bir veya birden
+                                    fazla potansiyel pazar
+                                    değerlendirilebilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================================
+                     CATEGORY 03
+                ========================================== -->
+
+                <div class="faq-category">
+
+                    <div class="faq-category-title">
+                        Süreç & Operasyon
+                    </div>
+
+                    <div class="faq-list">
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                Danışmanlık süreci nasıl başlıyor?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    İlk aşamada işletmenin ihtiyaçları
+                                    ve hedefleri değerlendirilir.
+                                    Ardından uygun hizmet veya hizmet
+                                    kombinasyonu belirlenerek çalışma
+                                    kapsamı oluşturulur.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                Çalışma süresi ne kadar?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    Çalışma süresi projenin kapsamına
+                                    ve işletmenin ihtiyaçlarına göre
+                                    değişir. Tek seferlik analizlerden
+                                    düzenli danışmanlık modellerine
+                                    kadar farklı çalışma seçenekleri
+                                    oluşturulabilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                Süreç boyunca işletmeyle iletişim kuruluyor mu?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    Evet. Çalışmanın kapsamına göre
+                                    süreç boyunca iletişim ve
+                                    koordinasyon sağlanır. Böylece
+                                    stratejinin uygulanması ve gerekli
+                                    güncellemelerin yapılması takip
+                                    edilebilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================================
+                     CATEGORY 04
+                ========================================== -->
+
+                <div class="faq-category">
+
+                    <div class="faq-category-title">
+                        Teklif & İletişim
+                    </div>
+
+                    <div class="faq-list">
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                Hizmet fiyatları nasıl belirleniyor?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    Hizmet kapsamına ve projenin
+                                    ihtiyaçlarına göre fiyatlandırma
+                                    değişebilir. Hizmetler sayfasındaki
+                                    başlangıç fiyatları üzerinden
+                                    detaylı bilgi alınabilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                Teklif almak ücretli mi?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    Teklif talebinde bulunmak için
+                                    iletişim formunu kullanabilirsiniz.
+                                    Projenizin ihtiyaçları
+                                    değerlendirildikten sonra uygun
+                                    çalışma kapsamı hakkında bilgi
+                                    verilebilir.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-item">
+
+                            <button class="faq-question">
+
+                                GLOBERA ile nasıl iletişime geçebilirim?
+
+                                <span>+</span>
+
+                            </button>
+
+                            <div class="faq-answer">
+
+                                <div class="faq-answer-inner">
+                                    İletişim sayfasındaki formu
+                                    kullanabilir veya GLOBERA'nın
+                                    iletişim bilgilerinden doğrudan
+                                    ulaşabilirsiniz.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             QUICK INFO
+        ================================================= -->
+
+        <section class="faq-info">
+
+            <div class="faq-container">
+
+                <div class="faq-info-grid">
+
+
+                    <article class="faq-info-card">
+
+                        <span class="faq-info-number">
+                            01 / HİZMETLER
+                        </span>
+
+                        <h3>
+                            Hizmetleri İnceleyin
+                        </h3>
+
+                        <p>
+                            GLOBERA'nın sunduğu dış ticaret,
+                            ihracat, lojistik ve dijital ticaret
+                            hizmetlerini keşfedin.
+                        </p>
+
+                    </article>
+
+
+                    <article class="faq-info-card">
+
+                        <span class="faq-info-number">
+                            02 / TEKLİF
+                        </span>
+
+                        <h3>
+                            Size Özel Teklif Alın
+                        </h3>
+
+                        <p>
+                            İşletmenizin ihtiyaçlarını paylaşın
+                            ve size uygun danışmanlık kapsamını
+                            birlikte belirleyelim.
+                        </p>
+
+                    </article>
+
+
+                    <article class="faq-info-card">
+
+                        <span class="faq-info-number">
+                            03 / İLETİŞİM
+                        </span>
+
+                        <h3>
+                            Bizimle İletişime Geçin
+                        </h3>
+
+                        <p>
+                            Sorularınız veya iş birliği talepleriniz
+                            için GLOBERA ekibiyle iletişime geçin.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================= -->
+
+        <section class="faq-cta">
+
+            <div class="faq-container">
+
+                <div class="faq-cta-box">
+
+                    <h2>
+                        Sorunuzun cevabını
+                        bulamadınız mı?
+                    </h2>
+
+                    <p>
+                        İşletmenizin ihtiyaçlarını doğrudan
+                        GLOBERA'ya iletin. Size uygun çözümü
+                        birlikte değerlendirelim.
+                    </p>
+
+                    <a
+                        href="iletisim.html"
+                        class="faq-cta-button">
+
+                        Bizimle İletişime Geç →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="faq-footer">
+
+        <div class="faq-footer-inner">
+
+            <div class="faq-footer-logo">
+                GLOBERA
+            </div>
+
+            <div class="faq-footer-links">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         FAQ + MOBILE MENU
+    ===================================================== -->
+
+    <script>
+
+        const menuButton =
+            document.getElementById("menuButton");
+
+        const nav =
+            document.getElementById("nav");
+
+
+        /* MOBİL MENÜ */
+
+        if (menuButton && nav) {
+
+            menuButton.addEventListener(
+                "click",
+                function () {
+
+                    nav.classList.toggle("active");
+
+                }
+            );
+
+
+            document
+                .querySelectorAll(".nav a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            nav.classList.remove("active");
+
+                        }
+                    );
+
+                });
+
+
+            document.addEventListener(
+                "click",
+                function (event) {
+
+                    if (
+                        nav.classList.contains("active") &&
+                        !nav.contains(event.target) &&
+                        !menuButton.contains(event.target)
+                    ) {
+
+                        nav.classList.remove("active");
+
+                    }
+
+                }
+            );
+
+        }
+
+
+        /* SSS AKORDEON */
+
+        const faqQuestions =
+            document.querySelectorAll(".faq-question");
+
+
+        faqQuestions.forEach(function (question) {
+
+            question.addEventListener(
+                "click",
+                function () {
+
+                    const currentItem =
+                        question.closest(".faq-item");
+
+                    const isOpen =
+                        currentItem.classList.contains("open");
+
+
+                    document
+                        .querySelectorAll(".faq-item")
+                        .forEach(function (item) {
+
+                            item.classList.remove("open");
+
+                            const icon =
+                                item.querySelector(".faq-question span");
+
+                            if (icon) {
+                                icon.textContent = "+";
+                            }
+
+                        });
+
+
+                    if (!isOpen) {
+
+                        currentItem.classList.add("open");
+
+                        const currentIcon =
+                            question.querySelector("span");
+
+                        if (currentIcon) {
+                            currentIcon.textContent = "−";
+                        }
+
+                    }
+
+                }
+            );
+
+        });
+
+    </script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>

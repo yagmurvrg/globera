@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kurucu | GLOBERA</title>
+
+    <meta name="description" content="GLOBERA'nın kurucu yaklaşımı, vizyonu ve uluslararası ticarette işletmelere sunduğu stratejik bakış.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* =========================================================
+           GLOBERA - KURUCU SAYFASI
+           TÜM KURALLAR SAYFAYA ÖZELDİR
+           ========================================================= */
+
+        body.founder-page {
+            margin: 0;
+            padding-top: 84px;
+            background: #ffffff;
+            color: #111111;
+        }
+
+        /* =========================================================
+           HERO
+           ========================================================= */
+
+        .founder-page .founder-hero {
+            position: relative;
+            min-height: 620px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(8, 15, 28, 0.98) 0%,
+                    rgba(8, 15, 28, 0.92) 42%,
+                    rgba(8, 15, 28, 0.60) 70%,
+                    rgba(8, 15, 28, 0.30) 100%
+                ),
+                url("images/globerakurucu.png") center right / cover no-repeat;
+        }
+
+        .founder-page .founder-hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                135deg,
+                rgba(117, 22, 45, 0.22),
+                transparent 45%
+            );
+            pointer-events: none;
+        }
+
+        .founder-page .founder-hero-content {
+            position: relative;
+            z-index: 2;
+
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+
+            padding: 110px 0 90px;
+        }
+
+        .founder-page .founder-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+
+            margin-bottom: 24px;
+
+            color: #d9a9b6;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .founder-page .founder-kicker::before {
+            content: "";
+            width: 38px;
+            height: 1px;
+            background: #b3264d;
+        }
+
+        .founder-page .founder-hero h1 {
+            max-width: 720px;
+            margin: 0 0 24px;
+
+            color: #ffffff;
+            font-size: clamp(46px, 6vw, 78px);
+            line-height: 0.98;
+            letter-spacing: -2.5px;
+            font-weight: 700;
+        }
+
+        .founder-page .founder-hero h1 span {
+            color: #c33159;
+        }
+
+        .founder-page .founder-hero p {
+            max-width: 650px;
+            margin: 0;
+
+            color: rgba(255, 255, 255, 0.78);
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* =========================================================
+           INTRO
+           ========================================================= */
+
+        .founder-page .founder-intro {
+            padding: 110px 20px;
+            background: #ffffff;
+        }
+
+        .founder-page .founder-intro-grid {
+            width: min(1180px, 100%);
+            margin: 0 auto;
+
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 90px;
+            align-items: center;
+        }
+
+        .founder-page .founder-image-wrap {
+            position: relative;
+        }
+
+        .founder-page .founder-image {
+            position: relative;
+            min-height: 560px;
+            overflow: hidden;
+            background: #0b1322;
+            border-radius: 4px;
+        }
+
+        .founder-page .founder-image img {
+            width: 100%;
+            height: 560px;
+            display: block;
+            object-fit: cover;
+        }
+
+        .founder-page .founder-image::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(8, 15, 28, 0.35),
+                    transparent 45%
+                );
+
+            pointer-events: none;
+        }
+
+        .founder-page .founder-image-label {
+            position: absolute;
+            left: 24px;
+            bottom: 24px;
+            z-index: 2;
+
+            padding: 12px 16px;
+
+            background: rgba(8, 15, 28, 0.88);
+            border-left: 3px solid #b3264d;
+
+            color: #ffffff;
+
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .founder-page .founder-intro-text .founder-section-label {
+            display: block;
+            margin-bottom: 18px;
+
+            color: #a52245;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+        }
+
+        .founder-page .founder-intro-text h2 {
+            margin: 0 0 25px;
+
+            color: #0a1425;
+            font-size: clamp(34px, 4vw, 52px);
+            line-height: 1.08;
+            letter-spacing: -1.5px;
+        }
+
+        .founder-page .founder-intro-text h2 span {
+            color: #a52245;
+        }
+
+        .founder-page .founder-intro-text p {
+            margin: 0 0 20px;
+
+            color: #5c6470;
+            font-size: 16px;
+            line-height: 1.85;
+        }
+
+        .founder-page .founder-signature {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .founder-page .founder-signature strong {
+            display: block;
+            margin-bottom: 5px;
+
+            color: #0a1425;
+            font-size: 17px;
+        }
+
+        .founder-page .founder-signature span {
+            color: #7a8089;
+            font-size: 13px;
+        }
+
+        /* =========================================================
+           APPROACH
+           ========================================================= */
+
+        .founder-page .founder-approach {
+            padding: 115px 20px;
+            background: #f5f6f8;
+        }
+
+        .founder-page .founder-section-heading {
+            width: min(760px, 100%);
+            margin: 0 auto 65px;
+            text-align: center;
+        }
+
+        .founder-page .founder-section-heading .founder-section-label {
+            display: block;
+            margin-bottom: 16px;
+
+            color: #a52245;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+        }
+
+        .founder-page .founder-section-heading h2 {
+            margin: 0 0 18px;
+
+            color: #0a1425;
+            font-size: clamp(34px, 4vw, 50px);
+            line-height: 1.1;
+            letter-spacing: -1.5px;
+        }
+
+        .founder-page .founder-section-heading p {
+            margin: 0;
+
+            color: #68717d;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .founder-page .founder-principles {
+            width: min(1180px, 100%);
+            margin: 0 auto;
+
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .founder-page .founder-principle {
+            position: relative;
+
+            min-height: 250px;
+            padding: 32px 28px;
+
+            background: #ffffff;
+            border: 1px solid #e6e8ec;
+
+            transition: 0.35s ease;
+        }
+
+        .founder-page .founder-principle:hover {
+            transform: translateY(-7px);
+            border-color: rgba(163, 34, 69, 0.35);
+            box-shadow: 0 20px 45px rgba(10, 20, 37, 0.08);
+        }
+
+        .founder-page .founder-principle-number {
+            display: block;
+            margin-bottom: 45px;
+
+            color: #a52245;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .founder-page .founder-principle h3 {
+            margin: 0 0 12px;
+            color: #0a1425;
+            font-size: 21px;
+        }
+
+        .founder-page .founder-principle p {
+            margin: 0;
+            color: #737b86;
+            font-size: 14px;
+            line-height: 1.75;
+        }
+
+        /* =========================================================
+           VISION
+           ========================================================= */
+
+        .founder-page .founder-vision {
+            position: relative;
+
+            padding: 120px 20px;
+            overflow: hidden;
+
+            background: #08101d;
+        }
+
+        .founder-page .founder-vision::before {
+            content: "";
+
+            position: absolute;
+
+            width: 500px;
+            height: 500px;
+
+            top: -220px;
+            right: -150px;
+
+            border-radius: 50%;
+
+            background: rgba(179, 38, 77, 0.12);
+            filter: blur(10px);
+        }
+
+        .founder-page .founder-vision-grid {
+            position: relative;
+            z-index: 1;
+
+            width: min(1180px, 100%);
+            margin: 0 auto;
+
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 90px;
+            align-items: center;
+        }
+
+        .founder-page .founder-vision-label {
+            color: #c78c9c;
+
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+        }
+
+        .founder-page .founder-vision h2 {
+            margin: 18px 0 0;
+
+            color: #ffffff;
+
+            font-size: clamp(38px, 5vw, 62px);
+            line-height: 1.02;
+            letter-spacing: -2px;
+        }
+
+        .founder-page .founder-vision h2 span {
+            color: #c33159;
+        }
+
+        .founder-page .founder-vision-content {
+            padding-left: 50px;
+            border-left: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .founder-page .founder-vision-content p {
+            margin: 0 0 20px;
+
+            color: rgba(255,255,255,0.72);
+
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+        .founder-page .founder-vision-points {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .founder-page .founder-vision-point {
+            padding: 18px;
+
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .founder-page .founder-vision-point strong {
+            display: block;
+            margin-bottom: 5px;
+
+            color: #ffffff;
+            font-size: 14px;
+        }
+
+        .founder-page .founder-vision-point span {
+            color: rgba(255,255,255,0.55);
+
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        /* =========================================================
+           QUOTE
+           ========================================================= */
+
+        .founder-page .founder-quote {
+            padding: 110px 20px;
+            background: #ffffff;
+            text-align: center;
+        }
+
+        .founder-page .founder-quote-inner {
+            width: min(900px, 100%);
+            margin: 0 auto;
+        }
+
+        .founder-page .founder-quote-mark {
+            margin-bottom: 25px;
+
+            color: #b3264d;
+
+            font-family: Georgia, serif;
+            font-size: 75px;
+            line-height: 0.6;
+        }
+
+        .founder-page .founder-quote blockquote {
+            margin: 0;
+
+            color: #0a1425;
+
+            font-size: clamp(27px, 4vw, 43px);
+            line-height: 1.25;
+            letter-spacing: -1px;
+            font-weight: 600;
+        }
+
+        .founder-page .founder-quote-line {
+            width: 50px;
+            height: 2px;
+
+            margin: 30px auto 18px;
+            background: #b3264d;
+        }
+
+        .founder-page .founder-quote small {
+            color: #7a8089;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        /* =========================================================
+           CTA
+           ========================================================= */
+
+        .founder-page .founder-cta {
+            padding: 90px 20px;
+            background: #f5f6f8;
+        }
+
+        .founder-page .founder-cta-box {
+            position: relative;
+
+            width: min(1180px, 100%);
+            margin: 0 auto;
+
+            padding: 70px;
+            overflow: hidden;
+
+            background: linear-gradient(
+                110deg,
+                #08101d,
+                #101b2d
+            );
+        }
+
+        .founder-page .founder-cta-box::after {
+            content: "";
+
+            position: absolute;
+
+            width: 350px;
+            height: 350px;
+
+            right: -100px;
+            top: -180px;
+
+            border-radius: 50%;
+            background: rgba(179,38,77,0.18);
+        }
+
+        .founder-page .founder-cta-content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+        }
+
+        .founder-page .founder-cta-label {
+            display: block;
+            margin-bottom: 15px;
+
+            color: #c78c9c;
+
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+        }
+
+        .founder-page .founder-cta-content h2 {
+            margin: 0 0 18px;
+
+            color: #ffffff;
+
+            font-size: clamp(32px, 4vw, 48px);
+            line-height: 1.1;
+        }
+
+        .founder-page .founder-cta-content p {
+            margin: 0 0 30px;
+
+            color: rgba(255,255,255,0.68);
+
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .founder-page .founder-cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+
+            padding: 15px 25px;
+
+            background: #b3264d;
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 13px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .founder-page .founder-cta-button:hover {
+            background: #d03a63;
+            transform: translateY(-2px);
+        }
+
+        /* =========================================================
+           FOOTER
+           ========================================================= */
+
+        .founder-page .founder-footer {
+            background: #050b16;
+            color: #ffffff;
+            padding: 60px 20px 0;
+        }
+
+        .founder-page .founder-footer-inner {
+            width: min(1180px, 100%);
+            margin: 0 auto;
+
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 50px;
+
+            padding-bottom: 45px;
+        }
+
+        .founder-page .founder-footer-brand img {
+            width: 145px;
+            margin-bottom: 18px;
+        }
+
+        .founder-page .founder-footer-brand p {
+            max-width: 300px;
+            color: #98a2b3;
+            line-height: 1.8;
+        }
+
+        .founder-page .founder-footer-links a,
+        .founder-page .founder-footer-contact a {
+            display: block;
+
+            color: #98a2b3;
+            margin-bottom: 12px;
+
+            font-size: 14px;
+            text-decoration: none;
+
+            transition: 0.25s ease;
+        }
+
+        .founder-page .founder-footer-links a:hover,
+        .founder-page .founder-footer-contact a:hover {
+            color: #ffffff;
+        }
+
+        .founder-page .founder-footer-contact span {
+            display: block;
+            color: #98a2b3;
+            font-size: 14px;
+        }
+
+        .founder-page .founder-footer-bottom {
+            width: min(1180px, 100%);
+            margin: 0 auto;
+
+            padding: 22px 0;
+
+            border-top: 1px solid #1d2939;
+
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+
+            color: #667085;
+            font-size: 12px;
+        }
+
+        /* =========================================================
+           TABLET
+           ========================================================= */
+
+        @media (max-width: 1000px) {
+
+            .founder-page .founder-intro-grid,
+            .founder-page .founder-vision-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .founder-page .founder-principles {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .founder-page .founder-vision-content {
+                padding-left: 0;
+                padding-top: 30px;
+
+                border-left: none;
+                border-top: 1px solid rgba(255,255,255,0.15);
+            }
+
+            .founder-page .founder-image,
+            .founder-page .founder-image img {
+                min-height: 500px;
+                height: 500px;
+            }
+
+            .founder-page .founder-footer-inner {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        /* =========================================================
+           MOBILE
+           ========================================================= */
+
+        @media (max-width: 700px) {
+
+            body.founder-page {
+                padding-top: 76px;
+            }
+
+            .founder-page .founder-hero {
+                min-height: 600px;
+                background-position: 62% center;
+            }
+
+            .founder-page .founder-hero-content {
+                width: calc(100% - 30px);
+                padding: 100px 0 70px;
+            }
+
+            .founder-page .founder-hero h1 {
+                font-size: 46px;
+                letter-spacing: -1.8px;
+            }
+
+            .founder-page .founder-hero p {
+                font-size: 15px;
+                line-height: 1.7;
+            }
+
+            .founder-page .founder-intro,
+            .founder-page .founder-approach,
+            .founder-page .founder-vision,
+            .founder-page .founder-quote {
+                padding: 75px 15px;
+            }
+
+            .founder-page .founder-principles {
+                grid-template-columns: 1fr;
+            }
+
+            .founder-page .founder-image,
+            .founder-page .founder-image img {
+                min-height: 430px;
+                height: 430px;
+            }
+
+            .founder-page .founder-vision-points {
+                grid-template-columns: 1fr;
+            }
+
+            .founder-page .founder-cta {
+                padding: 55px 15px;
+            }
+
+            .founder-page .founder-cta-box {
+                padding: 45px 25px;
+            }
+
+            .founder-page .founder-quote blockquote {
+                font-size: 28px;
+            }
+
+            .founder-page .founder-footer-inner {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .founder-page .founder-footer-bottom {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body class="founder-page">
+
+    <!-- HEADER -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/globeralogo.png" alt="GLOBERA">
+            </a>
+
+              <nav class="nav" id="nav">
+
+    <a href="index.html">Anasayfa</a>
+
+    <a href="hakkimizda.html">Hakkımızda</a>
+
+    <a href="hizmetler.html">Hizmetler</a>
+
+    <a href="referanslar.html">Referanslar</a>
+
+    <a href="kurucu.html" class="active">Kurucu</a>
+
+    <a href="portfolio.html">Portföy</a>
+
+    <a href="yorumlar.html">Yorumlar</a>
+
+    <a href="sss.html">SSS</a>
+
+    <a href="iletisim.html">İletişim</a>
+
+    <a href="teklif-al.html" class="nav-button">
+        Teklif Al
+    </a>
+
+</nav>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Menüyü aç"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="founder-hero">
+
+        <div class="founder-hero-content">
+
+            <div class="founder-kicker">
+                GLOBERA / KURUCU
+            </div>
+
+            <h1>
+                Global vizyon,
+                <span>yerel güç.</span>
+            </h1>
+
+            <p>
+                GLOBERA'nın arkasındaki yaklaşım; işletmelerin yalnızca
+                ihracat yapmasını değil, uluslararası pazarlarda
+                sürdürülebilir ve güçlü bir konum oluşturmasını hedefler.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRO -->
+
+    <section class="founder-intro">
+
+        <div class="founder-intro-grid">
+
+            <div class="founder-image-wrap">
+
+                <div class="founder-image">
+
+                    <img
+                        src="images/globerakurucu.png"
+                        alt="GLOBERA Kurucusu"
+                    >
+
+                    <div class="founder-image-label">
+                        GLOBERA / Founder
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="founder-intro-text">
+
+                <span class="founder-section-label">
+                    Kurucu Yaklaşımı
+                </span>
+
+                <h2>
+                    İşletmeleri
+                    <span>global pazarlara</span>
+                    taşıyan bir bakış.
+                </h2>
+
+                <p>
+                    GLOBERA, uluslararası ticareti yalnızca bir satış
+                    kanalı olarak değil; doğru strateji, doğru pazar,
+                    doğru operasyon ve sürdürülebilir büyüme ekseninde
+                    ele alan bir danışmanlık anlayışıyla oluşturuldu.
+                </p>
+
+                <p>
+                    Her işletmenin farklı bir hikâyesi, farklı kaynakları
+                    ve farklı hedefleri olduğuna inanıyoruz. Bu nedenle
+                    hazır kalıplar yerine işletmeye özel analiz ve
+                    uygulanabilir stratejiler geliştirmeyi merkeze alıyoruz.
+                </p>
+
+                <p>
+                    GLOBERA'nın amacı; işletmelerin potansiyelini
+                    uluslararası pazarlarda görünür hale getirerek,
+                    daha bilinçli ve daha güçlü adımlarla büyümelerine
+                    katkı sağlamaktır.
+                </p>
+
+                <div class="founder-signature">
+                    <strong>GLOBERA</strong>
+
+                    <span>
+                        Yerelden Küresele, Globera Güvencesiyle.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- APPROACH -->
+
+    <section class="founder-approach">
+
+        <div class="founder-section-heading">
+
+            <span class="founder-section-label">
+                Temel İlkeler
+            </span>
+
+            <h2>
+                GLOBERA'nın çalışma yaklaşımı
+            </h2>
+
+            <p>
+                Danışmanlığın temelinde yalnızca bilgi vermek değil,
+                işletmeler için uygulanabilir ve ölçülebilir bir yol
+                haritası oluşturmak bulunur.
+            </p>
+
+        </div>
+
+        <div class="founder-principles">
+
+            <article class="founder-principle">
+
+                <span class="founder-principle-number">
+                    01 / STRATEJİ
+                </span>
+
+                <h3>
+                    Stratejik Bakış
+                </h3>
+
+                <p>
+                    Kararları yalnızca bugünün ihtiyaçlarına göre değil,
+                    işletmenin uzun vadeli global hedeflerine göre
+                    şekillendiriyoruz.
+                </p>
+
+            </article>
+
+            <article class="founder-principle">
+
+                <span class="founder-principle-number">
+                    02 / ANALİZ
+                </span>
+
+                <h3>
+                    Veriye Dayalı Kararlar
+                </h3>
+
+                <p>
+                    Pazar, rakip, maliyet ve operasyon verilerini
+                    değerlendirerek daha bilinçli ticari kararların
+                    alınmasını destekliyoruz.
+                </p>
+
+            </article>
+
+            <article class="founder-principle">
+
+                <span class="founder-principle-number">
+                    03 / İŞ BİRLİĞİ
+                </span>
+
+                <h3>
+                    İşletmeye Özel Yaklaşım
+                </h3>
+
+                <p>
+                    Her işletmenin ihtiyaçlarını ayrı değerlendiriyor,
+                    standart çözümler yerine işletmeye özel stratejiler
+                    geliştiriyoruz.
+                </p>
+
+            </article>
+
+            <article class="founder-principle">
+
+                <span class="founder-principle-number">
+                    04 / SONUÇ
+                </span>
+
+                <h3>
+                    Sürdürülebilir Büyüme
+                </h3>
+
+                <p>
+                    Hedefimiz yalnızca pazara giriş değil, işletmenin
+                    global pazarlarda sürdürülebilir bir yapı
+                    oluşturmasına katkı sağlamaktır.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- VISION -->
+
+    <section class="founder-vision">
+
+        <div class="founder-vision-grid">
+
+            <div>
+
+                <span class="founder-vision-label">
+                    Kurucu Vizyonu
+                </span>
+
+                <h2>
+                    Türkiye'den
+                    <span>dünyaya.</span>
+                </h2>
+
+            </div>
+
+            <div class="founder-vision-content">
+
+                <p>
+                    GLOBERA'nın vizyonu; Türkiye'deki işletmelerin
+                    uluslararası pazarlarda daha güçlü, daha bilinçli
+                    ve daha sürdürülebilir şekilde yer almasına katkı
+                    sağlamaktır.
+                </p>
+
+                <p>
+                    Bunun için ihracatın yalnızca bir operasyon değil,
+                    işletmenin tüm yapısını kapsayan stratejik bir
+                    büyüme süreci olduğuna inanıyoruz.
+                </p>
+
+                <div class="founder-vision-points">
+
+                    <div class="founder-vision-point">
+                        <strong>Global Pazar</strong>
+                        <span>
+                            Doğru pazarı doğru analizle belirlemek.
+                        </span>
+                    </div>
+
+                    <div class="founder-vision-point">
+                        <strong>Stratejik Büyüme</strong>
+                        <span>
+                            Sürdürülebilir ticari büyüme oluşturmak.
+                        </span>
+                    </div>
+
+                    <div class="founder-vision-point">
+                        <strong>Güçlü Operasyon</strong>
+                        <span>
+                            Süreçleri daha sistematik hale getirmek.
+                        </span>
+                    </div>
+
+                    <div class="founder-vision-point">
+                        <strong>Uzun Vadeli İş Birliği</strong>
+                        <span>
+                            İşletmelerle kalıcı değer üretmek.
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUOTE -->
+
+    <section class="founder-quote">
+
+        <div class="founder-quote-inner">
+
+            <div class="founder-quote-mark">
+                “
+            </div>
+
+            <blockquote>
+                Global pazarlara açılmak yalnızca
+                ihracat yapmak değil, doğru stratejiyle
+                kalıcı bir değer oluşturmaktır.
+            </blockquote>
+
+            <div class="founder-quote-line"></div>
+
+            <small>
+                GLOBERA — Yerelden Küresele
+            </small>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="founder-cta">
+
+        <div class="founder-cta-box">
+
+            <div class="founder-cta-content">
+
+                <span class="founder-cta-label">
+                    BİR SONRAKİ ADIM
+                </span>
+
+                <h2>
+                    İşletmenizin global yolculuğunu birlikte planlayalım.
+                </h2>
+
+                <p>
+                    Hedeflerinizi, mevcut yapınızı ve uluslararası
+                    büyüme potansiyelinizi birlikte değerlendirelim.
+                </p>
+
+                <a
+                    href="teklif-al.html"
+                    class="founder-cta-button"
+                >
+                    Projenizi Konuşalım
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="founder-footer">
+
+        <div class="founder-footer-inner">
+
+            <div class="founder-footer-brand">
+
+                <img
+                    src="images/globeralogo.png"
+                    alt="GLOBERA"
+                >
+
+                <p>
+                    Yerelden Küresele,
+                    Globera Güvencesiyle.
+                </p>
+
+            </div>
+
+            <div class="founder-footer-links">
+
+                <a href="index.html">Anasayfa</a>
+
+                <a href="hakkimizda.html">Hakkımızda</a>
+
+                <a href="hizmetler.html">Hizmetler</a>
+
+                <a href="referanslar.html">Referanslar</a>
+
+                <a href="portfolio.html">Portföy</a>
+
+                <a href="iletisim.html">İletişim</a>
+
+            </div>
+
+            <div class="founder-footer-contact">
+
+                <a href="mailto:ebraratar992@gmail.com">
+                    ebraratar992@gmail.com
+                </a>
+
+                <a href="tel:+905466623449">
+                    0546 662 34 49
+                </a>
+
+                <span>
+                    Samsun / Türkiye
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="founder-footer-bottom">
+
+            <span>
+                © 2026 GLOBERA. Tüm hakları saklıdır.
+            </span>
+
+            <span>
+                Yerelden Küresele.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>

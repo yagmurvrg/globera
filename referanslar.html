@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Referanslar | GLOBERA</title>
+
+    <meta name="description"
+          content="GLOBERA referansları ve iş ortaklıkları. İşletmelerin global pazarlara açılma yolculuklarından örnekler.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================================
+           GLOBERA - REFERANSLAR
+        ===================================================== */
+
+        .references-page {
+            background: #ffffff;
+            color: #101828;
+        }
+
+        .references-container {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .references-hero {
+            position: relative;
+            min-height: 580px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at 80% 25%,
+                    rgba(139, 23, 53, 0.28),
+                    transparent 32%
+                ),
+                linear-gradient(
+                    120deg,
+                    #050c16 0%,
+                    #091525 55%,
+                    #101c2e 100%
+                );
+        }
+
+        .references-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(3, 8, 15, 0.97) 0%,
+                    rgba(3, 8, 15, 0.82) 45%,
+                    rgba(3, 8, 15, 0.25) 100%
+                );
+        }
+
+        .references-hero::after {
+            content: "";
+
+            position: absolute;
+
+            width: 560px;
+            height: 560px;
+
+            right: -180px;
+            top: -160px;
+
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 80px rgba(255,255,255,0.015),
+                0 0 0 160px rgba(255,255,255,0.008);
+        }
+
+        .references-hero-content {
+            position: relative;
+            z-index: 2;
+
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+
+            padding: 100px 0;
+        }
+
+        .references-kicker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            color: #d8a2b0;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            margin-bottom: 24px;
+        }
+
+        .references-kicker::before {
+            content: "";
+
+            width: 42px;
+            height: 1px;
+
+            background: #8b1735;
+        }
+
+        .references-hero h1 {
+            max-width: 850px;
+
+            margin: 0 0 25px;
+
+            color: #ffffff;
+
+            font-size: clamp(46px, 6vw, 82px);
+            line-height: 0.98;
+
+            letter-spacing: -3px;
+        }
+
+        .references-hero h1 span {
+            color: #b3284b;
+        }
+
+        .references-hero-description {
+            max-width: 670px;
+
+            margin: 0;
+
+            color: rgba(255,255,255,0.68);
+
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           INTRO
+        ===================================================== */
+
+        .references-intro {
+            padding: 110px 0;
+            background: #ffffff;
+        }
+
+        .references-intro-grid {
+            display: grid;
+
+            grid-template-columns: 0.75fr 1.4fr;
+
+            gap: 90px;
+        }
+
+        .references-label {
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+
+            margin-bottom: 18px;
+        }
+
+        .references-intro h2 {
+            margin: 0;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 55px);
+            line-height: 1.08;
+
+            letter-spacing: -2px;
+        }
+
+        .references-intro h2 span {
+            color: #8b1735;
+        }
+
+        .references-intro-text {
+            margin: 0 0 22px;
+
+            color: #667085;
+
+            font-size: 17px;
+            line-height: 1.9;
+        }
+
+        .references-intro-text:last-child {
+            margin-bottom: 0;
+        }
+
+
+        /* =====================================================
+           COMPANY SECTION
+        ===================================================== */
+
+        .references-companies {
+            padding: 115px 0;
+
+            background: #f7f8fa;
+
+            border-top: 1px solid #eaecf0;
+            border-bottom: 1px solid #eaecf0;
+        }
+
+        .references-heading {
+            max-width: 700px;
+
+            margin-bottom: 55px;
+        }
+
+        .references-heading h2 {
+            margin: 0 0 16px;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 52px);
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .references-heading p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           COMPANY LIST
+        ===================================================== */
+
+        .company-list {
+            border-top: 1px solid #dfe3e8;
+        }
+
+        .company-row {
+            display: grid;
+
+            grid-template-columns: 100px 1fr 1.5fr 70px;
+
+            align-items: center;
+
+            min-height: 145px;
+
+            border-bottom: 1px solid #dfe3e8;
+
+            transition: 0.35s ease;
+        }
+
+        .company-row:hover {
+            padding-left: 15px;
+            padding-right: 15px;
+
+            background: #ffffff;
+
+            box-shadow:
+                0 15px 40px rgba(16,24,40,0.06);
+        }
+
+        .company-number {
+            color: #b4bbc5;
+
+            font-size: 14px;
+            font-weight: 800;
+
+            letter-spacing: 1px;
+        }
+
+        .company-info {
+            padding-right: 25px;
+        }
+
+        .company-category {
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #8b1735;
+
+            font-size: 11px;
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .company-name {
+            margin: 0;
+
+            color: #101828;
+
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .company-description {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .company-arrow {
+            width: 44px;
+            height: 44px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border: 1px solid #dfe3e8;
+
+            color: #8b1735;
+
+            font-size: 20px;
+
+            transition: 0.3s ease;
+        }
+
+        .company-row:hover .company-arrow {
+            color: #ffffff;
+
+            background: #8b1735;
+
+            border-color: #8b1735;
+
+            transform: translateX(5px);
+        }
+
+
+        /* =====================================================
+           STATS
+        ===================================================== */
+
+        .references-stats {
+            padding: 100px 0;
+
+            background: #07111f;
+
+            color: #ffffff;
+        }
+
+        .references-stats-heading {
+            max-width: 650px;
+
+            margin-bottom: 55px;
+        }
+
+        .references-stats-heading .references-label {
+            color: #d7a3b0;
+        }
+
+        .references-stats-heading h2 {
+            margin: 0;
+
+            color: #ffffff;
+
+            font-size: clamp(34px, 4vw, 52px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .references-stats-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            border-top: 1px solid rgba(255,255,255,0.12);
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .reference-stat {
+            padding: 40px 30px;
+
+            border-right: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .reference-stat:first-child {
+            padding-left: 0;
+        }
+
+        .reference-stat:last-child {
+            border-right: none;
+        }
+
+        .reference-stat strong {
+            display: block;
+
+            margin-bottom: 14px;
+
+            color: #ffffff;
+
+            font-size: 38px;
+            line-height: 1;
+
+            letter-spacing: -1px;
+        }
+
+        .reference-stat span {
+            color: rgba(255,255,255,0.55);
+
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+
+        /* =====================================================
+           QUOTE / TESTIMONIAL STYLE
+        ===================================================== */
+
+        .references-quote {
+            padding: 120px 0;
+
+            background: #ffffff;
+        }
+
+        .references-quote-box {
+            max-width: 920px;
+
+            margin: 0 auto;
+
+            text-align: center;
+        }
+
+        .quote-mark {
+            color: #8b1735;
+
+            font-size: 70px;
+
+            line-height: 0.7;
+
+            margin-bottom: 25px;
+        }
+
+        .references-quote-box h2 {
+            margin: 0 0 28px;
+
+            color: #101828;
+
+            font-size: clamp(28px, 4vw, 46px);
+
+            line-height: 1.25;
+
+            letter-spacing: -1.5px;
+        }
+
+        .references-quote-box p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .references-cta {
+            padding: 90px 0;
+
+            background: #ffffff;
+        }
+
+        .references-cta-box {
+            position: relative;
+
+            overflow: hidden;
+
+            padding: 65px 70px;
+
+            background:
+                linear-gradient(
+                    115deg,
+                    #07111f,
+                    #101c2e
+                );
+
+            color: #ffffff;
+        }
+
+        .references-cta-box::before {
+            content: "";
+
+            position: absolute;
+
+            width: 420px;
+            height: 420px;
+
+            right: -160px;
+            top: -190px;
+
+            border-radius: 50%;
+
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .references-cta-box h2 {
+            position: relative;
+            z-index: 2;
+
+            max-width: 760px;
+
+            margin: 0 0 18px;
+
+            color: #ffffff;
+
+            font-size: clamp(32px, 4vw, 50px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .references-cta-box p {
+            position: relative;
+            z-index: 2;
+
+            max-width: 620px;
+
+            margin: 0 0 30px;
+
+            color: rgba(255,255,255,0.65);
+
+            line-height: 1.8;
+        }
+
+        .references-cta-button {
+            position: relative;
+            z-index: 2;
+
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            padding: 15px 25px;
+
+            background: #8b1735;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .references-cta-button:hover {
+            background: #a92143;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .references-footer {
+            padding: 38px 0;
+
+            background: #050b13;
+
+            color: rgba(255,255,255,0.55);
+        }
+
+        .references-footer-inner {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 25px;
+        }
+
+        .references-footer-logo {
+            color: #ffffff;
+
+            font-size: 20px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+        }
+
+        .references-footer-links {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 22px;
+        }
+
+        .references-footer-links a {
+            color: rgba(255,255,255,0.55);
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            transition: 0.25s ease;
+        }
+
+        .references-footer-links a:hover {
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 900px) {
+
+            .references-intro-grid {
+                grid-template-columns: 1fr;
+
+                gap: 40px;
+            }
+
+            .company-row {
+                grid-template-columns: 70px 1fr 50px;
+
+                gap: 15px;
+            }
+
+            .company-description {
+                display: none;
+            }
+
+            .references-stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .reference-stat:nth-child(2) {
+                border-right: none;
+            }
+
+            .reference-stat:nth-child(3),
+            .reference-stat:nth-child(4) {
+                border-top: 1px solid rgba(255,255,255,0.12);
+            }
+
+            .references-footer-inner {
+                flex-direction: column;
+
+                align-items: flex-start;
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .references-hero {
+                min-height: 520px;
+            }
+
+            .references-hero-content {
+                padding: 80px 0;
+            }
+
+            .references-hero h1 {
+                font-size: 48px;
+
+                letter-spacing: -2px;
+            }
+
+            .references-hero-description {
+                font-size: 16px;
+            }
+
+            .references-intro,
+            .references-companies,
+            .references-stats,
+            .references-quote {
+                padding: 80px 0;
+            }
+
+            .company-row {
+                grid-template-columns: 45px 1fr 40px;
+
+                min-height: 125px;
+            }
+
+            .company-name {
+                font-size: 19px;
+            }
+
+            .company-category {
+                font-size: 10px;
+            }
+
+            .company-arrow {
+                width: 36px;
+                height: 36px;
+            }
+
+            .references-stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reference-stat,
+            .reference-stat:first-child,
+            .reference-stat:nth-child(2),
+            .reference-stat:nth-child(3) {
+                padding: 30px 0;
+
+                border-right: none;
+
+                border-bottom: 1px solid rgba(255,255,255,0.12);
+            }
+
+            .reference-stat:last-child {
+                border-bottom: none;
+            }
+
+            .references-cta-box {
+                padding: 45px 30px;
+            }
+
+            .references-footer-links {
+                gap: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body class="references-page">
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/globeralogo.png" alt="GLOBERA">
+            </a>
+<nav class="nav" id="nav">
+
+    <a href="index.html">
+        Anasayfa
+    </a>
+
+    <a href="hakkimizda.html">
+        Hakkımızda
+    </a>
+
+    <a href="hizmetler.html">
+        Hizmetler
+    </a>
+
+    <a href="referanslar.html" class="active">
+        Referanslar
+    </a>
+
+    <a href="kurucu.html">
+        Kurucu
+    </a>
+
+    <a href="portfolio.html">
+        Portföy
+    </a>
+
+    <a href="yorumlar.html">
+        Yorumlar
+    </a>
+
+    <a href="sss.html">
+        SSS
+    </a>
+
+    <a href="iletisim.html">
+        İletişim
+    </a>
+
+    <a href="teklif-al.html" class="nav-button">
+        Teklif Al
+    </a>
+
+</nav>
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Menüyü Aç">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ===================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================= -->
+
+        <section class="references-hero">
+
+            <div class="references-hero-content">
+
+                <div class="references-kicker">
+                    GLOBERA / REFERANSLAR
+                </div>
+
+                <h1>
+                    Güven,
+                    <span>iş birliğiyle</span>
+                    büyür.
+                </h1>
+
+                <p class="references-hero-description">
+                    GLOBERA olarak işletmelerin dış ticaret ve uluslararası
+                    büyüme yolculuklarında uzun vadeli iş ortaklıkları
+                    kurmayı hedefliyoruz.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INTRO
+        ================================================= -->
+
+        <section class="references-intro">
+
+            <div class="references-container">
+
+                <div class="references-intro-grid">
+
+                    <div>
+
+                        <div class="references-label">
+                            İş Ortaklıklarımız
+                        </div>
+
+                        <h2>
+                            Her işletmenin
+                            <span>global hikâyesi</span>
+                            farklıdır.
+                        </h2>
+
+                    </div>
+
+                    <div>
+
+                        <p class="references-intro-text">
+                            Başarılı dış ticaret süreçlerinin yalnızca
+                            doğru stratejiyle değil, doğru iş birliğiyle
+                            de mümkün olduğuna inanıyoruz.
+                        </p>
+
+                        <p class="references-intro-text">
+                            Farklı sektörlerden işletmelerle yürüttüğümüz
+                            çalışmalar sayesinde ihracat, lojistik,
+                            pazar araştırması, dijital ticaret ve dış
+                            ticaret süreçlerinin farklı ihtiyaçlarını
+                            yakından tanıyoruz.
+                        </p>
+
+                        <p class="references-intro-text">
+                            Her projeyi kendi dinamikleri içerisinde
+                            değerlendiriyor ve işletmenin hedeflerine
+                            uygun çözümler geliştiriyoruz.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             COMPANIES
+        ================================================= -->
+
+        <section class="references-companies">
+
+            <div class="references-container">
+
+                <div class="references-heading">
+
+                    <div class="references-label">
+                        Referanslarımız
+                    </div>
+
+                    <h2>
+                        Birlikte çalıştığımız
+                        <strong>markalar.</strong>
+                    </h2>
+
+                    <p>
+                        GLOBERA'nın iş birliği içerisinde bulunduğu
+                        işletmelerden bazıları.
+                    </p>
+
+                </div>
+
+
+                <div class="company-list">
+
+
+                    <!-- 01 -->
+
+                    <article class="company-row">
+
+                        <div class="company-number">
+                            01
+                        </div>
+
+                        <div class="company-info">
+
+                            <span class="company-category">
+                                Lojistik
+                            </span>
+
+                            <h3 class="company-name">
+                                Global Lojistik
+                            </h3>
+
+                        </div>
+
+                        <p class="company-description">
+                            Uluslararası taşımacılık ve lojistik
+                            süreçlerinde dış ticaret odaklı
+                            danışmanlık ve stratejik destek.
+                        </p>
+
+                        <div class="company-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                    <!-- 02 -->
+
+                    <article class="company-row">
+
+                        <div class="company-number">
+                            02
+                        </div>
+
+                        <div class="company-info">
+
+                            <span class="company-category">
+                                Teknoloji / Dış Ticaret
+                            </span>
+
+                            <h3 class="company-name">
+                                Exporttecrollogy
+                            </h3>
+
+                        </div>
+
+                        <p class="company-description">
+                            İhracat ve uluslararası ticaret süreçlerinde
+                            global pazarlara yönelik stratejik yaklaşım
+                            ve iş geliştirme desteği.
+                        </p>
+
+                        <div class="company-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                    <!-- 03 -->
+
+                    <article class="company-row">
+
+                        <div class="company-number">
+                            03
+                        </div>
+
+                        <div class="company-info">
+
+                            <span class="company-category">
+                                Tekstil
+                            </span>
+
+                            <h3 class="company-name">
+                                Marmara Tekstil
+                            </h3>
+
+                        </div>
+
+                        <p class="company-description">
+                            Marmara Tekstil San. Tic. Ltd. Şti. ile
+                            dış ticaret ve uluslararası pazar odaklı
+                            çalışmalar.
+                        </p>
+
+                        <div class="company-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                    <!-- 04 -->
+
+                    <article class="company-row">
+
+                        <div class="company-number">
+                            04
+                        </div>
+
+                        <div class="company-info">
+
+                            <span class="company-category">
+                                Makina & Ekipman
+                            </span>
+
+                            <h3 class="company-name">
+                                Eksen Makina ve Ekipmanları
+                            </h3>
+
+                        </div>
+
+                        <p class="company-description">
+                            Makina ve ekipman sektöründe uluslararası
+                            pazarlara açılma ve dış ticaret süreçlerine
+                            yönelik danışmanlık yaklaşımı.
+                        </p>
+
+                        <div class="company-arrow">
+                            →
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             STATS
+        ================================================= -->
+
+        <section class="references-stats">
+
+            <div class="references-container">
+
+                <div class="references-stats-heading">
+
+                    <div class="references-label">
+                        GLOBERA Yaklaşımı
+                    </div>
+
+                    <h2>
+                        Her projede aynı hedef:
+                        sürdürülebilir global büyüme.
+                    </h2>
+
+                </div>
+
+
+                <div class="references-stats-grid">
+
+                    <div class="reference-stat">
+
+                        <strong>
+                            16+
+                        </strong>
+
+                        <span>
+                            Dış ticaret ve ihracat hizmeti
+                        </span>
+
+                    </div>
+
+
+                    <div class="reference-stat">
+
+                        <strong>
+                            360°
+                        </strong>
+
+                        <span>
+                            Uçtan uca danışmanlık yaklaşımı
+                        </span>
+
+                    </div>
+
+
+                    <div class="reference-stat">
+
+                        <strong>
+                            1:1
+                        </strong>
+
+                        <span>
+                            İşletmeye özel strateji
+                        </span>
+
+                    </div>
+
+
+                    <div class="reference-stat">
+
+                        <strong>
+                            GLOBAL
+                        </strong>
+
+                        <span>
+                            Uluslararası pazar odaklı bakış
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             QUOTE
+        ================================================= -->
+
+        <section class="references-quote">
+
+            <div class="references-container">
+
+                <div class="references-quote-box">
+
+                    <div class="quote-mark">
+                        “
+                    </div>
+
+                    <h2>
+                        Güçlü iş birlikleri,
+                        güçlü global sonuçların
+                        başlangıcıdır.
+                    </h2>
+
+                    <p>
+                        GLOBERA için her referans yalnızca bir isim değil;
+                        güven, strateji ve birlikte oluşturulan değerin
+                        bir göstergesidir.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================= -->
+
+        <section class="references-cta">
+
+            <div class="references-container">
+
+                <div class="references-cta-box">
+
+                    <h2>
+                        Sıradaki global başarı
+                        hikâyesi sizin olabilir.
+                    </h2>
+
+                    <p>
+                        İşletmenizin uluslararası büyüme hedeflerini
+                        birlikte değerlendirelim ve size özel bir
+                        yol haritası oluşturalım.
+                    </p>
+
+                    <a
+                        href="iletisim.html"
+                        class="references-cta-button">
+
+                        Projenizi Konuşalım →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="references-footer">
+
+        <div class="references-footer-inner">
+
+            <div class="references-footer-logo">
+                GLOBERA
+            </div>
+
+            <div class="references-footer-links">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         MOBILE MENU
+    ===================================================== -->
+
+    <script>
+
+        const menuButton =
+            document.getElementById("menuButton");
+
+        const nav =
+            document.getElementById("nav");
+
+
+        if (menuButton && nav) {
+
+            menuButton.addEventListener(
+                "click",
+                function () {
+
+                    nav.classList.toggle("active");
+
+                }
+            );
+
+
+            document
+                .querySelectorAll(".nav a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            nav.classList.remove("active");
+
+                        }
+                    );
+
+                });
+
+
+            document.addEventListener(
+                "click",
+                function (event) {
+
+                    if (
+                        nav.classList.contains("active") &&
+                        !nav.contains(event.target) &&
+                        !menuButton.contains(event.target)
+                    ) {
+
+                        nav.classList.remove("active");
+
+                    }
+
+                }
+            );
+
+        }
+
+    </script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>

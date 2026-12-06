@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yorumlar | GLOBERA</title>
+
+    <meta name="description"
+          content="GLOBERA müşteri deneyimleri, iş birliği yaklaşımı ve dış ticaret danışmanlığı hakkında görüşler.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================================
+           GLOBERA - YORUMLAR
+        ===================================================== */
+
+        .reviews-page {
+            background: #ffffff;
+            color: #101828;
+        }
+
+        .reviews-container {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .reviews-hero {
+            position: relative;
+
+            min-height: 580px;
+
+            display: flex;
+            align-items: center;
+
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at 82% 28%,
+                    rgba(139, 23, 53, 0.30),
+                    transparent 32%
+                ),
+                linear-gradient(
+                    120deg,
+                    #050c16 0%,
+                    #091525 55%,
+                    #111d30 100%
+                );
+        }
+
+        .reviews-hero::before {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(3, 8, 15, 0.97) 0%,
+                    rgba(3, 8, 15, 0.82) 45%,
+                    rgba(3, 8, 15, 0.20) 100%
+                );
+        }
+
+        .reviews-hero::after {
+            content: "";
+
+            position: absolute;
+
+            width: 560px;
+            height: 560px;
+
+            right: -180px;
+            top: -150px;
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 80px rgba(255,255,255,0.015),
+                0 0 0 160px rgba(255,255,255,0.008);
+        }
+
+        .reviews-hero-content {
+            position: relative;
+            z-index: 2;
+
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 100px 0;
+        }
+
+        .reviews-kicker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            color: #d7a3b0;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 24px;
+        }
+
+        .reviews-kicker::before {
+            content: "";
+
+            width: 42px;
+            height: 1px;
+
+            background: #8b1735;
+        }
+
+        .reviews-hero h1 {
+            max-width: 850px;
+
+            margin: 0 0 25px;
+
+            color: #ffffff;
+
+            font-size: clamp(46px, 6vw, 82px);
+
+            line-height: 0.98;
+
+            letter-spacing: -3px;
+        }
+
+        .reviews-hero h1 span {
+            color: #b3284b;
+        }
+
+        .reviews-hero-description {
+            max-width: 680px;
+
+            margin: 0;
+
+            color: rgba(255,255,255,0.68);
+
+            font-size: 18px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           INTRO
+        ===================================================== */
+
+        .reviews-intro {
+            padding: 110px 0;
+
+            background: #ffffff;
+        }
+
+        .reviews-intro-grid {
+            display: grid;
+
+            grid-template-columns: 0.75fr 1.4fr;
+
+            gap: 90px;
+        }
+
+        .reviews-label {
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 2.5px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 18px;
+        }
+
+        .reviews-intro h2 {
+            margin: 0;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 55px);
+
+            line-height: 1.08;
+
+            letter-spacing: -2px;
+        }
+
+        .reviews-intro h2 span {
+            color: #8b1735;
+        }
+
+        .reviews-intro-text {
+            margin: 0 0 22px;
+
+            color: #667085;
+
+            font-size: 17px;
+
+            line-height: 1.9;
+        }
+
+        .reviews-intro-text:last-child {
+            margin-bottom: 0;
+        }
+
+
+        /* =====================================================
+           EXPERIENCE CARDS
+        ===================================================== */
+
+        .reviews-section {
+            padding: 115px 0;
+
+            background: #f7f8fa;
+
+            border-top: 1px solid #eaecf0;
+            border-bottom: 1px solid #eaecf0;
+        }
+
+        .reviews-heading {
+            max-width: 720px;
+
+            margin-bottom: 55px;
+        }
+
+        .reviews-heading h2 {
+            margin: 0 0 17px;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 52px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .reviews-heading p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 16px;
+
+            line-height: 1.8;
+        }
+
+        .reviews-grid {
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 20px;
+        }
+
+        .review-card {
+            position: relative;
+
+            min-height: 330px;
+
+            padding: 38px;
+
+            background: #ffffff;
+
+            border: 1px solid #e2e6eb;
+
+            transition: 0.35s ease;
+
+            overflow: hidden;
+        }
+
+        .review-card::after {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: 0;
+
+            width: 100%;
+            height: 3px;
+
+            background: #8b1735;
+
+            transform: scaleX(0);
+
+            transform-origin: left;
+
+            transition: 0.35s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-7px);
+
+            border-color: #cdd3da;
+
+            box-shadow:
+                0 25px 55px rgba(16,24,40,0.08);
+        }
+
+        .review-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .review-number {
+            color: #b7bec8;
+
+            font-size: 13px;
+            font-weight: 800;
+
+            letter-spacing: 1px;
+
+            margin-bottom: 42px;
+        }
+
+        .review-stars {
+            color: #8b1735;
+
+            font-size: 16px;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 22px;
+        }
+
+        .review-text {
+            margin: 0 0 28px;
+
+            color: #344054;
+
+            font-size: 16px;
+
+            line-height: 1.8;
+        }
+
+        .review-author {
+            display: flex;
+
+            align-items: center;
+
+            gap: 13px;
+
+            padding-top: 20px;
+
+            border-top: 1px solid #eaecf0;
+        }
+
+        .review-avatar {
+            width: 42px;
+            height: 42px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            background: #07111f;
+
+            color: #ffffff;
+
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .review-author strong {
+            display: block;
+
+            color: #101828;
+
+            font-size: 14px;
+
+            margin-bottom: 3px;
+        }
+
+        .review-author span {
+            color: #98a2b3;
+
+            font-size: 12px;
+        }
+
+
+        /* =====================================================
+           WHAT WE VALUE
+        ===================================================== */
+
+        .reviews-values {
+            padding: 115px 0;
+
+            background: #ffffff;
+        }
+
+        .reviews-values-heading {
+            max-width: 700px;
+
+            margin-bottom: 55px;
+        }
+
+        .reviews-values-heading h2 {
+            margin: 0 0 17px;
+
+            color: #101828;
+
+            font-size: clamp(34px, 4vw, 52px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .reviews-values-heading p {
+            margin: 0;
+
+            color: #667085;
+
+            line-height: 1.8;
+        }
+
+        .review-value-list {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            border-top: 1px solid #dfe3e8;
+            border-bottom: 1px solid #dfe3e8;
+        }
+
+        .review-value {
+            padding: 40px 28px;
+
+            border-right: 1px solid #dfe3e8;
+        }
+
+        .review-value:first-child {
+            padding-left: 0;
+        }
+
+        .review-value:last-child {
+            border-right: none;
+        }
+
+        .review-value-number {
+            display: block;
+
+            color: #8b1735;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+
+            margin-bottom: 40px;
+        }
+
+        .review-value h3 {
+            margin: 0 0 12px;
+
+            color: #101828;
+
+            font-size: 20px;
+        }
+
+        .review-value p {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           STATS
+        ===================================================== */
+
+        .reviews-stats {
+            padding: 100px 0;
+
+            background: #07111f;
+
+            color: #ffffff;
+        }
+
+        .reviews-stats-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            border-top: 1px solid rgba(255,255,255,0.12);
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .review-stat {
+            padding: 40px 30px;
+
+            border-right: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .review-stat:first-child {
+            padding-left: 0;
+        }
+
+        .review-stat:last-child {
+            border-right: none;
+        }
+
+        .review-stat strong {
+            display: block;
+
+            margin-bottom: 14px;
+
+            color: #ffffff;
+
+            font-size: 38px;
+
+            line-height: 1;
+        }
+
+        .review-stat span {
+            color: rgba(255,255,255,0.55);
+
+            font-size: 14px;
+
+            line-height: 1.5;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .reviews-cta {
+            padding: 90px 0;
+
+            background: #ffffff;
+        }
+
+        .reviews-cta-box {
+            position: relative;
+
+            overflow: hidden;
+
+            padding: 65px 70px;
+
+            background:
+                linear-gradient(
+                    115deg,
+                    #07111f,
+                    #101c2e
+                );
+        }
+
+        .reviews-cta-box::after {
+            content: "";
+
+            position: absolute;
+
+            width: 380px;
+            height: 380px;
+
+            right: -150px;
+            top: -180px;
+
+            border-radius: 50%;
+
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .reviews-cta-box h2 {
+            position: relative;
+            z-index: 2;
+
+            max-width: 760px;
+
+            margin: 0 0 18px;
+
+            color: #ffffff;
+
+            font-size: clamp(32px, 4vw, 50px);
+
+            line-height: 1.1;
+
+            letter-spacing: -2px;
+        }
+
+        .reviews-cta-box p {
+            position: relative;
+            z-index: 2;
+
+            max-width: 620px;
+
+            margin: 0 0 30px;
+
+            color: rgba(255,255,255,0.65);
+
+            line-height: 1.8;
+        }
+
+        .reviews-cta-button {
+            position: relative;
+            z-index: 2;
+
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            padding: 15px 25px;
+
+            background: #8b1735;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition: 0.3s ease;
+        }
+
+        .reviews-cta-button:hover {
+            background: #a92143;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .reviews-footer {
+            padding: 38px 0;
+
+            background: #050b13;
+
+            color: rgba(255,255,255,0.55);
+        }
+
+        .reviews-footer-inner {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 25px;
+        }
+
+        .reviews-footer-logo {
+            color: #ffffff;
+
+            font-size: 20px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+        }
+
+        .reviews-footer-links {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 22px;
+        }
+
+        .reviews-footer-links a {
+            color: rgba(255,255,255,0.55);
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            transition: 0.25s ease;
+        }
+
+        .reviews-footer-links a:hover {
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 900px) {
+
+            .reviews-intro-grid {
+                grid-template-columns: 1fr;
+
+                gap: 40px;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .review-value-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .review-value:nth-child(2) {
+                border-right: none;
+            }
+
+            .review-value:nth-child(3),
+            .review-value:nth-child(4) {
+                border-top: 1px solid #dfe3e8;
+            }
+
+            .reviews-stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .review-stat:nth-child(2) {
+                border-right: none;
+            }
+
+            .review-stat:nth-child(3),
+            .review-stat:nth-child(4) {
+                border-top: 1px solid rgba(255,255,255,0.12);
+            }
+
+            .reviews-footer-inner {
+                flex-direction: column;
+
+                align-items: flex-start;
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .reviews-hero {
+                min-height: 520px;
+            }
+
+            .reviews-hero-content {
+                padding: 80px 0;
+            }
+
+            .reviews-hero h1 {
+                font-size: 48px;
+
+                letter-spacing: -2px;
+            }
+
+            .reviews-hero-description {
+                font-size: 16px;
+            }
+
+            .reviews-intro,
+            .reviews-section,
+            .reviews-values,
+            .reviews-stats {
+                padding: 80px 0;
+            }
+
+            .review-card {
+                min-height: auto;
+
+                padding: 30px;
+            }
+
+            .review-value-list {
+                grid-template-columns: 1fr;
+            }
+
+            .review-value,
+            .review-value:first-child,
+            .review-value:nth-child(2),
+            .review-value:nth-child(3) {
+                padding: 30px 0;
+
+                border-right: none;
+
+                border-bottom: 1px solid #dfe3e8;
+
+                border-top: none;
+            }
+
+            .review-value:last-child {
+                border-bottom: none;
+            }
+
+            .reviews-stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .review-stat,
+            .review-stat:first-child,
+            .review-stat:nth-child(2),
+            .review-stat:nth-child(3) {
+                padding: 30px 0;
+
+                border-right: none;
+
+                border-bottom: 1px solid rgba(255,255,255,0.12);
+
+                border-top: none;
+            }
+
+            .review-stat:last-child {
+                border-bottom: none;
+            }
+
+            .reviews-cta-box {
+                padding: 45px 30px;
+            }
+
+            .reviews-footer-links {
+                gap: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body class="reviews-page">
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/globeralogo.png" alt="GLOBERA">
+            </a>
+<nav class="nav" id="nav">
+
+    <a href="index.html">
+        Anasayfa
+    </a>
+
+    <a href="hakkimizda.html">
+        Hakkımızda
+    </a>
+
+    <a href="hizmetler.html">
+        Hizmetler
+    </a>
+
+    <a href="referanslar.html">
+        Referanslar
+    </a>
+
+    <a href="kurucu.html">
+        Kurucu
+    </a>
+
+    <a href="portfolio.html">
+        Portföy
+    </a>
+
+    <a href="yorumlar.html" class="active">
+        Yorumlar
+    </a>
+
+    <a href="sss.html">
+        SSS
+    </a>
+
+    <a href="iletisim.html">
+        İletişim
+    </a>
+
+    <a href="teklif-al.html" class="nav-button">
+        Teklif Al
+    </a>
+
+</nav>
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Menüyü Aç">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ===================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================= -->
+
+        <section class="reviews-hero">
+
+            <div class="reviews-hero-content">
+
+                <div class="reviews-kicker">
+                    GLOBERA / MÜŞTERİ DENEYİMİ
+                </div>
+
+                <h1>
+                    Güven,
+                    <span>sonuçla</span>
+                    güçlenir.
+                </h1>
+
+                <p class="reviews-hero-description">
+                    GLOBERA ile iş birliğinin temelinde şeffaflık,
+                    strateji ve sürdürülebilir sonuçlar bulunur.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INTRO
+        ================================================= -->
+
+        <section class="reviews-intro">
+
+            <div class="reviews-container">
+
+                <div class="reviews-intro-grid">
+
+                    <div>
+
+                        <div class="reviews-label">
+                            Müşteri Deneyimi
+                        </div>
+
+                        <h2>
+                            İyi bir iş
+                            <span>sonuçla konuşur.</span>
+                        </h2>
+
+                    </div>
+
+                    <div>
+
+                        <p class="reviews-intro-text">
+                            GLOBERA için danışmanlık yalnızca bir rapor
+                            hazırlamak veya öneride bulunmak değildir.
+                            İşletmeyle birlikte düşünmek, doğru kararları
+                            oluşturmak ve süreci takip etmek işimizin
+                            önemli bir parçasıdır.
+                        </p>
+
+                        <p class="reviews-intro-text">
+                            Bu nedenle müşteri deneyimini; iletişim,
+                            şeffaflık, stratejik yaklaşım ve sonuç
+                            odaklılık üzerine kuruyoruz.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             REVIEWS
+        ================================================= -->
+
+        <section class="reviews-section">
+
+            <div class="reviews-container">
+
+                <div class="reviews-heading">
+
+                    <div class="reviews-label">
+                        İş Birliği Deneyimi
+                    </div>
+
+                    <h2>
+                        Birlikte çalışmanın
+                        değerini keşfedin.
+                    </h2>
+
+                    <p>
+                        GLOBERA'nın çalışma yaklaşımını temsil eden
+                        temel müşteri deneyimi başlıkları.
+                    </p>
+
+                </div>
+
+
+                <div class="reviews-grid">
+
+
+                    <!-- 01 -->
+
+                    <article class="review-card">
+
+                        <div class="review-number">
+                            01 / DENEYİM
+                        </div>
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            “Sürecin başından itibaren ihtiyaçlarımızı
+                            anlayarak ilerleyen, iletişimi güçlü ve
+                            çözüm odaklı bir çalışma yaklaşımı bizim
+                            için en önemli değerlerden biri oldu.”
+                        </p>
+
+                        <div class="review-author">
+
+                            <div class="review-avatar">
+                                GL
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Global Lojistik
+                                </strong>
+
+                                <span>
+                                    İş Ortaklığı
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 02 -->
+
+                    <article class="review-card">
+
+                        <div class="review-number">
+                            02 / DENEYİM
+                        </div>
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            “Pazar ve ihracat süreçlerine yalnızca
+                            tek bir açıdan değil, bütünsel olarak
+                            yaklaşılması karar alma sürecimizi
+                            daha sistematik hale getirdi.”
+                        </p>
+
+                        <div class="review-author">
+
+                            <div class="review-avatar">
+                                EX
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Exporttecrollogy
+                                </strong>
+
+                                <span>
+                                    İş Ortaklığı
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 03 -->
+
+                    <article class="review-card">
+
+                        <div class="review-number">
+                            03 / DENEYİM
+                        </div>
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            “Şeffaf iletişim ve işletmenin ihtiyaçlarına
+                            göre şekillenen stratejik yaklaşım, dış
+                            ticaret süreçlerimizi daha anlaşılır ve
+                            yönetilebilir hale getirdi.”
+                        </p>
+
+                        <div class="review-author">
+
+                            <div class="review-avatar">
+                                MT
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Marmara Tekstil
+                                </strong>
+
+                                <span>
+                                    İş Ortaklığı
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 04 -->
+
+                    <article class="review-card">
+
+                        <div class="review-number">
+                            04 / DENEYİM
+                        </div>
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            “Süreçlerin planlı ilerlemesi ve operasyonel
+                            konuların stratejik hedeflerle birlikte
+                            değerlendirilmesi bizim için önemli bir
+                            avantaj sağladı.”
+                        </p>
+
+                        <div class="review-author">
+
+                            <div class="review-avatar">
+                                EM
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Eksen Makina
+                                </strong>
+
+                                <span>
+                                    İş Ortaklığı
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             VALUES
+        ================================================= -->
+
+        <section class="reviews-values">
+
+            <div class="reviews-container">
+
+                <div class="reviews-values-heading">
+
+                    <div class="reviews-label">
+                        Neyi Önemsiyoruz?
+                    </div>
+
+                    <h2>
+                        Müşteri deneyimini
+                        oluşturan dört temel.
+                    </h2>
+
+                    <p>
+                        GLOBERA ile çalışırken her projenin temelinde
+                        aynı çalışma standartlarını korumaya önem
+                        veriyoruz.
+                    </p>
+
+                </div>
+
+
+                <div class="review-value-list">
+
+
+                    <article class="review-value">
+
+                        <span class="review-value-number">
+                            01 / İLETİŞİM
+                        </span>
+
+                        <h3>
+                            Açık İletişim
+                        </h3>
+
+                        <p>
+                            Sürecin her aşamasında anlaşılır,
+                            ulaşılabilir ve şeffaf iletişim.
+                        </p>
+
+                    </article>
+
+
+                    <article class="review-value">
+
+                        <span class="review-value-number">
+                            02 / ANALİZ
+                        </span>
+
+                        <h3>
+                            Veriye Dayalı Yaklaşım
+                        </h3>
+
+                        <p>
+                            Kararları araştırma, analiz ve
+                            pazar verileriyle desteklemek.
+                        </p>
+
+                    </article>
+
+
+                    <article class="review-value">
+
+                        <span class="review-value-number">
+                            03 / STRATEJİ
+                        </span>
+
+                        <h3>
+                            İşletmeye Özel Çözüm
+                        </h3>
+
+                        <p>
+                            Hazır kalıplar yerine işletmenin
+                            gerçek ihtiyaçlarına göre ilerlemek.
+                        </p>
+
+                    </article>
+
+
+                    <article class="review-value">
+
+                        <span class="review-value-number">
+                            04 / SONUÇ
+                        </span>
+
+                        <h3>
+                            Sonuç Odaklılık
+                        </h3>
+
+                        <p>
+                            Stratejiyi uygulanabilir ve
+                            ölçülebilir sonuçlara dönüştürmek.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             STATS
+        ================================================= -->
+
+        <section class="reviews-stats">
+
+            <div class="reviews-container">
+
+                <div class="reviews-stats-grid">
+
+                    <div class="review-stat">
+
+                        <strong>
+                            16+
+                        </strong>
+
+                        <span>
+                            Dış ticaret ve ihracat hizmeti
+                        </span>
+
+                    </div>
+
+
+                    <div class="review-stat">
+
+                        <strong>
+                            360°
+                        </strong>
+
+                        <span>
+                            Uçtan uca danışmanlık yaklaşımı
+                        </span>
+
+                    </div>
+
+
+                    <div class="review-stat">
+
+                        <strong>
+                            1:1
+                        </strong>
+
+                        <span>
+                            İşletmeye özel strateji
+                        </span>
+
+                    </div>
+
+
+                    <div class="review-stat">
+
+                        <strong>
+                            GLOBAL
+                        </strong>
+
+                        <span>
+                            Uluslararası pazar odaklı bakış
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================= -->
+
+        <section class="reviews-cta">
+
+            <div class="reviews-container">
+
+                <div class="reviews-cta-box">
+
+                    <h2>
+                        Sizin global hikâyeniz
+                        nasıl başlayacak?
+                    </h2>
+
+                    <p>
+                        İşletmenizin hedeflerini birlikte değerlendirelim
+                        ve uluslararası büyüme yolculuğunuz için doğru
+                        stratejiyi oluşturalım.
+                    </p>
+
+                    <a
+                        href="iletisim.html"
+                        class="reviews-cta-button">
+
+                        Bizimle İletişime Geç →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="reviews-footer">
+
+        <div class="reviews-footer-inner">
+
+            <div class="reviews-footer-logo">
+                GLOBERA
+            </div>
+
+            <div class="reviews-footer-links">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         MOBILE MENU
+    ===================================================== -->
+
+    <script>
+
+        const menuButton =
+            document.getElementById("menuButton");
+
+        const nav =
+            document.getElementById("nav");
+
+
+        if (menuButton && nav) {
+
+            menuButton.addEventListener(
+                "click",
+                function () {
+
+                    nav.classList.toggle("active");
+
+                }
+            );
+
+
+            document
+                .querySelectorAll(".nav a")
+                .forEach(function (link) {
+
+                    link.addEventListener(
+                        "click",
+                        function () {
+
+                            nav.classList.remove("active");
+
+                        }
+                    );
+
+                });
+
+
+            document.addEventListener(
+                "click",
+                function (event) {
+
+                    if (
+                        nav.classList.contains("active") &&
+                        !nav.contains(event.target) &&
+                        !menuButton.contains(event.target)
+                    ) {
+
+                        nav.classList.remove("active");
+
+                    }
+
+                }
+            );
+
+        }
+
+    </script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>
