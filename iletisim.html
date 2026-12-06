@@ -1,0 +1,1668 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>İletişim | GLOBERA</title>
+
+    <meta
+        name="description"
+        content="GLOBERA ile iletişime geçin. İhracat, dış ticaret, lojistik ve uluslararası pazar danışmanlığı için bize ulaşın."
+    >
+
+    <style>
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f8fa;
+            color: #111827;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font: inherit;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 82px;
+            z-index: 9999;
+            background: rgba(255,255,255,0.96);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(0,0,0,0.07);
+        }
+
+        .header-inner {
+            width: min(1380px, 92%);
+            height: 82px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo img {
+            width: 145px;
+            height: auto;
+            display: block;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 27px;
+        }
+
+        .nav a {
+            position: relative;
+            color: #20242b;
+            font-size: 12px;
+            font-weight: 700;
+            white-space: nowrap;
+            transition: 0.3s ease;
+        }
+
+        .nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 0;
+            height: 2px;
+            background: #8f1733;
+            transition: 0.3s ease;
+        }
+
+        .nav a:hover {
+            color: #8f1733;
+        }
+
+        .nav a:hover::after {
+            width: 100%;
+        }
+
+        .nav a.active {
+            color: #8f1733;
+        }
+
+        .nav a.active::after {
+            width: 100%;
+        }
+
+        .nav .nav-button {
+            color: #ffffff;
+            background: #8f1733;
+            padding: 12px 20px;
+            border-radius: 3px;
+        }
+
+        .nav .nav-button::after {
+            display: none;
+        }
+
+        .nav .nav-button:hover {
+            color: #ffffff;
+            background: #701229;
+        }
+
+        .menu-button {
+            display: none;
+            border: none;
+            background: transparent;
+            color: #111827;
+            font-size: 28px;
+            cursor: pointer;
+            line-height: 1;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .contact-hero {
+            position: relative;
+            min-height: 530px;
+            padding-top: 82px;
+            background:
+                linear-gradient(
+                    110deg,
+                    #07101d 0%,
+                    #0c1828 55%,
+                    #15101a 100%
+                );
+            overflow: hidden;
+        }
+
+        .contact-hero::before {
+            content: "";
+            position: absolute;
+            width: 520px;
+            height: 520px;
+            right: -180px;
+            top: -160px;
+            border-radius: 50%;
+            background: rgba(143,23,51,0.18);
+            filter: blur(10px);
+        }
+
+        .contact-hero::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            left: -160px;
+            bottom: -180px;
+            border-radius: 50%;
+            background: rgba(143,23,51,0.10);
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            width: min(1180px, 92%);
+            min-height: 448px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 780px;
+        }
+
+        .hero-kicker {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            color: #d39aa8;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 4px;
+            margin-bottom: 25px;
+        }
+
+        .hero-kicker::before {
+            content: "";
+            width: 42px;
+            height: 2px;
+            background: #a32143;
+        }
+
+        .hero-content h1 {
+            color: #ffffff;
+            font-size: clamp(48px, 6vw, 82px);
+            line-height: 0.98;
+            letter-spacing: -4px;
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+
+        .hero-content h1 span {
+            color: #b3294c;
+        }
+
+        .hero-content p {
+            max-width: 680px;
+            color: #b9c2cf;
+            font-size: 17px;
+            line-height: 1.85;
+        }
+
+
+        /* =====================================================
+           MAIN
+        ===================================================== */
+
+        .contact-main {
+            width: min(1180px, 92%);
+            margin: auto;
+            padding: 100px 0 120px;
+        }
+
+
+        /* =====================================================
+           CONTACT GRID
+        ===================================================== */
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 70px;
+            align-items: start;
+        }
+
+
+        /* =====================================================
+           LEFT SIDE
+        ===================================================== */
+
+        .section-label {
+            color: #8f1733;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 17px;
+        }
+
+        .contact-info h2 {
+            color: #111827;
+            font-size: clamp(36px, 4vw, 55px);
+            line-height: 1.03;
+            letter-spacing: -2.5px;
+            margin-bottom: 22px;
+        }
+
+        .contact-info-intro {
+            color: #687386;
+            font-size: 15px;
+            line-height: 1.85;
+            max-width: 500px;
+            margin-bottom: 42px;
+        }
+
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .info-item {
+            display: grid;
+            grid-template-columns: 55px 1fr;
+            gap: 20px;
+            padding: 24px 0;
+            border-top: 1px solid #e2e5e9;
+        }
+
+        .info-item:last-child {
+            border-bottom: 1px solid #e2e5e9;
+        }
+
+        .info-icon {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f0e8eb;
+            color: #8f1733;
+            font-size: 17px;
+            font-weight: 800;
+        }
+
+        .info-item h3 {
+            color: #111827;
+            font-size: 15px;
+            margin-bottom: 7px;
+        }
+
+        .info-item p,
+        .info-item a {
+            color: #707b8b;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .info-item a:hover {
+            color: #8f1733;
+        }
+
+
+        /* =====================================================
+           FORM
+        ===================================================== */
+
+        .contact-form-box {
+            background: #ffffff;
+            border: 1px solid #e1e4e8;
+            padding: 45px;
+            box-shadow: 0 25px 60px rgba(15,23,42,0.07);
+        }
+
+        .form-header {
+            margin-bottom: 32px;
+        }
+
+        .form-header h2 {
+            color: #111827;
+            font-size: 29px;
+            letter-spacing: -1px;
+            margin-bottom: 9px;
+        }
+
+        .form-header p {
+            color: #7a8493;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #252b35;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            margin-bottom: 9px;
+            text-transform: uppercase;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            border: 1px solid #dfe3e8;
+            background: #fafbfc;
+            color: #111827;
+            padding: 14px 15px;
+            outline: none;
+            transition: 0.25s ease;
+            border-radius: 2px;
+        }
+
+        .form-group input,
+        .form-group select {
+            height: 49px;
+        }
+
+        .form-group textarea {
+            min-height: 145px;
+            resize: vertical;
+            line-height: 1.6;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: #8f1733;
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(143,23,51,0.07);
+        }
+
+        .form-submit {
+            width: 100%;
+            border: none;
+            background: #8f1733;
+            color: #ffffff;
+            padding: 17px 25px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            transition: 0.3s ease;
+        }
+
+        .form-submit:hover {
+            background: #701229;
+            transform: translateY(-2px);
+        }
+
+        .form-note {
+            color: #929aa6;
+            font-size: 10px;
+            line-height: 1.6;
+            margin-top: 12px;
+            text-align: center;
+        }
+
+
+        /* =====================================================
+           QUICK LINKS
+        ===================================================== */
+
+        .quick-section {
+            margin-top: 100px;
+            padding-top: 70px;
+            border-top: 1px solid #e0e3e7;
+        }
+
+        .quick-header {
+            margin-bottom: 35px;
+        }
+
+        .quick-header h2 {
+            color: #111827;
+            font-size: 38px;
+            letter-spacing: -1.5px;
+            margin-bottom: 10px;
+        }
+
+        .quick-header p {
+            color: #737d8c;
+            font-size: 14px;
+        }
+
+        .quick-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .quick-card {
+            position: relative;
+            background: #ffffff;
+            border: 1px solid #e1e4e8;
+            padding: 28px;
+            min-height: 155px;
+            transition: 0.35s ease;
+        }
+
+        .quick-card:hover {
+            transform: translateY(-5px);
+            border-color: #c99ba7;
+            box-shadow: 0 18px 40px rgba(15,23,42,0.08);
+        }
+
+        .quick-number {
+            color: #8f1733;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .quick-card h3 {
+            color: #111827;
+            font-size: 19px;
+            margin-bottom: 8px;
+        }
+
+        .quick-card p {
+            color: #788291;
+            font-size: 12px;
+            line-height: 1.7;
+            max-width: 300px;
+        }
+
+        .quick-arrow {
+            position: absolute;
+            right: 25px;
+            bottom: 24px;
+            color: #8f1733;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .contact-cta {
+            background: #09111e;
+            padding: 85px 0;
+            margin-top: 0;
+        }
+
+        .cta-inner {
+            width: min(1180px, 92%);
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .cta-content {
+            max-width: 700px;
+        }
+
+        .cta-label {
+            color: #c88d9b;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            margin-bottom: 16px;
+        }
+
+        .cta-content h2 {
+            color: #ffffff;
+            font-size: clamp(34px, 4vw, 53px);
+            line-height: 1.05;
+            letter-spacing: -2px;
+            margin-bottom: 15px;
+        }
+
+        .cta-content p {
+            color: #99a4b3;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .cta-button {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 25px;
+            background: #8f1733;
+            color: #ffffff;
+            padding: 18px 26px;
+            font-size: 12px;
+            font-weight: 800;
+            transition: 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #a72243;
+            transform: translateY(-3px);
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .footer {
+            background: #050a11;
+            color: #ffffff;
+            padding: 65px 0 25px;
+        }
+
+        .footer-inner {
+            width: min(1380px, 92%);
+            margin: auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr 1fr;
+            gap: 60px;
+            padding-bottom: 50px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer-logo img {
+            width: 135px;
+            filter: brightness(0) invert(1);
+            margin-bottom: 18px;
+        }
+
+        .footer-description {
+            max-width: 350px;
+            color: #7f8998;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .footer-column h4 {
+            color: #ffffff;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        .footer-column a,
+        .footer-column p {
+            display: block;
+            color: #7f8998;
+            font-size: 12px;
+            margin-bottom: 11px;
+            transition: 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: #ffffff;
+            transform: translateX(3px);
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding-top: 22px;
+            color: #596373;
+            font-size: 10px;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 1150px) {
+
+            .nav {
+                gap: 16px;
+            }
+
+            .nav a {
+                font-size: 11px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1.4fr 1fr 1fr;
+            }
+        }
+
+
+        @media (max-width: 900px) {
+
+            .header {
+                height: 74px;
+            }
+
+            .header-inner {
+                height: 74px;
+            }
+
+            .menu-button {
+                display: block;
+            }
+
+            .nav {
+                position: absolute;
+                top: 74px;
+                left: 0;
+                width: 100%;
+                padding: 8px 5%;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                background: #ffffff;
+                box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            }
+
+            .nav.active {
+                display: flex;
+            }
+
+            .nav a {
+                padding: 14px 4px;
+                border-bottom: 1px solid #eeeeee;
+            }
+
+            .nav a::after {
+                display: none;
+            }
+
+            .nav .nav-button {
+                text-align: center;
+                margin: 8px 0;
+            }
+
+            .contact-hero {
+                padding-top: 74px;
+                min-height: 480px;
+            }
+
+            .hero-inner {
+                min-height: 406px;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 55px;
+            }
+
+            .quick-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .cta-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .logo img {
+                width: 125px;
+            }
+
+            .contact-hero {
+                min-height: 500px;
+            }
+
+            .hero-inner {
+                min-height: 426px;
+            }
+
+            .hero-content h1 {
+                font-size: 48px;
+                letter-spacing: -3px;
+            }
+
+            .hero-content p {
+                font-size: 14px;
+            }
+
+            .contact-main {
+                padding: 70px 0 85px;
+            }
+
+            .contact-info h2 {
+                font-size: 39px;
+            }
+
+            .contact-form-box {
+                padding: 28px 22px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .quick-section {
+                margin-top: 70px;
+                padding-top: 55px;
+            }
+
+            .quick-header h2 {
+                font-size: 31px;
+            }
+
+            .quick-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-cta {
+                padding: 70px 0;
+            }
+
+            .cta-content h2 {
+                font-size: 37px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header" id="header">
+
+    <div class="header-inner">
+
+        <a href="./index.html" class="logo">
+            <img
+                src="images/globeralogo.png"
+                alt="GLOBERA"
+            >
+        </a>
+
+
+        <nav class="nav" id="nav">
+
+            <a href="./index.html">
+                Anasayfa
+            </a>
+
+            <a href="./hakkimizda.html">
+                Hakkımızda
+            </a>
+
+            <a href="./hizmetler.html">
+                Hizmetler
+            </a>
+
+            <a href="./referanslar.html">
+                Referanslar
+            </a>
+
+            <a href="./kurucu.html">
+                Kurucu
+            </a>
+
+            <a href="./portfolio.html">
+                Portföy
+            </a>
+
+            <a href="./yorumlar.html">
+                Yorumlar
+            </a>
+
+            <a href="./sss.html">
+                SSS
+            </a>
+
+            <a
+                href="./iletisim.html"
+                class="active"
+            >
+                İletişim
+            </a>
+
+            <a
+                href="./teklif-al.html"
+                class="nav-button"
+            >
+                Teklif Al
+            </a>
+
+        </nav>
+
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            type="button"
+            aria-label="Menüyü Aç"
+        >
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="contact-hero">
+
+    <div class="hero-inner">
+
+        <div class="hero-content">
+
+            <div class="hero-kicker">
+                GLOBERA / İLETİŞİM
+            </div>
+
+            <h1>
+                Global hedefleriniz<br>
+                <span>için konuşalım.</span>
+            </h1>
+
+            <p>
+                İşletmenizin uluslararası pazarlara açılma
+                hedeflerini paylaşın. GLOBERA olarak
+                ihtiyaçlarınızı analiz ederek size uygun
+                stratejiyi birlikte oluşturalım.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT MAIN
+===================================================== -->
+
+<main class="contact-main">
+
+    <div class="contact-grid">
+
+
+        <!-- SOL TARAF -->
+
+        <section class="contact-info">
+
+            <div class="section-label">
+                BİZE ULAŞIN
+            </div>
+
+            <h2>
+                Doğru adım,<br>
+                doğru iletişimle başlar.
+            </h2>
+
+            <p class="contact-info-intro">
+                İhracat, dış ticaret, uluslararası pazar
+                araştırması, lojistik veya büyüme
+                stratejiniz hakkında bizimle iletişime
+                geçebilirsiniz.
+            </p>
+
+
+            <div class="info-list">
+
+
+                <div class="info-item">
+
+                    <div class="info-icon">
+                        @
+                    </div>
+
+                    <div>
+                        <h3>
+                            E-posta
+                        </h3>
+
+                        <a href="mailto:ebraratar992@gmail.com">
+                            ebraratar992@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <div class="info-icon">
+                        ☎
+                    </div>
+
+                    <div>
+                        <h3>
+                            Telefon
+                        </h3>
+
+                        <a href="tel:+905466623449">
+                            0546 662 34 49
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <div class="info-icon">
+                        ◉
+                    </div>
+
+                    <div>
+                        <h3>
+                            Ofis
+                        </h3>
+
+                        <p>
+                            Samsun / Türkiye
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="info-item">
+
+                    <div class="info-icon">
+                        ✓
+                    </div>
+
+                    <div>
+                        <h3>
+                            Çalışma Saatleri
+                        </h3>
+
+                        <p>
+                            Hafta içi · 09:00 – 18:00
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SAĞ TARAF -->
+
+        <section class="contact-form-box">
+
+            <div class="form-header">
+
+                <div class="section-label">
+                    İLETİŞİM FORMU
+                </div>
+
+                <h2>
+                    Bize mesaj gönderin.
+                </h2>
+
+                <p>
+                    Formu doldurun, ihtiyaçlarınızı
+                    değerlendirelim ve size en kısa sürede
+                    geri dönüş yapalım.
+                </p>
+
+            </div>
+
+
+            <form id="contactForm">
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Ad Soyad
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Adınız ve soyadınız"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            E-posta
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="ornek@email.com"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Telefon
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="05XX XXX XX XX"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="service">
+                            Hizmet
+                        </label>
+
+                        <select
+                            id="service"
+                            name="service"
+                        >
+
+                            <option value="">
+                                Hizmet seçiniz
+                            </option>
+
+                            <option>
+                                İhracat Danışmanlığı
+                            </option>
+
+                            <option>
+                                Uluslararası Pazar Araştırması
+                            </option>
+
+                            <option>
+                                Dış Ticaret Stratejisi
+                            </option>
+
+                            <option>
+                                Lojistik Danışmanlığı
+                            </option>
+
+                            <option>
+                                Devlet Destekleri
+                            </option>
+
+                            <option>
+                                Diğer
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        Konu
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Mesajınızın konusu"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Mesajınız
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="İşletmeniz ve ihtiyaçlarınız hakkında kısaca bilgi verin..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="form-submit"
+                >
+                    MESAJI GÖNDER →
+                </button>
+
+                <p class="form-note">
+                    Gönder butonuna bastığınızda e-posta
+                    uygulamanız üzerinden mesajınızı
+                    iletebilirsiniz.
+                </p>
+
+            </form>
+
+        </section>
+
+    </div>
+
+
+    <!-- =================================================
+         QUICK LINKS
+    ================================================= -->
+
+    <section class="quick-section">
+
+        <div class="quick-header">
+
+            <div class="section-label">
+                HIZLI ERİŞİM
+            </div>
+
+            <h2>
+                Size nasıl yardımcı olabiliriz?
+            </h2>
+
+            <p>
+                İhtiyacınız olan bölüme hızlıca ulaşın.
+            </p>
+
+        </div>
+
+
+        <div class="quick-grid">
+
+
+            <a
+                href="./teklif-al.html"
+                class="quick-card"
+            >
+
+                <div class="quick-number">
+                    01 / TEKLİF
+                </div>
+
+                <h3>
+                    Teklif Al
+                </h3>
+
+                <p>
+                    İhtiyacınıza özel profesyonel bir
+                    danışmanlık teklifi oluşturun.
+                </p>
+
+                <span class="quick-arrow">
+                    →
+                </span>
+
+            </a>
+
+
+            <a
+                href="./hizmetler.html"
+                class="quick-card"
+            >
+
+                <div class="quick-number">
+                    02 / HİZMETLER
+                </div>
+
+                <h3>
+                    Hizmetlerimizi İnceleyin
+                </h3>
+
+                <p>
+                    İhracat ve dış ticaret alanındaki
+                    çözümlerimizi keşfedin.
+                </p>
+
+                <span class="quick-arrow">
+                    →
+                </span>
+
+            </a>
+
+
+            <a
+                href="./randevu.html"
+                class="quick-card"
+            >
+
+                <div class="quick-number">
+                    03 / RANDEVU
+                </div>
+
+                <h3>
+                    Randevu Oluştur
+                </h3>
+
+                <p>
+                    Görüşme planlamak için randevu
+                    sayfamızı ziyaret edin.
+                </p>
+
+                <span class="quick-arrow">
+                    →
+                </span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="contact-cta">
+
+    <div class="cta-inner">
+
+        <div class="cta-content">
+
+            <div class="cta-label">
+                GLOBAL YOLCULUĞUNUZU BAŞLATIN
+            </div>
+
+            <h2>
+                İşletmenizi birlikte
+                dünyaya taşıyalım.
+            </h2>
+
+            <p>
+                Hedeflerinizi paylaşın. GLOBERA olarak
+                uluslararası büyüme yolculuğunuzda
+                yanınızda olalım.
+            </p>
+
+        </div>
+
+
+        <a
+            href="./teklif-al.html"
+            class="cta-button"
+        >
+            Teklif Al
+            <span>→</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="footer-inner">
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <a
+                    href="./index.html"
+                    class="footer-logo"
+                >
+
+                    <img
+                        src="images/globeralogo.png"
+                        alt="GLOBERA"
+                    >
+
+                </a>
+
+                <p class="footer-description">
+                    Yerelden Küresele, Globera Güvencesiyle.
+                    Profesyonel dış ticaret ve ihracat
+                    danışmanlığı.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    GLOBERA
+                </h4>
+
+                <a href="./hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="./kurucu.html">
+                    Kurucu
+                </a>
+
+                <a href="./referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="./portfolio.html">
+                    Portföy
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    HIZLI ERİŞİM
+                </h4>
+
+                <a href="./hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="./yorumlar.html">
+                    Yorumlar
+                </a>
+
+                <a href="./sss.html">
+                    SSS
+                </a>
+
+                <a href="./randevu.html">
+                    Randevu
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    İLETİŞİM
+                </h4>
+
+                <a href="mailto:ebraratar992@gmail.com">
+                    ebraratar992@gmail.com
+                </a>
+
+                <a href="tel:+905466623449">
+                    0546 662 34 49
+                </a>
+
+                <p>
+                    Samsun / Türkiye
+                </p>
+
+                <a href="./iletisim.html">
+                    İletişim →
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 GLOBERA. Tüm hakları saklıdır.
+            </span>
+
+            <span>
+                Yerelden Küresele, Globera Güvencesiyle.
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+    /* =========================
+       MOBİL MENÜ
+    ========================= */
+
+    const menuButton =
+        document.getElementById("menuButton");
+
+    const nav =
+        document.getElementById("nav");
+
+    if (menuButton && nav) {
+
+        menuButton.addEventListener("click", function () {
+
+            nav.classList.toggle("active");
+
+        });
+
+
+        document.querySelectorAll(".nav a").forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                nav.classList.remove("active");
+
+            });
+
+        });
+
+
+        document.addEventListener("click", function(event) {
+
+            if (
+                nav.classList.contains("active") &&
+                !nav.contains(event.target) &&
+                !menuButton.contains(event.target)
+            ) {
+
+                nav.classList.remove("active");
+
+            }
+
+        });
+
+    }
+
+
+    /* =========================
+       HEADER SCROLL
+    ========================= */
+
+    const header =
+        document.getElementById("header");
+
+    if (header) {
+
+        window.addEventListener("scroll", function() {
+
+            if (window.scrollY > 30) {
+
+                header.style.background =
+                    "rgba(255,255,255,0.99)";
+
+                header.style.boxShadow =
+                    "0 8px 25px rgba(0,0,0,0.06)";
+
+            } else {
+
+                header.style.background =
+                    "rgba(255,255,255,0.96)";
+
+                header.style.boxShadow =
+                    "none";
+
+            }
+
+        });
+
+    }
+
+
+    /* =========================
+       CONTACT FORM
+    ========================= */
+
+    const contactForm =
+        document.getElementById("contactForm");
+
+    if (contactForm) {
+
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name =
+                document.getElementById("name").value.trim();
+
+            const email =
+                document.getElementById("email").value.trim();
+
+            const phone =
+                document.getElementById("phone").value.trim();
+
+            const service =
+                document.getElementById("service").value.trim();
+
+            const subject =
+                document.getElementById("subject").value.trim();
+
+            const message =
+                document.getElementById("message").value.trim();
+
+
+            const emailSubject =
+                subject ||
+                "GLOBERA İletişim Talebi";
+
+
+            const emailBody =
+                "Ad Soyad: " + name + "\n\n" +
+                "E-posta: " + email + "\n\n" +
+                "Telefon: " + phone + "\n\n" +
+                "Hizmet: " + service + "\n\n" +
+                "Mesaj:\n" + message;
+
+
+            const mailtoLink =
+                "mailto:ebraratar992@gmail.com" +
+                "?subject=" +
+                encodeURIComponent(emailSubject) +
+                "&body=" +
+                encodeURIComponent(emailBody);
+
+
+            window.location.href = mailtoLink;
+
+        });
+
+    }
+
+</script>
+
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>

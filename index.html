@@ -1,0 +1,2549 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GLOBERA | Yerelden Küresele</title>
+
+    <meta
+        name="description"
+        content="GLOBERA, işletmelerin uluslararası pazarlara açılmasını sağlayan profesyonel dış ticaret ve ihracat danışmanlığı."
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =========================================================
+           INDEX SAYFASI
+           ========================================================= */
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+
+        /* =========================================================
+           HERO
+           ========================================================= */
+
+        .hero {
+            position: relative;
+            min-height: calc(100vh - 82px);
+            height: 850px;
+            max-height: 950px;
+            overflow: hidden;
+            background: #08101c;
+        }
+
+        .hero-video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(5,11,20,0.92) 0%,
+                    rgba(5,11,20,0.72) 42%,
+                    rgba(5,11,20,0.25) 100%
+                );
+            z-index: 1;
+        }
+
+        .hero-overlay::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(
+                    180deg,
+                    rgba(0,0,0,0.2),
+                    transparent 55%,
+                    rgba(0,0,0,0.45)
+                );
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            width: min(1380px, 92%);
+            height: 100%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 760px;
+            padding-top: 50px;
+        }
+
+        .hero-kicker {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            color: #d49aa8;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 4px;
+            margin-bottom: 25px;
+        }
+
+        .hero-kicker::before {
+            content: "";
+            width: 42px;
+            height: 2px;
+            background: #a32143;
+        }
+
+        .hero h1 {
+            color: #ffffff;
+            font-size: clamp(55px, 7vw, 100px);
+            line-height: 0.95;
+            letter-spacing: -5px;
+            font-weight: 800;
+            margin-bottom: 30px;
+        }
+
+        .hero h1 span {
+            color: #b3294c;
+        }
+
+        .hero-description {
+            color: #d3d8e0;
+            max-width: 600px;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 37px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 13px;
+            flex-wrap: wrap;
+        }
+
+        .hero-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 185px;
+            padding: 16px 24px;
+            font-size: 13px;
+            font-weight: 800;
+            transition: 0.3s ease;
+        }
+
+        .hero-button-primary {
+            background: #8f1733;
+            color: #ffffff;
+        }
+
+        .hero-button-primary:hover {
+            background: #a72243;
+            transform: translateY(-2px);
+        }
+
+        .hero-button-secondary {
+            border: 1px solid rgba(255,255,255,0.35);
+            color: #ffffff;
+            background: rgba(255,255,255,0.05);
+        }
+
+        .hero-button-secondary:hover {
+            background: #ffffff;
+            color: #111827;
+        }
+
+        .hero-bottom {
+            position: absolute;
+            bottom: 38px;
+            left: 0;
+            right: 0;
+            z-index: 3;
+        }
+
+        .hero-bottom-inner {
+            width: min(1380px, 92%);
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hero-scroll {
+            color: rgba(255,255,255,0.65);
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero-location {
+            color: rgba(255,255,255,0.65);
+            font-size: 11px;
+        }
+
+
+        /* =========================================================
+           ABOUT INTRO
+           ========================================================= */
+
+        .intro {
+            padding: 125px 0;
+            background: #ffffff;
+        }
+
+        .container {
+            width: min(1180px, 92%);
+            margin: auto;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 0.75fr 1.25fr;
+            gap: 100px;
+            align-items: start;
+        }
+
+        .eyebrow {
+            color: #8f1733;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .intro h2 {
+            font-size: clamp(38px, 4vw, 58px);
+            line-height: 1.02;
+            letter-spacing: -2.5px;
+            color: #111827;
+        }
+
+        .intro-text {
+            color: #667085;
+            font-size: 17px;
+            line-height: 1.95;
+        }
+
+        .intro-text strong {
+            color: #111827;
+        }
+
+
+        /* =========================================================
+           GLOBERA RAKAMLARLA
+           ========================================================= */
+
+        .stats {
+            position: relative;
+            padding: 95px 0;
+            background: #f5f6f8;
+            overflow: hidden;
+        }
+
+        .stats::before {
+            content: "GLOBERA";
+            position: absolute;
+            right: -70px;
+            bottom: -65px;
+            font-size: 170px;
+            line-height: 1;
+            font-weight: 900;
+            letter-spacing: -10px;
+            color: rgba(17, 24, 39, 0.025);
+            pointer-events: none;
+        }
+
+        .stats-header {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 55px;
+        }
+
+        .stats-header .eyebrow {
+            margin-bottom: 15px;
+        }
+
+        .stats-header h2 {
+            margin: 0 0 17px;
+            color: #111827;
+            font-size: clamp(36px, 4vw, 54px);
+            line-height: 1;
+            letter-spacing: -2.5px;
+        }
+
+        .stats-header p {
+            max-width: 570px;
+            margin: 0 auto;
+            color: #727c8b;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .stats-grid {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .stat-card {
+            position: relative;
+            min-height: 330px;
+            padding: 0;
+            background: #ffffff;
+            border: 1px solid #e3e6eb;
+            overflow: hidden;
+            transition:
+                transform 0.4s ease,
+                box-shadow 0.4s ease,
+                border-color 0.4s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+            border-color: #d2a0ad;
+            box-shadow: 0 22px 55px rgba(10,20,35,0.12);
+        }
+
+        .stat-image {
+            position: relative;
+            height: 155px;
+            overflow: hidden;
+            background: #111827;
+        }
+
+        .stat-image::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(
+                    180deg,
+                    rgba(8,16,28,0.02),
+                    rgba(8,16,28,0.48)
+                );
+            pointer-events: none;
+        }
+
+        .stat-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .stat-card:hover .stat-image img {
+            transform: scale(1.06);
+        }
+
+        .stat-content {
+            padding: 25px 25px 27px;
+        }
+
+        .stat-number {
+            color: #8f1733;
+            font-size: clamp(40px, 4vw, 54px);
+            line-height: 0.95;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 11px;
+        }
+
+        .stat-title {
+            color: #111827;
+            font-size: 16px;
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 8px;
+        }
+
+        .stat-description {
+            color: #7a8492;
+            font-size: 12px;
+            line-height: 1.65;
+        }
+
+
+        /* =========================================================
+           FEATURED SERVICES
+           ========================================================= */
+
+        .featured {
+            background: #ffffff;
+            padding: 120px 0;
+        }
+
+        .section-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .section-top h2 {
+            font-size: clamp(38px, 4vw, 57px);
+            line-height: 1;
+            letter-spacing: -2.5px;
+            color: #111827;
+        }
+
+        .section-top p {
+            max-width: 430px;
+            color: #737d8c;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .service-preview-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-preview {
+            background: #ffffff;
+            border: 1px solid #e6e8ec;
+            transition: 0.4s ease;
+        }
+
+        .service-preview:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 22px 50px rgba(10,20,35,0.10);
+            border-color: #d8a6b1;
+        }
+
+        .service-preview-image {
+            height: 230px;
+            overflow: hidden;
+        }
+
+        .service-preview-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.6s ease;
+        }
+
+        .service-preview:hover img {
+            transform: scale(1.05);
+        }
+
+        .service-preview-content {
+            padding: 27px;
+        }
+
+        .service-preview-number {
+            color: #8f1733;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 13px;
+        }
+
+        .service-preview h3 {
+            font-size: 21px;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .service-preview p {
+            color: #727c8b;
+            font-size: 13px;
+            line-height: 1.75;
+            margin-bottom: 20px;
+        }
+
+        .service-link {
+            color: #8f1733;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .services-button-area {
+            display: flex;
+            justify-content: center;
+            margin-top: 48px;
+        }
+
+        .dark-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 25px;
+            padding: 17px 25px;
+            background: #111827;
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 800;
+            transition: 0.3s ease;
+        }
+
+        .dark-button:hover {
+            background: #8f1733;
+            transform: translateY(-2px);
+        }
+
+
+        /* =========================================================
+           WHY GLOBERA
+           ========================================================= */
+
+        .why {
+            padding: 125px 0;
+            background: #f5f6f8;
+        }
+
+        .why-header {
+            max-width: 650px;
+            margin-bottom: 65px;
+        }
+
+        .why-header h2 {
+            font-size: clamp(38px, 4vw, 58px);
+            line-height: 1.02;
+            letter-spacing: -2.5px;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .why-card {
+            padding: 40px 35px 35px 0;
+            border-right: 1px solid #e5e7eb;
+        }
+
+        .why-card:not(:first-child) {
+            padding-left: 35px;
+        }
+
+        .why-card:last-child {
+            border-right: none;
+        }
+
+        .why-number {
+            color: #8f1733;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 28px;
+        }
+
+        .why-card h3 {
+            font-size: 22px;
+            margin-bottom: 14px;
+        }
+
+        .why-card p {
+            color: #727c8b;
+            font-size: 14px;
+            line-height: 1.85;
+        }
+
+
+        /* =========================================================
+           CTA
+           ========================================================= */
+
+        .cta {
+            background: #09111e;
+            padding: 125px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: "GLOBERA";
+            position: absolute;
+            right: -80px;
+            bottom: -80px;
+            font-size: 180px;
+            font-weight: 900;
+            letter-spacing: -10px;
+            color: rgba(255,255,255,0.025);
+            pointer-events: none;
+        }
+
+        .cta-inner {
+            width: min(1180px, 92%);
+            margin: auto;
+            position: relative;
+            z-index: 2;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .cta-content {
+            max-width: 720px;
+        }
+
+        .cta .eyebrow {
+            color: #c88d9b;
+        }
+
+        .cta h2 {
+            color: #ffffff;
+            font-size: clamp(42px, 5vw, 68px);
+            line-height: 1;
+            letter-spacing: -3px;
+            margin-bottom: 22px;
+        }
+
+        .cta p {
+            color: #9da7b6;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .cta-button {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 30px;
+            background: #8f1733;
+            color: #ffffff;
+            padding: 19px 27px;
+            font-size: 13px;
+            font-weight: 800;
+            transition: 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #a72243;
+            transform: translateY(-3px);
+        }
+
+
+        /* =========================================================
+           FOOTER
+           ========================================================= */
+
+        .footer {
+            background: #050a11;
+            color: #ffffff;
+            padding: 65px 0 25px;
+        }
+
+        .footer-inner {
+            width: min(1380px, 92%);
+            margin: auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr 1fr;
+            gap: 60px;
+            padding-bottom: 50px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer-logo img {
+            width: 135px;
+            filter: brightness(0) invert(1);
+            margin-bottom: 18px;
+        }
+
+        .footer-description {
+            max-width: 350px;
+            color: #7f8998;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .footer-column h4 {
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        .footer-column a,
+        .footer-column p {
+            display: block;
+            color: #7f8998;
+            font-size: 12px;
+            margin-bottom: 11px;
+            transition: 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: #ffffff;
+            transform: translateX(3px);
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding-top: 22px;
+            color: #596373;
+            font-size: 10px;
+        }
+
+
+        /* =========================================================
+           TABLET
+           ========================================================= */
+
+        @media (max-width: 1150px) {
+
+            .hero h1 {
+                font-size: 76px;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1.4fr 1fr 1fr;
+            }
+        }
+
+
+        /* =========================================================
+           MOBİL
+           ========================================================= */
+
+        @media (max-width: 900px) {
+
+            .hero {
+                min-height: calc(100vh - 74px);
+                height: 760px;
+            }
+
+            .intro-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .section-top {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .service-preview-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .why-card,
+            .why-card:not(:first-child) {
+                padding: 35px 0;
+                border-right: none;
+                border-bottom: 1px solid #e5e7eb;
+            }
+
+            .why-card:last-child {
+                border-bottom: none;
+            }
+
+            .cta-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+
+        /* =========================================================
+           TELEFON
+           ========================================================= */
+
+        @media (max-width: 600px) {
+
+            .hero {
+                height: 720px;
+            }
+
+            .hero-content {
+                padding-top: 60px;
+            }
+
+            .hero h1 {
+                font-size: 54px;
+                letter-spacing: -3px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .hero-button {
+                width: 100%;
+                max-width: 260px;
+            }
+
+            .hero-bottom {
+                display: none;
+            }
+
+            .intro,
+            .featured,
+            .why {
+                padding: 80px 0;
+            }
+
+            .stats {
+                padding: 75px 0;
+            }
+
+            .stats-header {
+                margin-bottom: 35px;
+            }
+
+            .stats-header h2 {
+                font-size: 38px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+
+            .stat-card {
+                min-height: 280px;
+            }
+
+            .stat-image {
+                height: 125px;
+            }
+
+            .stat-content {
+                padding: 20px 17px 22px;
+            }
+
+            .stat-number {
+                font-size: 39px;
+            }
+
+            .stat-title {
+                font-size: 14px;
+            }
+
+            .stat-description {
+                font-size: 11px;
+            }
+
+            .service-preview-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-preview-image {
+                height: 245px;
+            }
+
+            .cta {
+                padding: 85px 0;
+            }
+
+            .cta h2 {
+                letter-spacing: -2px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+        }
+
+
+        /* =========================================================
+           ÇOK KÜÇÜK TELEFONLAR
+           ========================================================= */
+
+        @media (max-width: 420px) {
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-card {
+                min-height: 300px;
+            }
+
+            .stat-image {
+                height: 150px;
+            }
+
+            .stat-number {
+                font-size: 46px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+<!-- =========================================================
+     SABİT GLOBERA HEADER
+========================================================= -->
+
+<header class="header" id="header">
+
+    <div class="header-inner">
+
+        <!-- LOGO -->
+        <a href="index.html" class="logo">
+
+            <img
+                src="images/globeralogo.png"
+                alt="GLOBERA"
+                width="145"
+                height="58"
+            >
+
+        </a>
+
+
+        <!-- NAV -->
+        <nav class="nav" id="nav">
+
+            <a href="index.html"
+               class="active"
+               data-lang='{
+                   "tr":"Anasayfa",
+                   "en":"Home",
+                   "ru":"Главная",
+                   "fr":"Accueil",
+                   "ar":"الرئيسية"
+               }'>
+                Anasayfa
+            </a>
+
+            <a href="hakkimizda.html"
+               data-lang='{
+                   "tr":"Hakkımızda",
+                   "en":"About Us",
+                   "ru":"О нас",
+                   "fr":"À propos",
+                   "ar":"من نحن"
+               }'>
+                Hakkımızda
+            </a>
+
+            <a href="hizmetler.html"
+               data-lang='{
+                   "tr":"Hizmetler",
+                   "en":"Services",
+                   "ru":"Услуги",
+                   "fr":"Services",
+                   "ar":"الخدمات"
+               }'>
+                Hizmetler
+            </a>
+
+            <a href="referanslar.html"
+               data-lang='{
+                   "tr":"Referanslar",
+                   "en":"References",
+                   "ru":"Рекомендации",
+                   "fr":"Références",
+                   "ar":"مراجعنا"
+               }'>
+                Referanslar
+            </a>
+
+            <a href="kurucu.html"
+               data-lang='{
+                   "tr":"Kurucu",
+                   "en":"Founder",
+                   "ru":"Основатель",
+                   "fr":"Fondateur",
+                   "ar":"المؤسس"
+               }'>
+                Kurucu
+            </a>
+
+            <a href="portfolio.html"
+               data-lang='{
+                   "tr":"Portföy",
+                   "en":"Portfolio",
+                   "ru":"Портфолио",
+                   "fr":"Portfolio",
+                   "ar":"أعمالنا"
+               }'>
+                Portföy
+            </a>
+
+            <a href="yorumlar.html"
+               data-lang='{
+                   "tr":"Yorumlar",
+                   "en":"Reviews",
+                   "ru":"Отзывы",
+                   "fr":"Avis",
+                   "ar":"التقييمات"
+               }'>
+                Yorumlar
+            </a>
+
+            <a href="sss.html"
+               data-lang='{
+                   "tr":"SSS",
+                   "en":"FAQ",
+                   "ru":"FAQ",
+                   "fr":"FAQ",
+                   "ar":"الأسئلة الشائعة"
+               }'>
+                SSS
+            </a>
+
+            <a href="iletisim.html"
+               data-lang='{
+                   "tr":"İletişim",
+                   "en":"Contact",
+                   "ru":"Контакты",
+                   "fr":"Contact",
+                   "ar":"اتصل بنا"
+               }'>
+                İletişim
+            </a>
+
+            <a href="teklif-al.html"
+               class="nav-button"
+               data-lang='{
+                   "tr":"Teklif Al",
+                   "en":"Get a Quote",
+                   "ru":"Получить предложение",
+                   "fr":"Demander un devis",
+                   "ar":"احصل على عرض"
+               }'>
+                Teklif Al
+            </a>
+
+        </nav>
+
+
+        <!-- MOBİL MENÜ -->
+        <button
+            class="menu-button"
+            id="menuButton"
+            type="button"
+            aria-label="Menüyü Aç"
+        >
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     HEADER'I DİL DEĞİŞİMİNDEN BAĞIMSIZ SABİTLE
+========================================================= -->
+
+<style>
+
+    /* ANA HEADER */
+    #header {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+
+        width: 100% !important;
+        height: 82px !important;
+        min-height: 82px !important;
+        max-height: 82px !important;
+
+        z-index: 99999 !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* HEADER İÇİ */
+    #header .header-inner {
+        position: relative !important;
+
+        width: min(1380px, 92%) !important;
+        height: 82px !important;
+
+        margin: 0 auto !important;
+        padding: 0 !important;
+
+        display: block !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* =====================================================
+       LOGO
+    ===================================================== */
+
+    #header .logo {
+        position: absolute !important;
+
+        left: 0 !important;
+        top: 0 !important;
+
+        width: 150px !important;
+        min-width: 150px !important;
+        max-width: 150px !important;
+
+        height: 82px !important;
+        min-height: 82px !important;
+        max-height: 82px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+
+        flex: none !important;
+
+        transform: none !important;
+    }
+
+
+    #header .logo img {
+        display: block !important;
+
+        width: 145px !important;
+        min-width: 145px !important;
+        max-width: 145px !important;
+
+        height: 58px !important;
+        min-height: 58px !important;
+        max-height: 58px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        object-fit: contain !important;
+
+        transform: none !important;
+    }
+
+
+    /* =====================================================
+       NAV
+    ===================================================== */
+
+    #header .nav {
+        position: absolute !important;
+
+        top: 0 !important;
+        right: 0 !important;
+
+        height: 82px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+
+        flex: none !important;
+
+        white-space: nowrap !important;
+
+        transform: none !important;
+    }
+
+
+    /* NAV LİNKLERİ */
+    #header .nav a {
+        flex: 0 0 auto !important;
+        flex-shrink: 0 !important;
+
+        white-space: nowrap !important;
+
+        transform: none !important;
+    }
+
+
+    /* TEKLİF AL */
+    #header .nav .nav-button {
+        flex: 0 0 auto !important;
+        flex-shrink: 0 !important;
+        white-space: nowrap !important;
+    }
+
+
+    /* DİL SEÇİCİ */
+    #header .globera-language-selector {
+        flex: 0 0 auto !important;
+        flex-shrink: 0 !important;
+
+        white-space: nowrap !important;
+
+        transform: none !important;
+    }
+
+
+    /* HEADER HER ZAMAN SOLDAN SAĞA */
+    #header,
+    #header .header-inner,
+    #header .nav {
+        direction: ltr !important;
+    }
+
+
+    /* =====================================================
+       MOBİL
+    ===================================================== */
+
+    @media (max-width: 900px) {
+
+        #header {
+            height: 74px !important;
+            min-height: 74px !important;
+            max-height: 74px !important;
+        }
+
+        #header .header-inner {
+            height: 74px !important;
+            width: 94% !important;
+        }
+
+        #header .logo {
+            width: 130px !important;
+            min-width: 130px !important;
+            max-width: 130px !important;
+
+            height: 74px !important;
+            min-height: 74px !important;
+            max-height: 74px !important;
+        }
+
+        #header .logo img {
+            width: 125px !important;
+            min-width: 125px !important;
+            max-width: 125px !important;
+
+            height: 50px !important;
+            min-height: 50px !important;
+            max-height: 50px !important;
+        }
+
+        #header .nav {
+            height: auto !important;
+        }
+
+    }
+
+</style>
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+
+<section class="hero">
+
+    <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+    >
+
+        <source
+            src="images/globerareklam.mp4"
+            type="video/mp4"
+        >
+
+    </video>
+
+
+    <div class="hero-overlay"></div>
+
+
+    <div class="hero-inner">
+
+        <div class="hero-content">
+
+            <div class="hero-kicker"
+                 data-lang='{
+                     "tr":"GLOBERA / GLOBAL TRADE",
+                     "en":"GLOBERA / GLOBAL TRADE",
+                     "ru":"GLOBERA / МИРОВАЯ ТОРГОВЛЯ",
+                     "fr":"GLOBERA / COMMERCE MONDIAL",
+                     "ar":"GLOBERA / التجارة العالمية"
+                 }'>
+                GLOBERA / GLOBAL TRADE
+            </div>
+
+
+            <h1>
+                <span data-lang='{
+                    "tr":"Yerelden",
+                    "en":"From Local",
+                    "ru":"От локального",
+                    "fr":"Du local",
+                    "ar":"من المحلي"
+                }'>Yerelden</span><br>
+
+                <span data-lang='{
+                    "tr":"Küresele.",
+                    "en":"To Global.",
+                    "ru":"к глобальному.",
+                    "fr":"au mondial.",
+                    "ar":"إلى العالمي."
+                }'>Küresele.</span>
+            </h1>
+
+
+            <p class="hero-description"
+               data-lang='{
+                   "tr":"İşletmenizi uluslararası pazarlara taşıyan, strateji ve sonuç odaklı profesyonel dış ticaret danışmanlığı.",
+                   "en":"Professional foreign trade consultancy that takes your business to international markets with a strategy and results-oriented approach.",
+                   "ru":"Профессиональный консалтинг по внешней торговле, который выводит ваш бизнес на международные рынки с помощью стратегического и ориентированного на результат подхода.",
+                   "fr":"Un conseil professionnel en commerce extérieur qui accompagne votre entreprise vers les marchés internationaux avec une approche stratégique et axée sur les résultats.",
+                   "ar":"استشارات احترافية في التجارة الخارجية تساعد أعمالكم على الوصول إلى الأسواق الدولية من خلال نهج استراتيجي يركز على النتائج."
+               }'>
+                İşletmenizi uluslararası pazarlara taşıyan,
+                strateji ve sonuç odaklı profesyonel
+                dış ticaret danışmanlığı.
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="hizmetler.html"
+                    class="hero-button hero-button-primary"
+                    data-lang='{
+                        "tr":"Hizmetleri Keşfet →",
+                        "en":"Explore Services →",
+                        "ru":"Изучить услуги →",
+                        "fr":"Découvrir nos services →",
+                        "ar":"اكتشف خدماتنا ←"
+                    }'
+                >
+                    Hizmetleri Keşfet →
+                </a>
+
+
+                <a
+                    href="hakkimizda.html"
+                    class="hero-button hero-button-secondary"
+                    data-lang='{
+                        "tr":"GLOBERA’yı Tanıyın",
+                        "en":"Discover GLOBERA",
+                        "ru":"Познакомьтесь с GLOBERA",
+                        "fr":"Découvrez GLOBERA",
+                        "ar":"تعرّف على GLOBERA"
+                    }'
+                >
+                    GLOBERA'yı Tanıyın
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-bottom">
+
+        <div class="hero-bottom-inner">
+
+            <span
+                class="hero-scroll"
+                data-lang='{
+                    "tr":"Aşağı Kaydır",
+                    "en":"Scroll Down",
+                    "ru":"Прокрутите вниз",
+                    "fr":"Faites défiler",
+                    "ar":"مرر للأسفل"
+                }'>
+                Aşağı Kaydır
+            </span>
+
+            <span class="hero-location">
+                Samsun · Türkiye
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     INTRO
+     ========================================================= -->
+
+<section class="intro">
+
+    <div class="container">
+
+        <div class="intro-grid">
+
+            <div>
+
+                <div class="eyebrow"
+                     data-lang='{
+                         "tr":"GLOBERA HAKKINDA",
+                         "en":"ABOUT GLOBERA",
+                         "ru":"О GLOBERA",
+                         "fr":"À PROPOS DE GLOBERA",
+                         "ar":"عن GLOBERA"
+                     }'>
+                    GLOBERA HAKKINDA
+                </div>
+
+                <h2>
+                    <span data-lang='{
+                        "tr":"Global büyüme",
+                        "en":"The right direction",
+                        "ru":"Правильное направление",
+                        "fr":"La bonne direction",
+                        "ar":"الاتجاه الصحيح"
+                    }'>Global büyüme</span><br>
+
+                    <span data-lang='{
+                        "tr":"için doğru yön.",
+                        "en":"for global growth.",
+                        "ru":"для глобального роста.",
+                        "fr":"pour une croissance mondiale.",
+                        "ar":"للنمو العالمي."
+                    }'>için doğru yön.</span>
+                </h2>
+
+            </div>
+
+
+            <div>
+
+                <p class="intro-text">
+                    <strong>GLOBERA</strong>,
+                    <span data-lang='{
+                        "tr":"işletmelerin uluslararası pazarlara açılma süreçlerini stratejik, sistemli ve sürdürülebilir bir şekilde yönetmelerine yardımcı olur.",
+                        "en":"helps businesses manage their international expansion processes strategically, systematically and sustainably.",
+                        "ru":"помогает компаниям стратегически, системно и устойчиво управлять процессами выхода на международные рынки.",
+                        "fr":"aide les entreprises à gérer leur développement international de manière stratégique, structurée et durable.",
+                        "ar":"تساعد الشركات على إدارة عمليات التوسع في الأسواق الدولية بطريقة استراتيجية ومنهجية ومستدامة."
+                    }'>
+                        işletmelerin uluslararası pazarlara açılma süreçlerini
+                        stratejik, sistemli ve sürdürülebilir bir şekilde
+                        yönetmelerine yardımcı olur.
+                    </span>
+                </p>
+
+
+                <br>
+
+
+                <p class="intro-text"
+                   data-lang='{
+                       "tr":"Pazar araştırmasından ihracat stratejisine, lojistikten devlet desteklerine kadar dış ticaretin farklı aşamalarını tek bir profesyonel yaklaşım altında birleştiriyoruz.",
+                       "en":"From market research and export strategy to logistics and government incentives, we bring together different stages of foreign trade under one professional approach.",
+                       "ru":"От исследования рынка и экспортной стратегии до логистики и государственных программ поддержки — мы объединяем различные этапы внешней торговли в рамках единого профессионального подхода.",
+                       "fr":"De l’étude de marché et de la stratégie d’exportation à la logistique et aux aides publiques, nous réunissons les différentes étapes du commerce extérieur dans une approche professionnelle unique.",
+                       "ar":"من أبحاث السوق واستراتيجية التصدير إلى الخدمات اللوجستية والدعم الحكومي، نجمع مختلف مراحل التجارة الخارجية ضمن نهج احترافي متكامل."
+                   }'>
+                    Pazar araştırmasından ihracat stratejisine,
+                    lojistikten devlet desteklerine kadar dış ticaretin
+                    farklı aşamalarını tek bir profesyonel yaklaşım
+                    altında birleştiriyoruz.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     GLOBERA RAKAMLARLA
+     ========================================================= -->
+
+<section class="stats">
+
+    <div class="container">
+
+        <div class="stats-header">
+
+            <div class="eyebrow"
+                 data-lang='{
+                     "tr":"GLOBERA RAKAMLARLA",
+                     "en":"GLOBERA IN NUMBERS",
+                     "ru":"GLOBERA В ЦИФРАХ",
+                     "fr":"GLOBERA EN CHIFFRES",
+                     "ar":"GLOBERA بالأرقام"
+                 }'>
+                GLOBERA RAKAMLARLA
+            </div>
+
+            <h2 data-lang='{
+                "tr":"Deneyimimizi rakamlarla anlatıyoruz.",
+                "en":"We tell our experience through numbers.",
+                "ru":"Наш опыт в цифрах.",
+                "fr":"Notre expérience en chiffres.",
+                "ar":"نعبّر عن خبرتنا بالأرقام."
+            }'>
+                Deneyimimizi rakamlarla anlatıyoruz.
+            </h2>
+
+            <p data-lang='{
+                "tr":"Uluslararası ticaret alanındaki çalışma kapasitemizi ve global bağlantılarımızı güçlü göstergelerle ortaya koyuyoruz.",
+                "en":"We demonstrate our international trade capacity and global connections through strong indicators.",
+                "ru":"Мы демонстрируем наши возможности в международной торговле и глобальные связи с помощью сильных показателей.",
+                "fr":"Nous mettons en avant notre capacité dans le commerce international et nos connexions mondiales à travers des indicateurs solides.",
+                "ar":"نبرز قدراتنا في مجال التجارة الدولية وشبكتنا العالمية من خلال مؤشرات قوية."
+            }'>
+                Uluslararası ticaret alanındaki çalışma kapasitemizi ve
+                global bağlantılarımızı güçlü göstergelerle ortaya koyuyoruz.
+            </p>
+
+        </div>
+
+
+        <div class="stats-grid">
+
+
+            <article class="stat-card">
+
+                <div class="stat-image">
+
+                    <img
+                        src="images/globeraodul.png"
+                        alt="GLOBERA Ödülleri"
+                    >
+
+                </div>
+
+
+                <div class="stat-content">
+
+                    <div class="stat-number">
+                        15+
+                    </div>
+
+                    <div class="stat-title"
+                         data-lang='{
+                             "tr":"Ödülümüz",
+                             "en":"Awards",
+                             "ru":"Наград",
+                             "fr":"Récompenses",
+                             "ar":"جوائز"
+                         }'>
+                        Ödülümüz
+                    </div>
+
+                    <div class="stat-description"
+                         data-lang='{
+                             "tr":"Başarılarımızı ve profesyonel çalışmalarımızı temsil eden ödüllerimiz.",
+                             "en":"Awards representing our achievements and professional work.",
+                             "ru":"Награды, отражающие наши достижения и профессиональную работу.",
+                             "fr":"Des récompenses qui représentent nos réalisations et notre travail professionnel.",
+                             "ar":"جوائز تمثل إنجازاتنا وأعمالنا المهنية."
+                         }'>
+                        Başarılarımızı ve profesyonel çalışmalarımızı
+                        temsil eden ödüllerimiz.
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <div class="stat-image">
+
+                    <img
+                        src="images/globerahizmet.png"
+                        alt="GLOBERA Hizmetleri"
+                    >
+
+                </div>
+
+
+                <div class="stat-content">
+
+                    <div class="stat-number">
+                        500+
+                    </div>
+
+                    <div class="stat-title"
+                         data-lang='{
+                             "tr":"Hizmet Sayımız",
+                             "en":"Services",
+                             "ru":"Услуг",
+                             "fr":"Services",
+                             "ar":"خدمات"
+                         }'>
+                        Hizmet Sayımız
+                    </div>
+
+                    <div class="stat-description"
+                         data-lang='{
+                             "tr":"İşletmeler için sunduğumuz profesyonel hizmet ve çözüm çalışmalarımız.",
+                             "en":"Professional services and solutions we provide for businesses.",
+                             "ru":"Профессиональные услуги и решения, которые мы предлагаем компаниям.",
+                             "fr":"Des services et solutions professionnels proposés aux entreprises.",
+                             "ar":"خدمات وحلول احترافية نقدمها للشركات."
+                         }'>
+                        İşletmeler için sunduğumuz profesyonel hizmet
+                        ve çözüm çalışmalarımız.
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <div class="stat-image">
+
+                    <img
+                        src="images/globeratedarik.png"
+                        alt="GLOBERA Tedarikçileri"
+                    >
+
+                </div>
+
+
+                <div class="stat-content">
+
+                    <div class="stat-number">
+                        120+
+                    </div>
+
+                    <div class="stat-title"
+                         data-lang='{
+                             "tr":"Tedarikçi Sayımız",
+                             "en":"Suppliers",
+                             "ru":"Поставщиков",
+                             "fr":"Fournisseurs",
+                             "ar":"موردين"
+                         }'>
+                        Tedarikçi Sayımız
+                    </div>
+
+                    <div class="stat-description"
+                         data-lang='{
+                             "tr":"Global ticaret süreçlerimizi destekleyen güçlü tedarikçi bağlantılarımız.",
+                             "en":"Strong supplier connections supporting our global trade processes.",
+                             "ru":"Надёжные связи с поставщиками, поддерживающие наши глобальные торговые процессы.",
+                             "fr":"De solides relations avec des fournisseurs qui soutiennent nos opérations commerciales mondiales.",
+                             "ar":"علاقات قوية مع الموردين تدعم عملياتنا التجارية العالمية."
+                         }'>
+                        Global ticaret süreçlerimizi destekleyen güçlü
+                        tedarikçi bağlantılarımız.
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <div class="stat-image">
+
+                    <img
+                        src="images/globeraulke.png"
+                        alt="GLOBERA Ülke Operasyonları"
+                    >
+
+                </div>
+
+
+                <div class="stat-content">
+
+                    <div class="stat-number">
+                        40+
+                    </div>
+
+                    <div class="stat-title"
+                         data-lang='{
+                             "tr":"Ülke Operasyonumuz",
+                             "en":"Countries",
+                             "ru":"Стран",
+                             "fr":"Pays",
+                             "ar":"دولة"
+                         }'>
+                        Ülke Operasyonumuz
+                    </div>
+
+                    <div class="stat-description"
+                         data-lang='{
+                             "tr":"Uluslararası ticaret operasyonlarımızın ulaştığı global pazarlar.",
+                             "en":"Global markets reached through our international trade operations.",
+                             "ru":"Глобальные рынки, охваченные нашими международными торговыми операциями.",
+                             "fr":"Les marchés mondiaux couverts par nos opérations de commerce international.",
+                             "ar":"الأسواق العالمية التي تصل إليها عملياتنا في التجارة الدولية."
+                         }'>
+                        Uluslararası ticaret operasyonlarımızın ulaştığı
+                        global pazarlar.
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FEATURED SERVICES
+     ========================================================= -->
+
+<section class="featured">
+
+    <div class="container">
+
+        <div class="section-top">
+
+            <div>
+
+                <div class="eyebrow"
+                     data-lang='{
+                         "tr":"ÇÖZÜMLERİMİZ",
+                         "en":"OUR SOLUTIONS",
+                         "ru":"НАШИ РЕШЕНИЯ",
+                         "fr":"NOS SOLUTIONS",
+                         "ar":"حلولنا"
+                     }'>
+                    ÇÖZÜMLERİMİZ
+                </div>
+
+                <h2>
+                    <span data-lang='{
+                        "tr":"Stratejiden",
+                        "en":"From strategy",
+                        "ru":"От стратегии",
+                        "fr":"De la stratégie",
+                        "ar":"من الاستراتيجية"
+                    }'>Stratejiden</span><br>
+
+                    <span data-lang='{
+                        "tr":"sonuca.",
+                        "en":"to results.",
+                        "ru":"к результату.",
+                        "fr":"aux résultats.",
+                        "ar":"إلى النتائج."
+                    }'>sonuca.</span>
+                </h2>
+
+            </div>
+
+
+            <p data-lang='{
+                "tr":"İşletmenizin uluslararası büyüme yolculuğunda ihtiyaç duyduğu temel hizmetlerden bazılarını keşfedin.",
+                "en":"Discover some of the key services your business needs on its international growth journey.",
+                "ru":"Ознакомьтесь с ключевыми услугами, необходимыми вашему бизнесу на пути международного роста.",
+                "fr":"Découvrez quelques-uns des services essentiels dont votre entreprise a besoin pour son développement international.",
+                "ar":"اكتشف بعض الخدمات الأساسية التي يحتاجها عملك في رحلة النمو الدولي."
+            }'>
+                İşletmenizin uluslararası büyüme yolculuğunda
+                ihtiyaç duyduğu temel hizmetlerden bazılarını
+                keşfedin.
+            </p>
+
+        </div>
+
+
+        <div class="service-preview-grid">
+
+
+            <article class="service-preview">
+
+                <div class="service-preview-image">
+
+                    <img
+                        src="images/ihracatdanismanligi.png"
+                        alt="İhracat Danışmanlığı"
+                    >
+
+                </div>
+
+
+                <div class="service-preview-content">
+
+                    <div class="service-preview-number">
+                        01 / <span data-lang='{
+                            "tr":"İHRACAT",
+                            "en":"EXPORT",
+                            "ru":"ЭКСПОРТ",
+                            "fr":"EXPORT",
+                            "ar":"التصدير"
+                        }'>İHRACAT</span>
+                    </div>
+
+                    <h3 data-lang='{
+                        "tr":"İhracat Danışmanlığı",
+                        "en":"Export Consultancy",
+                        "ru":"Консалтинг по экспорту",
+                        "fr":"Conseil en exportation",
+                        "ar":"استشارات التصدير"
+                    }'>
+                        İhracat Danışmanlığı
+                    </h3>
+
+                    <p data-lang='{
+                        "tr":"İhracata hazırlanma ve uluslararası pazarlara açılma sürecinizi profesyonel bir stratejiyle yönetiyoruz.",
+                        "en":"We manage your export preparation and international market entry process with a professional strategy.",
+                        "ru":"Мы профессионально управляем подготовкой к экспорту и выходом на международные рынки.",
+                        "fr":"Nous gérons votre préparation à l’exportation et votre entrée sur les marchés internationaux avec une stratégie professionnelle.",
+                        "ar":"ندير عملية الاستعداد للتصدير ودخول الأسواق الدولية من خلال استراتيجية احترافية."
+                    }'>
+                        İhracata hazırlanma ve uluslararası pazarlara
+                        açılma sürecinizi profesyonel bir stratejiyle
+                        yönetiyoruz.
+                    </p>
+
+                    <a
+                        href="hizmetler.html"
+                        class="service-link"
+                        data-lang='{
+                            "tr":"İncele →",
+                            "en":"Explore →",
+                            "ru":"Подробнее →",
+                            "fr":"Découvrir →",
+                            "ar":"استكشف ←"
+                        }'>
+                        İncele →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <article class="service-preview">
+
+                <div class="service-preview-image">
+
+                    <img
+                        src="images/uluslararasipazardanismanligi.png"
+                        alt="Uluslararası Pazar Araştırması"
+                    >
+
+                </div>
+
+
+                <div class="service-preview-content">
+
+                    <div class="service-preview-number">
+                        02 / <span data-lang='{
+                            "tr":"PAZAR",
+                            "en":"MARKET",
+                            "ru":"РЫНОК",
+                            "fr":"MARCHÉ",
+                            "ar":"السوق"
+                        }'>PAZAR</span>
+                    </div>
+
+                    <h3 data-lang='{
+                        "tr":"Uluslararası Pazar Araştırması",
+                        "en":"International Market Research",
+                        "ru":"Исследование международного рынка",
+                        "fr":"Étude de marché international",
+                        "ar":"أبحاث الأسواق الدولية"
+                    }'>
+                        Uluslararası Pazar Araştırması
+                    </h3>
+
+                    <p data-lang='{
+                        "tr":"Ürünleriniz için doğru ülkeleri ve uluslararası pazardaki fırsatları analiz ediyoruz.",
+                        "en":"We analyse the right countries and international market opportunities for your products.",
+                        "ru":"Мы анализируем подходящие страны и возможности международных рынков для вашей продукции.",
+                        "fr":"Nous analysons les pays adaptés et les opportunités des marchés internationaux pour vos produits.",
+                        "ar":"نحلل الدول المناسبة والفرص المتاحة في الأسواق الدولية لمنتجاتكم."
+                    }'>
+                        Ürünleriniz için doğru ülkeleri ve
+                        uluslararası pazardaki fırsatları
+                        analiz ediyoruz.
+                    </p>
+
+                    <a
+                        href="hizmetler.html"
+                        class="service-link"
+                        data-lang='{
+                            "tr":"İncele →",
+                            "en":"Explore →",
+                            "ru":"Подробнее →",
+                            "fr":"Découvrir →",
+                            "ar":"استكشف ←"
+                        }'>
+                        İncele →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <article class="service-preview">
+
+                <div class="service-preview-image">
+
+                    <img
+                        src="images/disticaretstratesisi.png"
+                        alt="Dış Ticaret Stratejisi"
+                    >
+
+                </div>
+
+
+                <div class="service-preview-content">
+
+                    <div class="service-preview-number">
+                        03 / <span data-lang='{
+                            "tr":"STRATEJİ",
+                            "en":"STRATEGY",
+                            "ru":"СТРАТЕГИЯ",
+                            "fr":"STRATÉGIE",
+                            "ar":"الاستراتيجية"
+                        }'>STRATEJİ</span>
+                    </div>
+
+                    <h3 data-lang='{
+                        "tr":"Dış Ticaret Stratejisi",
+                        "en":"Foreign Trade Strategy",
+                        "ru":"Стратегия внешней торговли",
+                        "fr":"Stratégie de commerce extérieur",
+                        "ar":"استراتيجية التجارة الخارجية"
+                    }'>
+                        Dış Ticaret Stratejisi
+                    </h3>
+
+                    <p data-lang='{
+                        "tr":"İşletmenizin hedeflerine uygun, ölçülebilir ve sürdürülebilir bir uluslararası büyüme planı oluşturuyoruz.",
+                        "en":"We create a measurable and sustainable international growth plan aligned with your business goals.",
+                        "ru":"Мы создаём измеримый и устойчивый план международного роста в соответствии с целями вашего бизнеса.",
+                        "fr":"Nous créons un plan de croissance internationale mesurable et durable, adapté aux objectifs de votre entreprise.",
+                        "ar":"نضع خطة نمو دولية قابلة للقياس ومستدامة ومتوافقة مع أهداف عملكم."
+                    }'>
+                        İşletmenizin hedeflerine uygun,
+                        ölçülebilir ve sürdürülebilir bir
+                        uluslararası büyüme planı oluşturuyoruz.
+                    </p>
+
+                    <a
+                        href="hizmetler.html"
+                        class="service-link"
+                        data-lang='{
+                            "tr":"İncele →",
+                            "en":"Explore →",
+                            "ru":"Подробнее →",
+                            "fr":"Découvrir →",
+                            "ar":"استكشف ←"
+                        }'>
+                        İncele →
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <div class="services-button-area">
+
+            <a
+                href="hizmetler.html"
+                class="dark-button"
+                data-lang='{
+                    "tr":"Tüm Hizmetleri Keşfet →",
+                    "en":"Explore All Services →",
+                    "ru":"Все услуги →",
+                    "fr":"Découvrir tous les services →",
+                    "ar":"اكتشف جميع الخدمات ←"
+                }'>
+                Tüm Hizmetleri Keşfet
+                <span>→</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     WHY GLOBERA
+     ========================================================= -->
+
+<section class="why">
+
+    <div class="container">
+
+        <div class="why-header">
+
+            <div class="eyebrow"
+                 data-lang='{
+                     "tr":"NEDEN GLOBERA?",
+                     "en":"WHY GLOBERA?",
+                     "ru":"ПОЧЕМУ GLOBERA?",
+                     "fr":"POURQUOI GLOBERA ?",
+                     "ar":"لماذا GLOBERA؟"
+                 }'>
+                NEDEN GLOBERA?
+            </div>
+
+            <h2 data-lang='{
+                "tr":"Uluslararası büyümeyi tesadüfe bırakmayın.",
+                "en":"Do not leave international growth to chance.",
+                "ru":"Не оставляйте международный рост на волю случая.",
+                "fr":"Ne laissez pas votre croissance internationale au hasard.",
+                "ar":"لا تتركوا نموكم الدولي للصدفة."
+            }'>
+                Uluslararası büyümeyi
+                tesadüfe bırakmayın.
+            </h2>
+
+        </div>
+
+
+        <div class="why-grid">
+
+
+            <div class="why-card">
+
+                <div class="why-number">
+                    01
+                </div>
+
+                <h3 data-lang='{
+                    "tr":"Stratejik Yaklaşım",
+                    "en":"Strategic Approach",
+                    "ru":"Стратегический подход",
+                    "fr":"Approche stratégique",
+                    "ar":"نهج استراتيجي"
+                }'>
+                    Stratejik Yaklaşım
+                </h3>
+
+                <p data-lang='{
+                    "tr":"Her işletmenin hedefi farklıdır. Bu nedenle hazır çözümler yerine işletmenize özel stratejiler oluşturuyoruz.",
+                    "en":"Every business has different goals. That is why we create strategies tailored to your business instead of ready-made solutions.",
+                    "ru":"У каждого бизнеса свои цели. Поэтому вместо готовых решений мы создаём стратегии, адаптированные под вашу компанию.",
+                    "fr":"Chaque entreprise a des objectifs différents. Nous créons donc des stratégies adaptées à votre entreprise plutôt que des solutions standard.",
+                    "ar":"لكل شركة أهداف مختلفة، لذلك نقدم استراتيجيات مصممة خصيصاً لأعمالكم بدلاً من الحلول الجاهزة."
+                }'>
+                    Her işletmenin hedefi farklıdır.
+                    Bu nedenle hazır çözümler yerine
+                    işletmenize özel stratejiler oluşturuyoruz.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-number">
+                    02
+                </div>
+
+                <h3 data-lang='{
+                    "tr":"Global Bakış",
+                    "en":"Global Perspective",
+                    "ru":"Глобальный взгляд",
+                    "fr":"Vision globale",
+                    "ar":"رؤية عالمية"
+                }'>
+                    Global Bakış
+                </h3>
+
+                <p data-lang='{
+                    "tr":"Yerel işletmelerin uluslararası pazarlardaki fırsatları görmesini ve doğru pazarlara doğru şekilde ulaşmasını sağlıyoruz.",
+                    "en":"We help local businesses identify opportunities in international markets and reach the right markets in the right way.",
+                    "ru":"Мы помогаем местным компаниям находить возможности на международных рынках и правильно выходить на подходящие рынки.",
+                    "fr":"Nous aidons les entreprises locales à identifier les opportunités sur les marchés internationaux et à atteindre les bons marchés de la bonne manière.",
+                    "ar":"نساعد الشركات المحلية على اكتشاف الفرص في الأسواق الدولية والوصول إلى الأسواق المناسبة بالطريقة الصحيحة."
+                }'>
+                    Yerel işletmelerin uluslararası pazarlardaki
+                    fırsatları görmesini ve doğru pazarlara
+                    doğru şekilde ulaşmasını sağlıyoruz.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-number">
+                    03
+                </div>
+
+                <h3 data-lang='{
+                    "tr":"Sonuç Odaklılık",
+                    "en":"Results-Oriented",
+                    "ru":"Ориентация на результат",
+                    "fr":"Axé sur les résultats",
+                    "ar":"التركيز على النتائج"
+                }'>
+                    Sonuç Odaklılık
+                </h3>
+
+                <p data-lang='{
+                    "tr":"Amacımız yalnızca danışmanlık vermek değil; işletmenizin ölçülebilir ve sürdürülebilir şekilde büyümesine katkı sağlamaktır.",
+                    "en":"Our goal is not only to provide consultancy, but also to contribute to measurable and sustainable business growth.",
+                    "ru":"Наша цель — не только предоставлять консультации, но и способствовать измеримому и устойчивому росту бизнеса.",
+                    "fr":"Notre objectif n’est pas seulement de conseiller, mais aussi de contribuer à une croissance mesurable et durable de votre entreprise.",
+                    "ar":"هدفنا ليس تقديم الاستشارات فقط، بل المساهمة في نمو أعمالكم بشكل قابل للقياس ومستدام."
+                }'>
+                    Amacımız yalnızca danışmanlık vermek değil;
+                    işletmenizin ölçülebilir ve sürdürülebilir
+                    şekilde büyümesine katkı sağlamaktır.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+
+<section class="cta">
+
+    <div class="cta-inner">
+
+        <div class="cta-content">
+
+            <div class="eyebrow"
+                 data-lang='{
+                     "tr":"GLOBAL YOLCULUĞUNUZU BAŞLATIN",
+                     "en":"START YOUR GLOBAL JOURNEY",
+                     "ru":"НАЧНИТЕ ГЛОБАЛЬНЫЙ ПУТЬ",
+                     "fr":"COMMENCEZ VOTRE PARCOURS INTERNATIONAL",
+                     "ar":"ابدأ رحلتك العالمية"
+                 }'>
+                GLOBAL YOLCULUĞUNUZU BAŞLATIN
+            </div>
+
+            <h2 data-lang='{
+                "tr":"Sıradaki global başarı hikâyesi sizin olabilir.",
+                "en":"Your business could be the next global success story.",
+                "ru":"Ваш бизнес может стать следующей глобальной историей успеха.",
+                "fr":"Votre entreprise peut être la prochaine réussite internationale.",
+                "ar":"يمكن أن يكون عملكم قصة النجاح العالمية القادمة."
+            }'>
+                Sıradaki global
+                başarı hikâyesi
+                sizin olabilir.
+            </h2>
+
+            <p data-lang='{
+                "tr":"Hedeflerinizi paylaşın. İşletmeniz için doğru uluslararası büyüme stratejisini birlikte oluşturalım.",
+                "en":"Share your goals. Let us build the right international growth strategy for your business together.",
+                "ru":"Поделитесь своими целями. Давайте вместе разработаем правильную стратегию международного роста для вашего бизнеса.",
+                "fr":"Partagez vos objectifs. Construisons ensemble la bonne stratégie de croissance internationale pour votre entreprise.",
+                "ar":"شاركنا أهدافكم، ولنضع معاً استراتيجية النمو الدولي المناسبة لأعمالكم."
+            }'>
+                Hedeflerinizi paylaşın. İşletmeniz için
+                doğru uluslararası büyüme stratejisini
+                birlikte oluşturalım.
+            </p>
+
+        </div>
+
+
+        <a
+            href="teklif-al.html"
+            class="cta-button"
+            data-lang='{
+                "tr":"Teklif Al",
+                "en":"Get a Quote",
+                "ru":"Получить предложение",
+                "fr":"Demander un devis",
+                "ar":"احصل على عرض"
+            }'>
+            Teklif Al
+            <span>→</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+
+<footer class="footer">
+
+    <div class="footer-inner">
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <a
+                    href="index.html"
+                    class="footer-logo"
+                >
+
+                    <img
+                        src="images/globeralogo.png"
+                        alt="GLOBERA"
+                    >
+
+                </a>
+
+
+                <p class="footer-description"
+                   data-lang='{
+                       "tr":"Yerelden Küresele, Globera Güvencesiyle. Profesyonel dış ticaret ve ihracat danışmanlığı.",
+                       "en":"From Local to Global, with Globera assurance. Professional foreign trade and export consultancy.",
+                       "ru":"От локального к глобальному с гарантией GLOBERA. Профессиональный консалтинг по внешней торговле и экспорту.",
+                       "fr":"Du local au mondial, avec la garantie GLOBERA. Conseil professionnel en commerce extérieur et exportation.",
+                       "ar":"من المحلي إلى العالمي مع ضمان GLOBERA. استشارات احترافية في التجارة الخارجية والتصدير."
+                   }'>
+                    Yerelden Küresele, Globera Güvencesiyle.
+                    Profesyonel dış ticaret ve ihracat danışmanlığı.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4 data-lang='{
+                    "tr":"GLOBERA",
+                    "en":"GLOBERA",
+                    "ru":"GLOBERA",
+                    "fr":"GLOBERA",
+                    "ar":"GLOBERA"
+                }'>
+                    GLOBERA
+                </h4>
+
+                <a href="hakkimizda.html"
+                   data-lang='{
+                       "tr":"Hakkımızda",
+                       "en":"About Us",
+                       "ru":"О нас",
+                       "fr":"À propos",
+                       "ar":"من نحن"
+                   }'>
+                    Hakkımızda
+                </a>
+
+                <a href="kurucu.html"
+                   data-lang='{
+                       "tr":"Kurucu",
+                       "en":"Founder",
+                       "ru":"Основатель",
+                       "fr":"Fondateur",
+                       "ar":"المؤسس"
+                   }'>
+                    Kurucu
+                </a>
+
+                <a href="referanslar.html"
+                   data-lang='{
+                       "tr":"Referanslar",
+                       "en":"References",
+                       "ru":"Рекомендации",
+                       "fr":"Références",
+                       "ar":"مراجعنا"
+                   }'>
+                    Referanslar
+                </a>
+
+                <a href="portfolio.html"
+                   data-lang='{
+                       "tr":"Portföy",
+                       "en":"Portfolio",
+                       "ru":"Портфолио",
+                       "fr":"Portfolio",
+                       "ar":"أعمالنا"
+                   }'>
+                    Portföy
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4 data-lang='{
+                    "tr":"HIZLI ERİŞİM",
+                    "en":"QUICK ACCESS",
+                    "ru":"БЫСТРЫЙ ДОСТУП",
+                    "fr":"ACCÈS RAPIDE",
+                    "ar":"الوصول السريع"
+                }'>
+                    HIZLI ERİŞİM
+                </h4>
+
+                <a href="hizmetler.html"
+                   data-lang='{
+                       "tr":"Hizmetler",
+                       "en":"Services",
+                       "ru":"Услуги",
+                       "fr":"Services",
+                       "ar":"الخدمات"
+                   }'>
+                    Hizmetler
+                </a>
+
+                <a href="yorumlar.html"
+                   data-lang='{
+                       "tr":"Yorumlar",
+                       "en":"Reviews",
+                       "ru":"Отзывы",
+                       "fr":"Avis",
+                       "ar":"التقييمات"
+                   }'>
+                    Yorumlar
+                </a>
+
+                <a href="sss.html"
+                   data-lang='{
+                       "tr":"SSS",
+                       "en":"FAQ",
+                       "ru":"FAQ",
+                       "fr":"FAQ",
+                       "ar":"الأسئلة الشائعة"
+                   }'>
+                    SSS
+                </a>
+
+                <a href="randevu.html"
+                   data-lang='{
+                       "tr":"Randevu",
+                       "en":"Appointment",
+                       "ru":"Запись",
+                       "fr":"Rendez-vous",
+                       "ar":"موعد"
+                   }'>
+                    Randevu
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4 data-lang='{
+                    "tr":"İLETİŞİM",
+                    "en":"CONTACT",
+                    "ru":"КОНТАКТЫ",
+                    "fr":"CONTACT",
+                    "ar":"اتصل بنا"
+                }'>
+                    İLETİŞİM
+                </h4>
+
+                <a href="mailto:ebraratar992@gmail.com">
+                    ebraratar992@gmail.com
+                </a>
+
+                <a href="tel:05466623449">
+                    0546 662 34 49
+                </a>
+
+                <p data-lang='{
+                    "tr":"Samsun / Türkiye",
+                    "en":"Samsun / Türkiye",
+                    "ru":"Самсун / Турция",
+                    "fr":"Samsun / Turquie",
+                    "ar":"سامسون / تركيا"
+                }'>
+                    Samsun / Türkiye
+                </p>
+
+                <a href="iletisim.html"
+                   data-lang='{
+                       "tr":"İletişim →",
+                       "en":"Contact →",
+                       "ru":"Контакты →",
+                       "fr":"Contact →",
+                       "ar":"اتصل بنا ←"
+                   }'>
+                    İletişim →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span data-lang='{
+                "tr":"© 2026 GLOBERA. Tüm hakları saklıdır.",
+                "en":"© 2026 GLOBERA. All rights reserved.",
+                "ru":"© 2026 GLOBERA. Все права защищены.",
+                "fr":"© 2026 GLOBERA. Tous droits réservés.",
+                "ar":"© 2026 GLOBERA. جميع الحقوق محفوظة."
+            }'>
+                © 2026 GLOBERA. Tüm hakları saklıdır.
+            </span>
+
+            <span data-lang='{
+                "tr":"Yerelden Küresele, Globera Güvencesiyle.",
+                "en":"From Local to Global, with Globera assurance.",
+                "ru":"От локального к глобальному с гарантией GLOBERA.",
+                "fr":"Du local au mondial, avec la garantie GLOBERA.",
+                "ar":"من المحلي إلى العالمي مع ضمان GLOBERA."
+            }'>
+                Yerelden Küresele, Globera Güvencesiyle.
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+     ========================================================= -->
+
+<script>
+
+    /* =========================================================
+       MOBİL MENÜ
+       ========================================================= */
+
+    const menuButton =
+        document.getElementById("menuButton");
+
+    const nav =
+        document.getElementById("nav");
+
+
+    if (menuButton && nav) {
+
+        menuButton.addEventListener("click", function () {
+
+            nav.classList.toggle("active");
+
+        });
+
+
+        document.querySelectorAll(".nav a").forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                nav.classList.remove("active");
+
+            });
+
+        });
+
+
+        document.addEventListener("click", function(event) {
+
+            if (
+                nav.classList.contains("active") &&
+                !nav.contains(event.target) &&
+                !menuButton.contains(event.target)
+            ) {
+
+                nav.classList.remove("active");
+
+            }
+
+        });
+
+    }
+
+
+    /* =========================================================
+       HERO VIDEO
+       ========================================================= */
+
+    const heroVideo =
+        document.querySelector(".hero-video");
+
+
+    if (heroVideo) {
+
+        heroVideo.play().catch(function() {
+
+            console.log(
+                "Video otomatik oynatılamadı."
+            );
+
+        });
+
+    }
+
+</script>
+
+
+<!-- =========================================================
+     GLOBERA DİL SİSTEMİ
+     ========================================================= -->
+
+<script src="language.js"></script>
+
+
+<!-- =========================================================
+     GLOBERA PARA BİRİMİ SİSTEMİ
+     ========================================================= -->
+
+<script src="currency.js"></script>
+
+</body>
+</html>

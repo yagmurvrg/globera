@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hakkımızda | GLOBERA</title>
+
+    <meta name="description"
+          content="GLOBERA hakkında. Yerelden küresele uzanan ihracat, dış ticaret ve uluslararası büyüme danışmanlığı.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* =====================================================
+           GLOBERA - HAKKIMIZDA
+        ===================================================== */
+
+        .about-page {
+            background: #ffffff;
+            color: #111827;
+        }
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .about-hero {
+            position: relative;
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 75% 30%,
+                    rgba(128, 0, 32, 0.25),
+                    transparent 35%),
+                linear-gradient(120deg,
+                    #07111f 0%,
+                    #0b1728 55%,
+                    #111827 100%);
+        }
+
+        .about-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(4, 10, 20, 0.96) 0%,
+                    rgba(4, 10, 20, 0.82) 42%,
+                    rgba(4, 10, 20, 0.25) 100%
+                );
+        }
+
+        .about-hero::after {
+            content: "";
+            position: absolute;
+            width: 520px;
+            height: 520px;
+            right: -180px;
+            top: -180px;
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 50%;
+            box-shadow:
+                0 0 0 80px rgba(255,255,255,0.015),
+                0 0 0 160px rgba(255,255,255,0.01);
+        }
+
+        .about-hero-content {
+            position: relative;
+            z-index: 2;
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: 100px 0;
+        }
+
+        .about-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: #d7a3b0;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .about-kicker::before {
+            content: "";
+            width: 42px;
+            height: 1px;
+            background: #8b1735;
+        }
+
+        .about-hero h1 {
+            max-width: 850px;
+            margin: 0 0 24px;
+            color: #ffffff;
+            font-size: clamp(46px, 6vw, 82px);
+            line-height: 0.98;
+            letter-spacing: -3px;
+            font-weight: 700;
+        }
+
+        .about-hero h1 span {
+            color: #b3284b;
+        }
+
+        .about-hero-text {
+            max-width: 680px;
+            color: rgba(255,255,255,0.72);
+            font-size: 18px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        /* =====================================================
+           INTRO
+        ===================================================== */
+
+        .about-intro {
+            padding: 110px 0;
+            background: #ffffff;
+        }
+
+        .about-container {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        .about-intro-grid {
+            display: grid;
+            grid-template-columns: 0.75fr 1.4fr;
+            gap: 90px;
+            align-items: start;
+        }
+
+        .section-label {
+            color: #8b1735;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .about-intro-title {
+            margin: 0;
+            font-size: clamp(34px, 4vw, 56px);
+            line-height: 1.08;
+            letter-spacing: -2px;
+            color: #101828;
+        }
+
+        .about-intro-title span {
+            color: #8b1735;
+        }
+
+        .about-intro-text {
+            color: #667085;
+            font-size: 17px;
+            line-height: 1.9;
+            margin: 0 0 22px;
+        }
+
+        .about-intro-text:last-child {
+            margin-bottom: 0;
+        }
+
+        /* =====================================================
+           NUMBERS
+        ===================================================== */
+
+        .about-numbers {
+            background: #f6f7f9;
+            border-top: 1px solid #eaecf0;
+            border-bottom: 1px solid #eaecf0;
+            padding: 65px 0;
+        }
+
+        .about-numbers-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+        }
+
+        .about-number {
+            padding: 10px 35px;
+            border-right: 1px solid #dfe3e8;
+        }
+
+        .about-number:first-child {
+            padding-left: 0;
+        }
+
+        .about-number:last-child {
+            border-right: none;
+        }
+
+        .about-number strong {
+            display: block;
+            color: #8b1735;
+            font-size: 38px;
+            line-height: 1;
+            margin-bottom: 12px;
+            letter-spacing: -1px;
+        }
+
+        .about-number span {
+            color: #667085;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* =====================================================
+           APPROACH
+        ===================================================== */
+
+        .about-approach {
+            padding: 115px 0;
+            background: #ffffff;
+        }
+
+        .about-section-heading {
+            max-width: 720px;
+            margin-bottom: 55px;
+        }
+
+        .about-section-heading h2 {
+            margin: 0 0 18px;
+            font-size: clamp(34px, 4vw, 54px);
+            line-height: 1.1;
+            letter-spacing: -2px;
+            color: #101828;
+        }
+
+        .about-section-heading p {
+            margin: 0;
+            color: #667085;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .about-approach-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .about-approach-card {
+            position: relative;
+            min-height: 310px;
+            padding: 34px;
+            background: #ffffff;
+            border: 1px solid #e4e7ec;
+            transition: 0.35s ease;
+            overflow: hidden;
+        }
+
+        .about-approach-card::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 3px;
+            background: #8b1735;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: 0.35s ease;
+        }
+
+        .about-approach-card:hover {
+            transform: translateY(-7px);
+            border-color: #cbd0d8;
+            box-shadow: 0 20px 50px rgba(16,24,40,0.08);
+        }
+
+        .about-approach-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .about-card-number {
+            color: #b6bdc8;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 55px;
+        }
+
+        .about-approach-card h3 {
+            margin: 0 0 14px;
+            color: #101828;
+            font-size: 23px;
+        }
+
+        .about-approach-card p {
+            margin: 0;
+            color: #667085;
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+        /* =====================================================
+           MISSION / VISION
+        ===================================================== */
+
+        .about-mission {
+            padding: 115px 0;
+            background: #07111f;
+            color: #ffffff;
+        }
+
+        .about-mission-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .mission-card {
+            min-height: 330px;
+            padding: 45px;
+            border: 1px solid rgba(255,255,255,0.12);
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,0.045),
+                    rgba(255,255,255,0.015)
+                );
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mission-card::before {
+            content: "";
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            right: -70px;
+            top: -70px;
+            border: 1px solid rgba(179,40,75,0.35);
+        }
+
+        .mission-label {
+            color: #d7a3b0;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 70px;
+        }
+
+        .mission-card h3 {
+            margin: 0 0 18px;
+            font-size: 34px;
+            letter-spacing: -1px;
+        }
+
+        .mission-card p {
+            margin: 0;
+            color: rgba(255,255,255,0.65);
+            font-size: 15px;
+            line-height: 1.8;
+            max-width: 560px;
+        }
+
+        /* =====================================================
+           VALUES
+        ===================================================== */
+
+        .about-values {
+            padding: 115px 0;
+            background: #f8f9fb;
+        }
+
+        .values-list {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid #dfe3e8;
+            border-bottom: 1px solid #dfe3e8;
+        }
+
+        .value-item {
+            padding: 40px 30px;
+            border-right: 1px solid #dfe3e8;
+        }
+
+        .value-item:first-child {
+            padding-left: 0;
+        }
+
+        .value-item:last-child {
+            border-right: none;
+        }
+
+        .value-icon {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 28px;
+            border: 1px solid #d9a0af;
+            color: #8b1735;
+            font-weight: 800;
+        }
+
+        .value-item h3 {
+            margin: 0 0 12px;
+            font-size: 20px;
+            color: #101828;
+        }
+
+        .value-item p {
+            margin: 0;
+            color: #667085;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* =====================================================
+           CTA
+        ===================================================== */
+
+        .about-cta {
+            padding: 90px 0;
+            background: #ffffff;
+        }
+
+        .about-cta-box {
+            position: relative;
+            overflow: hidden;
+            padding: 65px 70px;
+            background:
+                linear-gradient(
+                    115deg,
+                    #07111f,
+                    #101c2e
+                );
+            color: #ffffff;
+        }
+
+        .about-cta-box::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.08);
+            right: -100px;
+            top: -150px;
+        }
+
+        .about-cta-box h2 {
+            position: relative;
+            z-index: 2;
+            max-width: 720px;
+            margin: 0 0 16px;
+            font-size: clamp(32px, 4vw, 50px);
+            line-height: 1.1;
+            letter-spacing: -2px;
+        }
+
+        .about-cta-box p {
+            position: relative;
+            z-index: 2;
+            max-width: 620px;
+            margin: 0 0 30px;
+            color: rgba(255,255,255,0.65);
+            line-height: 1.8;
+        }
+
+        .about-cta-button {
+            position: relative;
+            z-index: 2;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 25px;
+            background: #8b1735;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s ease;
+        }
+
+        .about-cta-button:hover {
+            background: #a92143;
+            transform: translateY(-2px);
+        }
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .about-footer {
+            background: #050b13;
+            padding: 38px 0;
+            color: rgba(255,255,255,0.55);
+        }
+
+        .about-footer-inner {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .about-footer-logo {
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: 3px;
+        }
+
+        .about-footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
+        .about-footer-links a {
+            color: rgba(255,255,255,0.55);
+            text-decoration: none;
+            font-size: 13px;
+            transition: 0.25s ease;
+        }
+
+        .about-footer-links a:hover {
+            color: #ffffff;
+        }
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 900px) {
+
+            .about-hero {
+                min-height: 520px;
+            }
+
+            .about-intro-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .about-numbers-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px 0;
+            }
+
+            .about-number:nth-child(2) {
+                border-right: none;
+            }
+
+            .about-approach-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-mission-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .values-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .value-item:nth-child(2) {
+                border-right: none;
+            }
+
+            .value-item:nth-child(3),
+            .value-item:nth-child(4) {
+                border-top: 1px solid #dfe3e8;
+            }
+
+            .about-footer-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .about-hero-content {
+                padding: 80px 0;
+            }
+
+            .about-hero h1 {
+                font-size: 48px;
+                letter-spacing: -2px;
+            }
+
+            .about-hero-text {
+                font-size: 16px;
+            }
+
+            .about-intro,
+            .about-approach,
+            .about-mission,
+            .about-values {
+                padding: 80px 0;
+            }
+
+            .about-numbers-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-number,
+            .about-number:first-child {
+                padding: 25px 0;
+                border-right: none;
+                border-bottom: 1px solid #dfe3e8;
+            }
+
+            .about-number:last-child {
+                border-bottom: none;
+            }
+
+            .values-list {
+                grid-template-columns: 1fr;
+            }
+
+            .value-item,
+            .value-item:first-child,
+            .value-item:nth-child(2),
+            .value-item:nth-child(3),
+            .value-item:nth-child(4) {
+                padding: 30px 0;
+                border-right: none;
+                border-bottom: 1px solid #dfe3e8;
+                border-top: none;
+            }
+
+            .value-item:last-child {
+                border-bottom: none;
+            }
+
+            .mission-card {
+                min-height: auto;
+                padding: 32px;
+            }
+
+            .mission-label {
+                margin-bottom: 45px;
+            }
+
+            .about-cta-box {
+                padding: 45px 30px;
+            }
+
+            .about-footer-links {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body class="about-page">
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                <img src="images/globeralogo.png" alt="GLOBERA">
+            </a>
+<nav class="nav" id="nav">
+
+    <a href="index.html">
+        Anasayfa
+    </a>
+
+    <a href="hakkimizda.html" class="active">
+        Hakkımızda
+    </a>
+
+    <a href="hizmetler.html">
+        Hizmetler
+    </a>
+
+    <a href="referanslar.html">
+        Referanslar
+    </a>
+
+    <a href="kurucu.html">
+        Kurucu
+    </a>
+
+    <a href="portfolio.html">
+        Portföy
+    </a>
+
+    <a href="yorumlar.html">
+        Yorumlar
+    </a>
+
+    <a href="sss.html">
+        SSS
+    </a>
+
+    <a href="iletisim.html">
+        İletişim
+    </a>
+
+    <a href="teklif-al.html" class="nav-button">
+        Teklif Al
+    </a>
+
+</nav>
+
+            <button class="menu-button" id="menuButton" aria-label="Menüyü Aç">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ===================================================== -->
+
+    <main>
+
+        <section class="about-hero">
+
+            <div class="about-hero-content">
+
+                <div class="about-kicker">
+                    GLOBERA / HAKKIMIZDA
+                </div>
+
+                <h1>
+                    Yerelden <span>küresele.</span>
+                    Daha güçlü bir gelecek için.
+                </h1>
+
+                <p class="about-hero-text">
+                    GLOBERA, işletmelerin uluslararası pazarlara açılmasını
+                    ve sürdürülebilir şekilde büyümesini sağlayan stratejik
+                    dış ticaret danışmanlığı sunar.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INTRO
+        ================================================= -->
+
+        <section class="about-intro">
+
+            <div class="about-container">
+
+                <div class="about-intro-grid">
+
+                    <div>
+
+                        <div class="section-label">
+                            Biz Kimiz?
+                        </div>
+
+                        <h2 class="about-intro-title">
+                            Global büyüme
+                            <span>rastlantı değildir.</span>
+                        </h2>
+
+                    </div>
+
+                    <div>
+
+                        <p class="about-intro-text">
+                            GLOBERA, işletmelerin yerel potansiyellerini
+                            global fırsatlara dönüştürmelerine yardımcı olmak
+                            amacıyla kurulmuş modern bir dış ticaret ve
+                            ihracat danışmanlığı markasıdır.
+                        </p>
+
+                        <p class="about-intro-text">
+                            Pazar araştırmasından ihracat stratejisine,
+                            lojistik planlamadan devlet desteklerine,
+                            e-ihracattan operasyonel süreçlere kadar dış
+                            ticaretin farklı aşamalarını tek bir stratejik
+                            bakış açısıyla ele alıyoruz.
+                        </p>
+
+                        <p class="about-intro-text">
+                            Amacımız yalnızca bir pazara giriş sağlamak
+                            değil; işletmelerin doğru pazarı, doğru ürünü,
+                            doğru stratejiyi ve doğru zamanı bulmasına
+                            yardımcı olarak uzun vadeli bir global büyüme
+                            altyapısı oluşturmaktır.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             NUMBERS
+        ================================================= -->
+
+        <section class="about-numbers">
+
+            <div class="about-container">
+
+                <div class="about-numbers-grid">
+
+                    <div class="about-number">
+                        <strong>16+</strong>
+                        <span>Dış Ticaret ve İhracat Hizmeti</span>
+                    </div>
+
+                    <div class="about-number">
+                        <strong>360°</strong>
+                        <span>Uçtan uca danışmanlık yaklaşımı</span>
+                    </div>
+
+                    <div class="about-number">
+                        <strong>1:1</strong>
+                        <span>İşletmeye özel stratejik çalışma</span>
+                    </div>
+
+                    <div class="about-number">
+                        <strong>GLOBAL</strong>
+                        <span>Uluslararası pazar odaklı bakış açısı</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             APPROACH
+        ================================================= -->
+
+        <section class="about-approach">
+
+            <div class="about-container">
+
+                <div class="about-section-heading">
+
+                    <div class="section-label">
+                        Yaklaşımımız
+                    </div>
+
+                    <h2>
+                        Sadece danışmanlık değil,
+                        <strong>yol arkadaşlığı.</strong>
+                    </h2>
+
+                    <p>
+                        Her işletmenin hedefi, ürünü, pazarı ve büyüme
+                        kapasitesi farklıdır. Bu nedenle hazır kalıplar
+                        yerine işletmeye özel stratejiler geliştiriyoruz.
+                    </p>
+
+                </div>
+
+
+                <div class="about-approach-grid">
+
+                    <article class="about-approach-card">
+
+                        <div class="about-card-number">
+                            01 / ANALİZ
+                        </div>
+
+                        <h3>
+                            Veriye Dayalı Kararlar
+                        </h3>
+
+                        <p>
+                            Pazarları, rakipleri, maliyetleri ve işletmenin
+                            mevcut kapasitesini analiz ederek kararların
+                            sağlam bir zemine oturmasını sağlarız.
+                        </p>
+
+                    </article>
+
+
+                    <article class="about-approach-card">
+
+                        <div class="about-card-number">
+                            02 / STRATEJİ
+                        </div>
+
+                        <h3>
+                            İşletmeye Özel Plan
+                        </h3>
+
+                        <p>
+                            Her işletme için hedef pazara, ürüne ve büyüme
+                            hedeflerine uygun uygulanabilir bir dış ticaret
+                            stratejisi oluştururuz.
+                        </p>
+
+                    </article>
+
+
+                    <article class="about-approach-card">
+
+                        <div class="about-card-number">
+                            03 / SONUÇ
+                        </div>
+
+                        <h3>
+                            Ölçülebilir Büyüme
+                        </h3>
+
+                        <p>
+                            Stratejinin yalnızca hazırlanmasını değil,
+                            uygulanmasını ve sonuçlarının takip edilmesini
+                            önemseriz.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             MISSION / VISION
+        ================================================= -->
+
+        <section class="about-mission">
+
+            <div class="about-container">
+
+                <div class="about-mission-grid">
+
+                    <article class="mission-card">
+
+                        <div class="mission-label">
+                            Misyonumuz
+                        </div>
+
+                        <h3>
+                            Yerel işletmeleri
+                            global pazarlara taşımak.
+                        </h3>
+
+                        <p>
+                            İşletmelerin uluslararası ticaret süreçlerini
+                            daha doğru, daha planlı ve daha sürdürülebilir
+                            hale getirerek global pazarlarda rekabet
+                            edebilmelerine katkı sağlamak.
+                        </p>
+
+                    </article>
+
+
+                    <article class="mission-card">
+
+                        <div class="mission-label">
+                            Vizyonumuz
+                        </div>
+
+                        <h3>
+                            Türkiye'den dünyaya
+                            güçlü markalar çıkarmak.
+                        </h3>
+
+                        <p>
+                            Türk işletmelerinin uluslararası pazarlardaki
+                            potansiyelini ortaya çıkaran, güvenilir ve
+                            sonuç odaklı bir dış ticaret danışmanlığı
+                            ekosistemi oluşturmak.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             VALUES
+        ================================================= -->
+
+        <section class="about-values">
+
+            <div class="about-container">
+
+                <div class="about-section-heading">
+
+                    <div class="section-label">
+                        Değerlerimiz
+                    </div>
+
+                    <h2>
+                        İşimizi şekillendiren
+                        <strong>ilkeler.</strong>
+                    </h2>
+
+                </div>
+
+
+                <div class="values-list">
+
+                    <article class="value-item">
+
+                        <div class="value-icon">
+                            01
+                        </div>
+
+                        <h3>
+                            Güven
+                        </h3>
+
+                        <p>
+                            Uzun vadeli iş ilişkilerinin temelinde güven
+                            olduğuna inanıyoruz.
+                        </p>
+
+                    </article>
+
+
+                    <article class="value-item">
+
+                        <div class="value-icon">
+                            02
+                        </div>
+
+                        <h3>
+                            Şeffaflık
+                        </h3>
+
+                        <p>
+                            Süreçleri, maliyetleri ve stratejik kararları
+                            açık ve anlaşılır şekilde yönetiyoruz.
+                        </p>
+
+                    </article>
+
+
+                    <article class="value-item">
+
+                        <div class="value-icon">
+                            03
+                        </div>
+
+                        <h3>
+                            Analiz
+                        </h3>
+
+                        <p>
+                            Kararlarımızı veri, araştırma ve pazar
+                            gerçekleri üzerine kuruyoruz.
+                        </p>
+
+                    </article>
+
+
+                    <article class="value-item">
+
+                        <div class="value-icon">
+                            04
+                        </div>
+
+                        <h3>
+                            Sonuç
+                        </h3>
+
+                        <p>
+                            Stratejileri uygulanabilir ve ölçülebilir
+                            sonuçlara dönüştürmeyi hedefliyoruz.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================= -->
+
+        <section class="about-cta">
+
+            <div class="about-container">
+
+                <div class="about-cta-box">
+
+                    <h2>
+                        Global yolculuğunuzu
+                        birlikte planlayalım.
+                    </h2>
+
+                    <p>
+                        İşletmenizin hedeflerini, ürününü ve büyüme
+                        potansiyelini birlikte değerlendirelim.
+                    </p>
+
+                    <a href="iletisim.html" class="about-cta-button">
+                        Bizimle İletişime Geç →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="about-footer">
+
+        <div class="about-footer-inner">
+
+            <div class="about-footer-logo">
+                GLOBERA
+            </div>
+
+            <div class="about-footer-links">
+                <a href="index.html">Anasayfa</a>
+                <a href="hizmetler.html">Hizmetler</a>
+                <a href="referanslar.html">Referanslar</a>
+                <a href="portfolio.html">Portföy</a>
+                <a href="iletisim.html">İletişim</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         MENU
+    ===================================================== -->
+
+    <script>
+        const menuButton = document.getElementById("menuButton");
+        const nav = document.getElementById("nav");
+
+        if (menuButton && nav) {
+
+            menuButton.addEventListener("click", function () {
+                nav.classList.toggle("active");
+            });
+
+            document.querySelectorAll(".nav a").forEach(function (link) {
+
+                link.addEventListener("click", function () {
+                    nav.classList.remove("active");
+                });
+
+            });
+
+            document.addEventListener("click", function (event) {
+
+                if (
+                    nav.classList.contains("active") &&
+                    !nav.contains(event.target) &&
+                    !menuButton.contains(event.target)
+                ) {
+                    nav.classList.remove("active");
+                }
+
+            });
+
+        }
+    </script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+</html>

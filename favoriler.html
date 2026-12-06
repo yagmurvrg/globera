@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Favoriler | GLOBERA</title>
+
+    <meta name="description"
+          content="GLOBERA'da favorilerinize eklediğiniz dış ticaret ve ihracat danışmanlığı hizmetlerini inceleyin.">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <style>
+
+        /* =====================================================
+           GLOBERA - FAVORİLER
+        ===================================================== */
+
+        .favorites-page {
+            background: #f7f8fa;
+            color: #101828;
+            min-height: 100vh;
+        }
+
+        .favorites-container {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .favorites-hero {
+            padding: 90px 0;
+
+            background:
+                radial-gradient(
+                    circle at 85% 25%,
+                    rgba(139,23,53,.32),
+                    transparent 30%
+                ),
+                linear-gradient(
+                    120deg,
+                    #050b14,
+                    #0b1727 60%,
+                    #101e31
+                );
+        }
+
+        .favorites-kicker {
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            margin-bottom: 22px;
+
+            color: #d8a4b0;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+        }
+
+        .favorites-kicker::before {
+            content: "";
+
+            width: 42px;
+            height: 1px;
+
+            background: #8b1735;
+        }
+
+        .favorites-hero h1 {
+            margin: 0 0 20px;
+
+            color: #ffffff;
+
+            font-size: clamp(45px, 6vw, 72px);
+
+            line-height: 1;
+
+            letter-spacing: -3px;
+        }
+
+        .favorites-hero h1 span {
+            color: #b3284b;
+        }
+
+        .favorites-hero p {
+            max-width: 650px;
+
+            margin: 0;
+
+            color: rgba(255,255,255,.68);
+
+            font-size: 17px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           MAIN
+        ===================================================== */
+
+        .favorites-main {
+            padding: 80px 0 110px;
+        }
+
+        .favorites-header {
+            display: flex;
+
+            align-items: flex-end;
+
+            justify-content: space-between;
+
+            gap: 25px;
+
+            margin-bottom: 35px;
+        }
+
+        .favorites-header-label {
+            margin-bottom: 10px;
+
+            color: #8b1735;
+
+            font-size: 11px;
+            font-weight: 800;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+        }
+
+        .favorites-header h2 {
+            margin: 0;
+
+            font-size: 32px;
+
+            letter-spacing: -1px;
+        }
+
+        .favorites-header p {
+            margin: 8px 0 0;
+
+            color: #667085;
+
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           CLEAR BUTTON
+        ===================================================== */
+
+        .clear-favorites {
+            padding: 12px 18px;
+
+            border: 1px solid #d0d5dd;
+
+            background: #ffffff;
+
+            color: #667085;
+
+            font-family: inherit;
+
+            font-size: 12px;
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: .25s ease;
+        }
+
+        .clear-favorites:hover {
+            border-color: #8b1735;
+
+            color: #8b1735;
+        }
+
+
+        /* =====================================================
+           FAVORITE GRID
+        ===================================================== */
+
+        .favorites-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap: 22px;
+        }
+
+
+        /* =====================================================
+           FAVORITE CARD
+        ===================================================== */
+
+        .favorite-card {
+            position: relative;
+
+            display: flex;
+
+            flex-direction: column;
+
+            min-height: 320px;
+
+            padding: 28px;
+
+            background: #ffffff;
+
+            border: 1px solid #e2e6eb;
+
+            transition:
+                transform .3s ease,
+                box-shadow .3s ease,
+                border-color .3s ease;
+        }
+
+        .favorite-card:hover {
+            transform: translateY(-5px);
+
+            border-color: rgba(139,23,53,.3);
+
+            box-shadow:
+                0 20px 50px rgba(16,24,40,.09);
+        }
+
+
+        /* =====================================================
+           TOP
+        ===================================================== */
+
+        .favorite-top {
+            display: flex;
+
+            align-items: flex-start;
+
+            justify-content: space-between;
+
+            gap: 15px;
+
+            margin-bottom: 30px;
+        }
+
+        .favorite-category {
+            color: #8b1735;
+
+            font-size: 10px;
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+        }
+
+        .favorite-heart {
+            width: 38px;
+            height: 38px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border: 1px solid #eadde1;
+
+            background: #faf5f7;
+
+            color: #8b1735;
+
+            font-size: 18px;
+
+            cursor: pointer;
+
+            transition: .25s ease;
+        }
+
+        .favorite-heart:hover {
+            background: #8b1735;
+
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           CARD CONTENT
+        ===================================================== */
+
+        .favorite-card h3 {
+            margin: 0 0 13px;
+
+            color: #101828;
+
+            font-size: 20px;
+
+            line-height: 1.25;
+
+            letter-spacing: -.5px;
+        }
+
+        .favorite-description {
+            margin: 0;
+
+            color: #667085;
+
+            font-size: 13px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================================
+           CARD BOTTOM
+        ===================================================== */
+
+        .favorite-bottom {
+            display: flex;
+
+            align-items: flex-end;
+
+            justify-content: space-between;
+
+            gap: 15px;
+
+            margin-top: auto;
+
+            padding-top: 30px;
+        }
+
+        .favorite-price-label {
+            margin-bottom: 5px;
+
+            color: #98a2b3;
+
+            font-size: 10px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 1px;
+        }
+
+        .favorite-price {
+            color: #101828;
+
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+        .favorite-price small {
+            color: #667085;
+
+            font-size: 10px;
+            font-weight: 500;
+        }
+
+
+        /* =====================================================
+           ADD TO CART
+        ===================================================== */
+
+        .favorite-cart {
+            padding: 12px 15px;
+
+            border: none;
+
+            background: #8b1735;
+
+            color: #ffffff;
+
+            font-family: inherit;
+
+            font-size: 11px;
+            font-weight: 800;
+
+            cursor: pointer;
+
+            transition: .25s ease;
+        }
+
+        .favorite-cart:hover {
+            background: #a92143;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* =====================================================
+           EMPTY
+        ===================================================== */
+
+        .favorites-empty {
+            display: none;
+
+            padding: 90px 30px;
+
+            background: #ffffff;
+
+            border: 1px solid #e2e6eb;
+
+            text-align: center;
+        }
+
+        .favorites-empty.show {
+            display: block;
+        }
+
+        .favorites-empty-icon {
+            width: 72px;
+            height: 72px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            margin: 0 auto 25px;
+
+            background: #f1e4e8;
+
+            color: #8b1735;
+
+            font-size: 30px;
+        }
+
+        .favorites-empty h2 {
+            margin: 0 0 12px;
+
+            font-size: 26px;
+
+            letter-spacing: -.7px;
+        }
+
+        .favorites-empty p {
+            max-width: 500px;
+
+            margin: 0 auto 28px;
+
+            color: #667085;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+        .favorites-empty a {
+            display: inline-flex;
+
+            padding: 14px 22px;
+
+            background: #8b1735;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            transition: .25s ease;
+        }
+
+        .favorites-empty a:hover {
+            background: #a92143;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* =====================================================
+           NOTIFICATION
+        ===================================================== */
+
+        .favorite-notification {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            z-index: 99999;
+
+            max-width: 330px;
+
+            padding: 15px 20px;
+
+            background: #101828;
+
+            color: #ffffff;
+
+            box-shadow:
+                0 15px 40px rgba(0,0,0,.18);
+
+            font-size: 12px;
+
+            transform:
+                translateY(30px);
+
+            opacity: 0;
+
+            pointer-events: none;
+
+            transition: .3s ease;
+        }
+
+        .favorite-notification.show {
+            transform:
+                translateY(0);
+
+            opacity: 1;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        .favorites-footer {
+            padding: 38px 0;
+
+            background: #050b13;
+        }
+
+        .favorites-footer-inner {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 25px;
+        }
+
+        .favorites-footer-logo {
+            color: #ffffff;
+
+            font-size: 20px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+        }
+
+        .favorites-footer-links {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 20px;
+        }
+
+        .favorites-footer-links a {
+            color: rgba(255,255,255,.55);
+
+            text-decoration: none;
+
+            font-size: 12px;
+        }
+
+        .favorites-footer-links a:hover {
+            color: #ffffff;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 950px) {
+
+            .favorites-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            .favorites-container {
+                width:
+                    min(100% - 28px, 1180px);
+            }
+
+            .favorites-hero {
+                padding: 70px 0;
+            }
+
+            .favorites-hero h1 {
+                font-size: 48px;
+            }
+
+            .favorites-main {
+                padding: 55px 0 80px;
+            }
+
+            .favorites-header {
+                align-items: flex-start;
+
+                flex-direction: column;
+            }
+
+            .favorites-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .favorites-footer-inner {
+                flex-direction: column;
+
+                align-items: flex-start;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body class="favorites-page">
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="header" id="header">
+
+        <div class="header-inner">
+
+            <a href="index.html"
+               class="logo">
+
+                <img
+                    src="images/globeralogo.png"
+                    alt="GLOBERA">
+
+            </a>
+
+
+            <nav class="nav" id="nav">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+                <a href="kurucu.html">
+                    Kurucu
+                </a>
+
+                <a href="yorumlar.html">
+                    Yorumlar
+                </a>
+
+                <a href="sss.html">
+                    SSS
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+                <a
+                    href="sepet.html"
+                    class="nav-button">
+
+                    Sepet
+
+                </a>
+
+            </nav>
+
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Menüyü Aç">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ===================================================== -->
+
+    <section class="favorites-hero">
+
+        <div class="favorites-container">
+
+            <div class="favorites-kicker">
+                GLOBERA / FAVORİLER
+            </div>
+
+            <h1>
+                Seçtiklerinizi
+                <span>saklayın.</span>
+            </h1>
+
+            <p>
+                İlginizi çeken GLOBERA hizmetlerini favorilerinize
+                ekleyin. Daha sonra tekrar inceleyebilir veya
+                doğrudan sepetinize aktarabilirsiniz.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         MAIN
+    ===================================================== -->
+
+    <main class="favorites-main">
+
+        <div class="favorites-container">
+
+
+            <div class="favorites-header">
+
+                <div>
+
+                    <div class="favorites-header-label">
+                        GLOBERA / KAYDEDİLENLER
+                    </div>
+
+                    <h2>
+                        Favori Hizmetler
+                    </h2>
+
+                    <p>
+                        Daha sonra değerlendirmek istediğiniz
+                        hizmetler burada bulunur.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="clear-favorites"
+                    id="clearFavorites">
+
+                    Tüm Favorileri Temizle
+
+                </button>
+
+            </div>
+
+
+            <!-- =================================================
+                 GRID
+            ================================================= -->
+
+            <div
+                class="favorites-grid"
+                id="favoritesGrid">
+            </div>
+
+
+            <!-- =================================================
+                 EMPTY
+            ================================================= -->
+
+            <div
+                class="favorites-empty"
+                id="favoritesEmpty">
+
+                <div class="favorites-empty-icon">
+                    ♡
+                </div>
+
+                <h2>
+                    Henüz favoriniz yok
+                </h2>
+
+                <p>
+                    Beğendiğiniz veya daha sonra incelemek
+                    istediğiniz GLOBERA hizmetlerini favorilerinize
+                    ekleyerek burada saklayabilirsiniz.
+                </p>
+
+                <a href="hizmetler.html">
+                    Hizmetleri Keşfet →
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         NOTIFICATION
+    ===================================================== -->
+
+    <div
+        class="favorite-notification"
+        id="favoriteNotification">
+
+        Hizmet favorilerinizden çıkarıldı.
+
+    </div>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="favorites-footer">
+
+        <div class="favorites-footer-inner">
+
+            <div class="favorites-footer-logo">
+                GLOBERA
+            </div>
+
+            <div class="favorites-footer-links">
+
+                <a href="index.html">
+                    Anasayfa
+                </a>
+
+                <a href="hizmetler.html">
+                    Hizmetler
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+                <a href="referanslar.html">
+                    Referanslar
+                </a>
+
+                <a href="portfolio.html">
+                    Portföy
+                </a>
+
+                <a href="sss.html">
+                    SSS
+                </a>
+
+                <a href="iletisim.html">
+                    İletişim
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ===================================================== -->
+
+    <script>
+
+
+        /* =====================================================
+           MOBİL MENÜ
+        ===================================================== */
+
+        const menuButton =
+            document.getElementById(
+                "menuButton"
+            );
+
+        const nav =
+            document.getElementById(
+                "nav"
+            );
+
+
+        if (
+            menuButton &&
+            nav
+        ) {
+
+            menuButton.addEventListener(
+                "click",
+                function () {
+
+                    nav.classList.toggle(
+                        "active"
+                    );
+
+                }
+            );
+
+
+            document
+                .querySelectorAll(
+                    ".nav a"
+                )
+                .forEach(
+                    function(link) {
+
+                        link.addEventListener(
+                            "click",
+                            function() {
+
+                                nav.classList.remove(
+                                    "active"
+                                );
+
+                            }
+                        );
+
+                    }
+                );
+
+        }
+
+
+        /* =====================================================
+           HİZMETLER
+        ===================================================== */
+
+        const serviceData = {
+
+            "İhracat Danışmanlığı": {
+                price: 24900,
+                description:
+                    "İhracat süreçlerinizi stratejik ve sürdürülebilir bir yapıya dönüştürmek için işletmenize özel danışmanlık."
+            },
+
+            "İhracat Pazarına Giriş": {
+                price: 18900,
+                description:
+                    "Ürün ve hizmetleriniz için doğru hedef pazarlara giriş stratejisinin oluşturulması."
+            },
+
+            "Uluslararası Pazar Araştırması": {
+                price: 19900,
+                description:
+                    "Hedef ülkelerin, sektörlerin, rakiplerin ve ticari fırsatların analiz edilmesi."
+            },
+
+            "Fiyatlandırma Stratejisi": {
+                price: 12900,
+                description:
+                    "Uluslararası pazarlarda rekabetçi ve sürdürülebilir fiyatlandırma yapısının oluşturulması."
+            },
+
+            "Dış Ticaret Stratejisi": {
+                price: 29900,
+                description:
+                    "İşletmenizin global büyüme hedeflerine uygun kapsamlı dış ticaret stratejisinin hazırlanması."
+            },
+
+            "İhracat Süreç Yönetimi": {
+                price: 29900,
+                description:
+                    "İhracat operasyonlarının planlanması, takip edilmesi ve koordinasyonunun sağlanması."
+            },
+
+            "Gümrük ve Lojistik Planlama": {
+                price: 9900,
+                description:
+                    "Gümrük ve lojistik süreçlerinin daha verimli ve kontrollü şekilde planlanması."
+            },
+
+            "Lojistik Rota Planlaması": {
+                price: 5900,
+                description:
+                    "Uluslararası sevkiyatlar için uygun rota ve operasyon planlamasının oluşturulması."
+            },
+
+            "Sözleşme ve Ödeme Danışmanlığı": {
+                price: 7900,
+                description:
+                    "Uluslararası ticari sözleşme ve ödeme yöntemleri konusunda danışmanlık."
+            },
+
+            "Devlet Destekleri": {
+                price: 9900,
+                description:
+                    "İhracat ve dış ticaret alanındaki uygun devlet desteklerinin belirlenmesi."
+            },
+
+            "İhracat Teşviklerine Uygunluk": {
+                price: 7900,
+                description:
+                    "İşletmenizin ihracat teşvikleri açısından uygunluğunun değerlendirilmesi."
+            },
+
+            "Teşvik Başvuru Dosyası": {
+                price: 14900,
+                description:
+                    "Teşvik süreçleri için gerekli başvuru dosyasının hazırlanmasına yönelik danışmanlık."
+            },
+
+            "B2B Dijital Pazarlama": {
+                price: 24900,
+                description:
+                    "Uluslararası B2B müşteri ve iş ortaklarına ulaşmaya yönelik dijital pazarlama danışmanlığı."
+            },
+
+            "E-İhracat Danışmanlığı": {
+                price: 19900,
+                description:
+                    "Dijital kanallar üzerinden uluslararası satış ve e-ihracat süreçlerinin planlanması."
+            },
+
+            "İthalat Maliyeti ve Fizibilite": {
+                price: 12900,
+                description:
+                    "İthalat maliyetlerinin ve projenin ticari fizibilitesinin analiz edilmesi."
+            },
+
+            "Operasyonel Evrak Yönetimi": {
+                price: 6900,
+                description:
+                    "Dış ticaret operasyonlarında gerekli evrak süreçlerinin düzenlenmesi ve yönetilmesi."
+            }
+
+        };
+
+
+        /* =====================================================
+           FAVORİLERİ AL
+        ===================================================== */
+
+        let favorites =
+            JSON.parse(
+                localStorage.getItem(
+                    "globeraFavorites"
+                )
+            ) || [];
+
+
+        /* =====================================================
+           LOCAL STORAGE
+        ===================================================== */
+
+        function saveFavorites() {
+
+            localStorage.setItem(
+                "globeraFavorites",
+                JSON.stringify(
+                    favorites
+                )
+            );
+
+        }
+
+
+        /* =====================================================
+           BİLDİRİM
+        ===================================================== */
+
+        function showNotification(
+            message
+        ) {
+
+            const notification =
+                document.getElementById(
+                    "favoriteNotification"
+                );
+
+
+            notification.textContent =
+                message;
+
+
+            notification.classList.add(
+                "show"
+            );
+
+
+            setTimeout(
+                function() {
+
+                    notification.classList.remove(
+                        "show"
+                    );
+
+                },
+                2500
+            );
+
+        }
+
+
+        /* =====================================================
+           FAVORİLERİ GÖSTER
+        ===================================================== */
+
+        function renderFavorites() {
+
+            const grid =
+                document.getElementById(
+                    "favoritesGrid"
+                );
+
+            const empty =
+                document.getElementById(
+                    "favoritesEmpty"
+                );
+
+
+            grid.innerHTML = "";
+
+
+            if (
+                favorites.length === 0
+            ) {
+
+                grid.style.display =
+                    "none";
+
+                empty.classList.add(
+                    "show"
+                );
+
+                return;
+
+            }
+
+
+            grid.style.display =
+                "grid";
+
+            empty.classList.remove(
+                "show"
+            );
+
+
+            favorites.forEach(
+                function(serviceName, index) {
+
+                    const service =
+                        serviceData[
+                            serviceName
+                        ];
+
+
+                    if (!service) {
+                        return;
+                    }
+
+
+                    const card =
+                        document.createElement(
+                            "article"
+                        );
+
+
+                    card.className =
+                        "favorite-card";
+
+
+                    card.innerHTML = `
+
+                        <div class="favorite-top">
+
+                            <div class="favorite-category">
+                                GLOBERA DANIŞMANLIK
+                            </div>
+
+                            <button
+                                class="favorite-heart"
+                                onclick="removeFavorite(${index})"
+                                aria-label="Favoriden çıkar">
+
+                                ♥
+
+                            </button>
+
+                        </div>
+
+
+                        <h3>
+                            ${serviceName}
+                        </h3>
+
+
+                        <p class="favorite-description">
+                            ${service.description}
+                        </p>
+
+
+                        <div class="favorite-bottom">
+
+                            <div>
+
+                                <div class="favorite-price-label">
+                                    Başlangıç
+                                </div>
+
+                                <div class="favorite-price">
+                                    ${formatPrice(service.price)}
+                                </div>
+
+                            </div>
+
+
+                            <button
+                                class="favorite-cart"
+                                onclick="addToCart('${serviceName}')">
+
+                                Sepete Ekle
+
+                            </button>
+
+                        </div>
+
+                    `;
+
+
+                    grid.appendChild(
+                        card
+                    );
+
+                }
+            );
+
+        }
+
+
+        /* =====================================================
+           PARA FORMAT
+        ===================================================== */
+
+        function formatPrice(
+            price
+        ) {
+
+            return new Intl.NumberFormat(
+                "tr-TR"
+            ).format(
+                price
+            ) + " ₺";
+
+        }
+
+
+        /* =====================================================
+           FAVORİDEN ÇIKAR
+        ===================================================== */
+
+        function removeFavorite(
+            index
+        ) {
+
+            const removed =
+                favorites[index];
+
+
+            favorites.splice(
+                index,
+                1
+            );
+
+
+            saveFavorites();
+
+            renderFavorites();
+
+
+            showNotification(
+                removed +
+                " favorilerden çıkarıldı."
+            );
+
+        }
+
+
+        /* =====================================================
+           FAVORİLERİ TEMİZLE
+        ===================================================== */
+
+        document
+            .getElementById(
+                "clearFavorites"
+            )
+            .addEventListener(
+                "click",
+                function() {
+
+                    if (
+                        favorites.length === 0
+                    ) {
+
+                        return;
+
+                    }
+
+
+                    const confirmed =
+                        confirm(
+                            "Tüm favorileriniz kaldırılacak. Devam etmek istiyor musunuz?"
+                        );
+
+
+                    if (
+                        confirmed
+                    ) {
+
+                        favorites = [];
+
+                        saveFavorites();
+
+                        renderFavorites();
+
+                        showNotification(
+                            "Tüm favoriler temizlendi."
+                        );
+
+                    }
+
+                }
+            );
+
+
+        /* =====================================================
+           SEPETE EKLE
+        ===================================================== */
+
+        function addToCart(
+            serviceName
+        ) {
+
+            let cart =
+                JSON.parse(
+                    localStorage.getItem(
+                        "globeraCart"
+                    )
+                ) || [];
+
+
+            const existing =
+                cart.find(
+                    function(item) {
+
+                        return item.name ===
+                            serviceName;
+
+                    }
+                );
+
+
+            const price =
+                serviceData[
+                    serviceName
+                ].price;
+
+
+            if (existing) {
+
+                existing.quantity += 1;
+
+            } else {
+
+                cart.push({
+
+                    name:
+                        serviceName,
+
+                    price:
+                        price,
+
+                    quantity:
+                        1
+
+                });
+
+            }
+
+
+            localStorage.setItem(
+                "globeraCart",
+                JSON.stringify(cart)
+            );
+
+
+            showNotification(
+                serviceName +
+                " sepete eklendi."
+            );
+
+        }
+
+
+        /* =====================================================
+           BAŞLANGIÇ
+        ===================================================== */
+
+        renderFavorites();
+
+    </script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+</body>
+
+</html>

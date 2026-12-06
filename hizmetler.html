@@ -1,0 +1,3396 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hizmetler | GLOBERA</title>
+
+    <meta name="description"
+        content="GLOBERA dış ticaret, ihracat, uluslararası pazar, lojistik, teşvik ve e-ihracat danışmanlığı hizmetleri.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =========================================================
+           TEMEL
+        ========================================================= */
+
+        body.services-page {
+            background: #ffffff;
+            color: #111827;
+            padding-top: 82px;
+        }
+
+
+        /* =========================================================
+           HEADER
+        ========================================================= */
+
+        body.services-page .header {
+            z-index: 10000;
+        }
+
+        body.services-page .header-inner {
+            position: relative !important;
+            width: min(1180px, calc(100% - 40px)) !important;
+            height: 82px !important;
+            min-height: 82px !important;
+            margin: 0 auto !important;
+
+            display: flex !important;
+            align-items: center !important;
+
+            direction: ltr !important;
+        }
+
+
+        /* LOGO */
+
+        body.services-page .logo {
+            position: relative !important;
+            flex: 0 0 150px !important;
+
+            width: 150px !important;
+            height: 82px !important;
+
+            display: flex !important;
+            align-items: center !important;
+
+            margin: 0 !important;
+            padding: 0 !important;
+
+            z-index: 10005 !important;
+        }
+
+        body.services-page .logo img {
+            display: block !important;
+            width: 150px !important;
+            max-width: 150px !important;
+            height: auto !important;
+            max-height: 70px !important;
+            object-fit: contain !important;
+        }
+
+
+        /* =========================================================
+           NAV
+        ========================================================= */
+
+        body.services-page .header .nav {
+            position: static !important;
+
+            flex: 1 1 auto !important;
+            min-width: 0 !important;
+
+            height: 82px !important;
+
+            display: flex !important;
+            align-items: center !important;
+            justify-content: flex-end !important;
+
+            gap: 0 !important;
+
+            margin: 0 !important;
+            padding: 0 !important;
+
+            overflow: visible !important;
+
+            white-space: nowrap !important;
+            direction: ltr !important;
+
+            z-index: 10002 !important;
+        }
+
+
+        /* NORMAL NAV LİNKLERİ */
+
+        body.services-page .header .nav > a {
+            position: relative !important;
+
+            flex: 0 0 auto !important;
+
+            height: 82px !important;
+            min-height: 82px !important;
+
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+
+            margin: 0 !important;
+            padding: 0 8px !important;
+
+            font-size: 12px !important;
+            font-weight: 600 !important;
+            line-height: 1 !important;
+
+            white-space: nowrap !important;
+            text-decoration: none !important;
+
+            transform: none !important;
+        }
+
+        body.services-page .header .nav > a:hover {
+            transform: none !important;
+        }
+
+        body.services-page .header .nav > a.active {
+            transform: none !important;
+            font-weight: 700 !important;
+        }
+
+
+        /* =========================================================
+           DİL SEÇİCİ
+           language.js NAV İÇİNE EKLİYOR
+        ========================================================= */
+
+        body.services-page .globera-language-selector {
+            position: relative !important;
+
+            top: auto !important;
+            right: auto !important;
+            left: auto !important;
+
+            transform: none !important;
+
+            flex: 0 0 auto !important;
+
+            display: inline-flex !important;
+            align-items: center !important;
+
+            width: auto !important;
+            height: auto !important;
+
+            margin: 0 6px !important;
+            padding: 0 !important;
+
+            z-index: 10050 !important;
+
+            direction: ltr !important;
+        }
+
+        body.services-page .globera-language-current {
+            position: relative !important;
+
+            width: auto !important;
+            min-width: 68px !important;
+            height: 38px !important;
+
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+
+            margin: 0 !important;
+            padding: 0 10px !important;
+
+            white-space: nowrap !important;
+
+            border: 1px solid #dfe3e8 !important;
+            border-radius: 6px !important;
+
+            background: #ffffff !important;
+            color: #111827 !important;
+
+            cursor: pointer !important;
+
+            z-index: 10051 !important;
+        }
+
+        body.services-page .globera-language-menu {
+            position: absolute !important;
+
+            top: calc(100% + 8px) !important;
+            right: 0 !important;
+            left: auto !important;
+
+            z-index: 99999 !important;
+        }
+
+
+        /* =========================================================
+           SEPET
+        ========================================================= */
+
+        body.services-page .header .nav .globera-cart-button {
+            position: relative !important;
+
+            flex: 0 0 auto !important;
+
+            width: auto !important;
+            min-width: 82px !important;
+
+            height: 38px !important;
+            min-height: 38px !important;
+
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+
+            margin: 0 5px 0 6px !important;
+            padding: 0 9px !important;
+
+            border: 1px solid #dfe3e8 !important;
+            border-radius: 6px !important;
+
+            background: #ffffff !important;
+            color: #111827 !important;
+
+            font-size: 11px !important;
+            font-weight: 800 !important;
+            line-height: 1 !important;
+
+            white-space: nowrap !important;
+
+            text-decoration: none !important;
+
+            transform: none !important;
+
+            z-index: 10040 !important;
+        }
+
+        body.services-page .header .nav .globera-cart-button:hover {
+            border-color: #7d1f32 !important;
+            color: #7d1f32 !important;
+            background: #ffffff !important;
+            transform: none !important;
+        }
+
+        body.services-page .globera-cart-count {
+            width: 19px !important;
+            min-width: 19px !important;
+            height: 19px !important;
+
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+
+            margin-left: 4px !important;
+            padding: 0 !important;
+
+            border-radius: 50% !important;
+
+            background: #7d1f32 !important;
+            color: #ffffff !important;
+
+            font-size: 9px !important;
+            font-weight: 800 !important;
+
+            line-height: 19px !important;
+        }
+
+
+        /* =========================================================
+           TEKLİF AL
+        ========================================================= */
+
+        body.services-page .header .nav > a.nav-button {
+            position: relative !important;
+
+            flex: 0 0 auto !important;
+
+            width: auto !important;
+            min-width: 96px !important;
+
+            height: 40px !important;
+            min-height: 40px !important;
+
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+
+            margin: 0 0 0 5px !important;
+            padding: 0 13px !important;
+
+            border-radius: 6px !important;
+
+            white-space: nowrap !important;
+
+            transform: none !important;
+
+            z-index: 10040 !important;
+        }
+
+        body.services-page .header .nav > a.nav-button:hover {
+            transform: none !important;
+        }
+
+
+        /* =========================================================
+           MOBİL BUTONU
+        ========================================================= */
+
+        body.services-page .menu-button {
+            position: absolute !important;
+
+            top: 50% !important;
+            right: 0 !important;
+
+            transform: translateY(-50%) !important;
+
+            z-index: 10060 !important;
+        }
+
+
+        /* =========================================================
+           HERO
+        ========================================================= */
+
+        body.services-page .services-hero {
+            background:
+                linear-gradient(
+                    135deg,
+                    #f8fafc 0%,
+                    #ffffff 55%,
+                    #f7f3f4 100%
+                );
+
+            border-bottom: 1px solid #e9edf2;
+        }
+
+        body.services-page .services-hero .hero-content {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: 90px 0 85px;
+        }
+
+        body.services-page .hero-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+
+            margin-bottom: 22px;
+            padding: 8px 14px;
+
+            border: 1px solid rgba(125,31,50,.15);
+            border-radius: 999px;
+
+            background: rgba(125,31,50,.05);
+            color: #7d1f32;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        body.services-page .hero-label::before {
+            content: "";
+
+            width: 7px;
+            height: 7px;
+
+            border-radius: 50%;
+
+            background: #7d1f32;
+        }
+
+        body.services-page .services-hero h1 {
+            margin: 0 0 22px;
+
+            max-width: 900px;
+
+            font-size: clamp(42px,5vw,68px);
+            line-height: 1.05;
+
+            font-weight: 800;
+            letter-spacing: -2px;
+
+            color: #111827;
+        }
+
+        body.services-page .services-hero h1 span {
+            color: #7d1f32;
+        }
+
+        body.services-page .services-hero p {
+            max-width: 760px;
+
+            margin: 0;
+
+            font-size: 18px;
+            line-height: 1.8;
+
+            color: #64748b;
+        }
+
+
+        /* =========================================================
+           SERVICES
+        ========================================================= */
+
+        body.services-page .services-wrapper {
+            width: min(1180px, calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 70px 0 90px;
+        }
+
+        body.services-page .services-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+
+            gap: 30px;
+
+            margin-bottom: 35px;
+        }
+
+        body.services-page .services-heading {
+            max-width: 650px;
+        }
+
+        body.services-page .section-label {
+            display: inline-block;
+
+            margin-bottom: 12px;
+
+            color: #7d1f32;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+        }
+
+        body.services-page .services-heading h2 {
+            margin: 0 0 12px;
+
+            font-size: clamp(30px,4vw,44px);
+            line-height: 1.15;
+
+            letter-spacing: -1px;
+
+            color: #111827;
+        }
+
+        body.services-page .services-heading p {
+            margin: 0;
+
+            color: #64748b;
+
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+
+        /* =========================================================
+           FILTER
+        ========================================================= */
+
+        body.services-page .service-filters {
+            display: flex;
+            flex-wrap: wrap;
+
+            justify-content: flex-end;
+
+            gap: 8px;
+        }
+
+        body.services-page .filter-btn {
+            border: 1px solid #dfe4ea;
+
+            background: #ffffff;
+            color: #475569;
+
+            border-radius: 999px;
+
+            padding: 10px 16px;
+
+            font-size: 13px;
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: .25s ease;
+        }
+
+        body.services-page .filter-btn:hover {
+            border-color: #7d1f32;
+            color: #7d1f32;
+        }
+
+        body.services-page .filter-btn.active {
+            background: #7d1f32;
+            border-color: #7d1f32;
+            color: #ffffff;
+        }
+
+
+        /* =========================================================
+           SERVICE GRID
+        ========================================================= */
+
+        body.services-page .service-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap: 22px;
+        }
+
+        body.services-page .service-card {
+            position: relative;
+
+            display: flex;
+            flex-direction: column;
+
+            min-width: 0;
+
+            overflow: hidden;
+
+            background: #ffffff;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 18px;
+
+            box-shadow:
+                0 8px 30px rgba(15,23,42,.05);
+
+            transition: .3s ease;
+        }
+
+        body.services-page .service-card:hover {
+            transform: translateY(-6px);
+
+            border-color:
+                rgba(125,31,50,.25);
+
+            box-shadow:
+                0 18px 45px rgba(15,23,42,.10);
+        }
+
+        body.services-page .service-card.hidden {
+            display: none;
+        }
+
+        body.services-page .service-image {
+            position: relative;
+
+            width: 100%;
+            height: 215px;
+
+            overflow: hidden;
+
+            background: #f1f5f9;
+        }
+
+        body.services-page .service-image img {
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+
+            transition: transform .45s ease;
+        }
+
+        body.services-page .service-card:hover
+        .service-image img {
+            transform: scale(1.04);
+        }
+
+        body.services-page .service-category {
+            position: absolute;
+
+            top: 14px;
+            left: 14px;
+
+            z-index: 2;
+
+            padding: 7px 11px;
+
+            border-radius: 999px;
+
+            background:
+                rgba(17,24,39,.82);
+
+            color: #ffffff;
+
+            font-size: 10px;
+            font-weight: 800;
+
+            letter-spacing: 1px;
+
+            text-transform: uppercase;
+
+            backdrop-filter: blur(8px);
+        }
+
+        body.services-page .service-content {
+            display: flex;
+            flex-direction: column;
+
+            flex: 1;
+
+            padding: 25px;
+        }
+
+        body.services-page .service-content h3 {
+            margin: 0 0 10px;
+
+            font-size: 21px;
+            line-height: 1.3;
+
+            color: #111827;
+        }
+
+        body.services-page .service-content p {
+            margin: 0 0 22px;
+
+            color: #64748b;
+
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        body.services-page .service-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 15px;
+
+            margin-top: auto;
+            padding-top: 18px;
+
+            border-top: 1px solid #eef0f3;
+        }
+
+        body.services-page .service-price {
+            color: #111827;
+
+            font-size: 18px;
+            font-weight: 800;
+
+            white-space: nowrap;
+        }
+
+        body.services-page .service-price small {
+            color: #94a3b8;
+
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        body.services-page .service-link {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            padding: 10px 15px;
+
+            border-radius: 8px;
+            border: none;
+
+            background: #7d1f32;
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 12px;
+            font-weight: 800;
+
+            white-space: nowrap;
+
+            cursor: pointer;
+
+            transition: .25s ease;
+        }
+
+        body.services-page .service-link:hover {
+            background: #5f1726;
+            transform: translateY(-1px);
+        }
+
+        body.services-page .service-link.added {
+            background: #111827;
+        }
+
+
+        /* =========================================================
+           CART DRAWER
+        ========================================================= */
+
+        body.services-page .globera-cart-overlay {
+            position: fixed;
+
+            inset: 0;
+
+            z-index: 99990;
+
+            background:
+                rgba(15,23,42,.55);
+
+            opacity: 0;
+            visibility: hidden;
+
+            transition: .3s ease;
+        }
+
+        body.services-page .globera-cart-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        body.services-page .globera-cart-drawer {
+            position: fixed;
+
+            top: 0;
+            right: 0;
+
+            z-index: 100000;
+
+            width: min(440px,100%);
+            height: 100vh;
+
+            background: #ffffff;
+
+            box-shadow:
+                -20px 0 60px rgba(0,0,0,.15);
+
+            transform: translateX(100%);
+
+            transition: transform .35s ease;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        body.services-page .globera-cart-drawer.active {
+            transform: translateX(0);
+        }
+
+        body.services-page .cart-header {
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 24px;
+
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        body.services-page .cart-header h3 {
+            margin: 0;
+
+            font-size: 22px;
+
+            color: #111827;
+        }
+
+        body.services-page .cart-close {
+            width: 38px;
+            height: 38px;
+
+            border: 1px solid #e5e7eb;
+            border-radius: 50%;
+
+            background: #ffffff;
+
+            cursor: pointer;
+
+            font-size: 20px;
+
+            color: #475569;
+        }
+
+        body.services-page .cart-body {
+            flex: 1;
+
+            overflow-y: auto;
+
+            padding: 20px;
+        }
+
+        body.services-page .cart-empty {
+            padding: 60px 20px;
+
+            text-align: center;
+
+            color: #64748b;
+        }
+
+        body.services-page .cart-empty strong {
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #111827;
+
+            font-size: 18px;
+        }
+
+        body.services-page .cart-item {
+            display: flex;
+
+            align-items: flex-start;
+            justify-content: space-between;
+
+            gap: 15px;
+
+            padding: 17px 0;
+
+            border-bottom:
+                1px solid #eef0f3;
+        }
+
+        body.services-page .cart-item-info {
+            flex: 1;
+        }
+
+        body.services-page .cart-item-name {
+            margin-bottom: 6px;
+
+            color: #111827;
+
+            font-size: 14px;
+            font-weight: 800;
+
+            line-height: 1.4;
+        }
+
+        body.services-page .cart-item-price {
+            color: #7d1f32;
+
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        body.services-page .cart-remove {
+            flex-shrink: 0;
+
+            border: none;
+
+            background: transparent;
+
+            color: #94a3b8;
+
+            cursor: pointer;
+
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        body.services-page .cart-remove:hover {
+            color: #7d1f32;
+        }
+
+        body.services-page .cart-footer {
+            padding: 20px;
+
+            border-top: 1px solid #e5e7eb;
+
+            background: #f8fafc;
+        }
+
+        body.services-page .cart-total {
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            margin-bottom: 15px;
+        }
+
+        body.services-page .cart-total span:first-child {
+            color: #64748b;
+
+            font-size: 14px;
+        }
+
+        body.services-page .cart-total strong {
+            color: #111827;
+
+            font-size: 22px;
+        }
+
+        body.services-page .cart-action {
+            width: 100%;
+
+            min-height: 48px;
+
+            margin-top: 9px;
+
+            border-radius: 8px;
+            border: none;
+
+            cursor: pointer;
+
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        body.services-page .cart-action.primary {
+            background: #7d1f32;
+            color: #ffffff;
+        }
+
+        body.services-page .cart-action.primary:hover {
+            background: #5f1726;
+        }
+
+        body.services-page .cart-action.secondary {
+            background: #e5e7eb;
+            color: #334155;
+        }
+
+
+        /* =========================================================
+           CTA
+        ========================================================= */
+
+        body.services-page .services-cta {
+            width: min(1180px,calc(100% - 40px));
+
+            margin: 0 auto 90px;
+
+            padding: 55px 60px;
+
+            border-radius: 24px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #111827 0%,
+                    #1f2937 60%,
+                    #7d1f32 140%
+                );
+
+            color: #ffffff;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 40px;
+        }
+
+        body.services-page .services-cta-content {
+            max-width: 700px;
+        }
+
+        body.services-page .services-cta-content .section-label {
+            color: #e8b7c2;
+        }
+
+        body.services-page .services-cta-content h2 {
+            margin: 0 0 12px;
+
+            font-size: clamp(28px,4vw,42px);
+            line-height: 1.15;
+
+            color: #ffffff;
+        }
+
+        body.services-page .services-cta-content p {
+            margin: 0;
+
+            color: #cbd5e1;
+
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        body.services-page .services-cta-buttons {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+        }
+
+        body.services-page .cta-primary,
+        body.services-page .cta-secondary {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            min-height: 46px;
+
+            padding: 0 18px;
+
+            border-radius: 9px;
+
+            text-decoration: none;
+
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        body.services-page .cta-primary {
+            background: #ffffff;
+            color: #111827;
+        }
+
+        body.services-page .cta-secondary {
+            border: 1px solid rgba(255,255,255,.22);
+
+            background:
+                rgba(255,255,255,.06);
+
+            color: #ffffff;
+        }
+
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        body.services-page .site-footer {
+            background: #0f172a;
+            color: #ffffff;
+        }
+
+        body.services-page .footer-inner {
+            width: min(1180px,calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 65px 0 45px;
+
+            display: grid;
+
+            grid-template-columns:
+                1.5fr 1fr 1fr 1.2fr;
+
+            gap: 45px;
+        }
+
+        body.services-page .footer-brand img {
+            width: 145px;
+
+            margin-bottom: 20px;
+
+            filter:
+                brightness(0) invert(1);
+        }
+
+        body.services-page .footer-brand p,
+        body.services-page .footer-contact p {
+            color: #94a3b8;
+
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        body.services-page .footer-brand p {
+            max-width: 360px;
+        }
+
+        body.services-page .footer-column h4 {
+            margin: 0 0 18px;
+
+            font-size: 14px;
+        }
+
+        body.services-page .footer-column a {
+            display: block;
+
+            margin-bottom: 10px;
+
+            color: #94a3b8;
+
+            text-decoration: none;
+
+            font-size: 13px;
+        }
+
+        body.services-page .footer-column a:hover {
+            color: #ffffff;
+        }
+
+        body.services-page .footer-bottom {
+            border-top:
+                1px solid rgba(255,255,255,.08);
+
+            width: min(1180px,calc(100% - 40px));
+
+            margin: 0 auto;
+
+            padding: 20px 0;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            color: #64748b;
+
+            font-size: 11px;
+        }
+
+
+        /* =========================================================
+           RTL
+        ========================================================= */
+
+        html[dir="rtl"] body.services-page .header-inner,
+        html[dir="rtl"] body.services-page .header .nav {
+            direction: ltr !important;
+        }
+
+        html[dir="rtl"] body.services-page .service-category {
+            left: auto;
+            right: 14px;
+        }
+
+        html[dir="rtl"] body.services-page .services-heading,
+        html[dir="rtl"] body.services-page .services-hero,
+        html[dir="rtl"] body.services-page .services-cta {
+            text-align: right;
+        }
+
+        html[dir="rtl"] body.services-page .service-bottom {
+            flex-direction: row-reverse;
+        }
+
+
+        /* =========================================================
+           TABLET
+        ========================================================= */
+
+        @media (max-width: 1200px) {
+
+            body.services-page .header .nav > a {
+                padding-left: 5px !important;
+                padding-right: 5px !important;
+
+                font-size: 11px !important;
+            }
+
+            body.services-page .globera-language-selector {
+                margin-left: 4px !important;
+                margin-right: 4px !important;
+            }
+
+            body.services-page .header .nav .globera-cart-button {
+                min-width: 74px !important;
+
+                margin-left: 4px !important;
+                margin-right: 4px !important;
+
+                padding-left: 6px !important;
+                padding-right: 6px !important;
+            }
+
+            body.services-page .header .nav > a.nav-button {
+                min-width: 88px !important;
+
+                padding-left: 8px !important;
+                padding-right: 8px !important;
+            }
+
+            body.services-page .services-top {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            body.services-page .service-filters {
+                justify-content: flex-start;
+            }
+
+            body.services-page .service-grid {
+                grid-template-columns:
+                    repeat(2,minmax(0,1fr));
+            }
+
+            body.services-page .services-cta {
+                flex-direction: column;
+                align-items: flex-start;
+
+                padding: 45px;
+            }
+
+            body.services-page .footer-inner {
+                grid-template-columns:
+                    repeat(2,minmax(0,1fr));
+            }
+        }
+
+
+        /* =========================================================
+           MOBİL
+        ========================================================= */
+
+        @media (max-width: 700px) {
+
+            body.services-page {
+                padding-top: 74px;
+            }
+
+            body.services-page .header-inner {
+                width: calc(100% - 30px) !important;
+
+                height: 74px !important;
+                min-height: 74px !important;
+            }
+
+            body.services-page .logo {
+                flex-basis: 130px !important;
+
+                width: 130px !important;
+                height: 74px !important;
+            }
+
+            body.services-page .logo img {
+                width: 130px !important;
+                max-width: 130px !important;
+            }
+
+
+            /* MOBİLDE NAV GİZLİ */
+
+            body.services-page .header .nav {
+                position: absolute !important;
+
+                top: 74px !important;
+                left: 0 !important;
+                right: 0 !important;
+
+                width: 100% !important;
+                height: auto !important;
+
+                display: none !important;
+
+                flex-direction: column !important;
+                align-items: stretch !important;
+
+                background: #ffffff !important;
+
+                box-shadow:
+                    0 15px 35px rgba(15,23,42,.12) !important;
+            }
+
+            body.services-page .header .nav.active {
+                display: flex !important;
+            }
+
+            body.services-page .header .nav > a {
+                width: 100% !important;
+
+                height: 48px !important;
+                min-height: 48px !important;
+
+                padding: 0 20px !important;
+
+                justify-content: flex-start !important;
+
+                border-bottom:
+                    1px solid #eef0f3 !important;
+
+                font-size: 13px !important;
+            }
+
+            body.services-page .globera-language-selector {
+                display: none !important;
+            }
+
+            body.services-page .header .nav .globera-cart-button {
+                width: calc(100% - 30px) !important;
+
+                height: 42px !important;
+                min-height: 42px !important;
+
+                margin: 10px 15px 5px !important;
+
+                justify-content: center !important;
+            }
+
+            body.services-page .header .nav > a.nav-button {
+                width: calc(100% - 30px) !important;
+
+                height: 44px !important;
+                min-height: 44px !important;
+
+                margin: 5px 15px 12px !important;
+
+                justify-content: center !important;
+            }
+
+            body.services-page .menu-button {
+                display: flex !important;
+            }
+
+
+            /* HERO */
+
+            body.services-page .services-hero .hero-content {
+                padding: 65px 0 60px;
+            }
+
+            body.services-page .services-hero h1 {
+                font-size: 40px;
+            }
+
+            body.services-page .services-hero p {
+                font-size: 16px;
+            }
+
+
+            /* SERVICES */
+
+            body.services-page .services-wrapper {
+                padding: 55px 0 65px;
+            }
+
+            body.services-page .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            body.services-page .service-image {
+                height: 220px;
+            }
+
+
+            /* CTA */
+
+            body.services-page .services-cta {
+                width: calc(100% - 30px);
+
+                margin-bottom: 65px;
+
+                padding: 35px 25px;
+
+                border-radius: 18px;
+            }
+
+            body.services-page .services-cta-buttons {
+                width: 100%;
+
+                flex-direction: column;
+            }
+
+            body.services-page .cta-primary,
+            body.services-page .cta-secondary {
+                width: 100%;
+            }
+
+
+            /* FOOTER */
+
+            body.services-page .footer-inner {
+                width: calc(100% - 30px);
+
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+            }
+
+            body.services-page .footer-bottom {
+                width: calc(100% - 30px);
+
+                flex-direction: column;
+
+                gap: 10px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body class="services-page">
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="header" id="header">
+
+    <div class="header-inner">
+
+        <a href="index.html" class="logo">
+            <img
+                src="images/globeralogo.png"
+                alt="GLOBERA"
+            >
+        </a>
+
+
+        <nav class="nav" id="nav">
+
+            <a href="index.html">
+                Anasayfa
+            </a>
+
+            <a href="hakkimizda.html">
+                Hakkımızda
+            </a>
+
+            <a href="hizmetler.html" class="active">
+                Hizmetler
+            </a>
+
+            <a href="referanslar.html">
+                Referanslar
+            </a>
+
+            <a href="kurucu.html">
+                Kurucu
+            </a>
+
+            <a href="portfolio.html">
+                Portföy
+            </a>
+
+            <a href="yorumlar.html">
+                Yorumlar
+            </a>
+
+            <a href="sss.html">
+                SSS
+            </a>
+
+            <a href="iletisim.html">
+                İletişim
+            </a>
+
+
+            <!-- SEPET -->
+
+            <a
+                href="sepet.html"
+                class="globera-cart-button"
+                aria-label="Hizmet sepeti"
+            >
+                🛒
+                <span>Sepet</span>
+                <span
+                    class="globera-cart-count"
+                    id="headerCartCount"
+                >0</span>
+            </a>
+
+
+            <!-- TEKLİF AL -->
+
+            <a
+                href="teklif-al.html"
+                class="nav-button"
+            >
+                Teklif Al
+            </a>
+
+        </nav>
+
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            type="button"
+            aria-label="Menüyü Aç"
+        >
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     MAIN
+========================================================= -->
+
+<main>
+
+<section class="services-hero">
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+            GLOBERA HİZMETLERİ
+        </span>
+
+        <h1>
+            İşletmenizi
+            <span>global pazarlara</span>
+            taşıyoruz.
+        </h1>
+
+        <p>
+            İhracat, uluslararası pazar araştırması,
+            dış ticaret, lojistik, teşvik ve e-ihracat
+            süreçlerinde işletmenize uçtan uca
+            profesyonel danışmanlık sunuyoruz.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="services-wrapper">
+
+    <div class="services-top">
+
+        <div class="services-heading">
+
+            <span class="section-label">
+                ÇÖZÜM ALANLARIMIZ
+            </span>
+
+            <h2>
+                İhtiyacınıza uygun
+                profesyonel hizmetler.
+            </h2>
+
+            <p>
+                İşletmenizin dış ticaret yolculuğunun
+                her aşamasında stratejik ve uygulanabilir
+                çözümler sunuyoruz.
+            </p>
+
+        </div>
+
+
+        <div class="service-filters">
+
+            <button type="button" class="filter-btn active" data-filter="all">
+                Tümü
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="ihracat">
+                İhracat
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="pazar">
+                Pazar
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="lojistik">
+                Lojistik
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="tesvik">
+                Teşvik
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="dijital">
+                Dijital
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="service-grid">
+
+
+        <!-- 01 -->
+
+        <article
+            class="service-card"
+            data-category="ihracat"
+            data-id="1"
+            data-name="İhracat Danışmanlığı"
+            data-price="24900"
+            data-period="/ aylık"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/ihracatdanismanligi.png"
+                    alt="İhracat Danışmanlığı"
+                >
+
+                <span class="service-category">
+                    İhracat
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    İhracat Danışmanlığı
+                </h3>
+
+                <p>
+                    İşletmenizin ihracata hazırlanmasından
+                    uluslararası satış süreçlerine kadar
+                    kapsamlı danışmanlık ve stratejik
+                    yönlendirme.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="24900"
+                        data-period="/ aylık"
+                    >
+                        ₺24.900 / aylık
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 02 -->
+
+        <article
+            class="service-card"
+            data-category="pazar"
+            data-id="2"
+            data-name="İhracat Pazarına Giriş"
+            data-price="18900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/ihracatpazarinagiris.png"
+                    alt="İhracat Pazarına Giriş"
+                >
+
+                <span class="service-category">
+                    Pazar
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    İhracat Pazarına Giriş
+                </h3>
+
+                <p>
+                    Ürününüz ve işletmeniz için doğru
+                    ülke ve pazarlara giriş stratejisinin
+                    oluşturulması.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="18900"
+                    >
+                        ₺18.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 03 -->
+
+        <article
+            class="service-card"
+            data-category="pazar"
+            data-id="3"
+            data-name="Uluslararası Pazar Araştırması"
+            data-price="19900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/uluslararasipazardanismanligi.png"
+                    alt="Uluslararası Pazar Araştırması"
+                >
+
+                <span class="service-category">
+                    Pazar
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Uluslararası Pazar Araştırması
+                </h3>
+
+                <p>
+                    Hedef ülkelerin, rakiplerin,
+                    müşteri profillerinin ve ticari
+                    fırsatların detaylı şekilde analiz edilmesi.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="19900"
+                    >
+                        ₺19.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 04 -->
+
+        <article
+            class="service-card"
+            data-category="pazar"
+            data-id="4"
+            data-name="Fiyatlandırma Stratejisi"
+            data-price="12900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/fiyatlandirmastratejisi.png"
+                    alt="Fiyatlandırma Stratejisi"
+                >
+
+                <span class="service-category">
+                    Pazar
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Fiyatlandırma Stratejisi
+                </h3>
+
+                <p>
+                    Uluslararası pazarlarda rekabetçi,
+                    sürdürülebilir ve kârlı fiyatlandırma
+                    modelinin oluşturulması.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="12900"
+                    >
+                        ₺12.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 05 -->
+
+        <article
+            class="service-card"
+            data-category="ihracat"
+            data-id="5"
+            data-name="Dış Ticaret Stratejisi"
+            data-price="29900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/disticaretstratesisi.png"
+                    alt="Dış Ticaret Stratejisi"
+                >
+
+                <span class="service-category">
+                    İhracat
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Dış Ticaret Stratejisi
+                </h3>
+
+                <p>
+                    İşletmenizin hedeflerine uygun uzun
+                    vadeli uluslararası ticaret ve büyüme
+                    stratejisinin oluşturulması.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="29900"
+                    >
+                        ₺29.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 06 -->
+
+        <article
+            class="service-card"
+            data-category="ihracat"
+            data-id="6"
+            data-name="İhracat Süreç Yönetimi"
+            data-price="29900"
+            data-period="/ aylık"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/ihracatsurecyonetimi.png"
+                    alt="İhracat Süreç Yönetimi"
+                >
+
+                <span class="service-category">
+                    İhracat
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    İhracat Süreç Yönetimi
+                </h3>
+
+                <p>
+                    Siparişten teslimata kadar ihracat
+                    operasyonlarının profesyonel şekilde
+                    planlanması ve yönetilmesi.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="29900"
+                        data-period="/ aylık"
+                    >
+                        ₺29.900 / aylık
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 07 -->
+
+        <article
+            class="service-card"
+            data-category="lojistik"
+            data-id="7"
+            data-name="Gümrük ve Lojistik Planlama"
+            data-price="9900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/gumrukvelosplanlama.png"
+                    alt="Gümrük ve Lojistik Planlama"
+                >
+
+                <span class="service-category">
+                    Lojistik
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Gümrük ve Lojistik Planlama
+                </h3>
+
+                <p>
+                    Gümrük süreçleri ve uluslararası
+                    lojistik operasyonlarının doğru şekilde
+                    planlanması.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="9900"
+                    >
+                        ₺9.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 08 -->
+
+        <article
+            class="service-card"
+            data-category="lojistik"
+            data-id="8"
+            data-name="Lojistik Rota Planlaması"
+            data-price="5900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/losrotaplanlama.png"
+                    alt="Lojistik Rota Planlaması"
+                >
+
+                <span class="service-category">
+                    Lojistik
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Lojistik Rota Planlaması
+                </h3>
+
+                <p>
+                    Maliyet, süre ve operasyonel verimlilik
+                    dikkate alınarak en uygun uluslararası
+                    taşıma rotalarının belirlenmesi.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="5900"
+                    >
+                        ₺5.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 09 -->
+
+        <article
+            class="service-card"
+            data-category="ihracat"
+            data-id="9"
+            data-name="Sözleşme ve Ödeme Danışmanlığı"
+            data-price="7900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/sozlesmeodeme.png"
+                    alt="Sözleşme ve Ödeme Danışmanlığı"
+                >
+
+                <span class="service-category">
+                    İhracat
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Sözleşme ve Ödeme Danışmanlığı
+                </h3>
+
+                <p>
+                    Uluslararası ticari sözleşmeler ve ödeme
+                    yöntemleri konusunda riskleri azaltan
+                    danışmanlık.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="7900"
+                    >
+                        ₺7.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 10 -->
+
+        <article
+            class="service-card"
+            data-category="tesvik"
+            data-id="10"
+            data-name="Devlet Destekleri"
+            data-price="9900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/devletdestekleri.png"
+                    alt="Devlet Destekleri"
+                >
+
+                <span class="service-category">
+                    Teşvik
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Devlet Destekleri
+                </h3>
+
+                <p>
+                    İşletmenizin yararlanabileceği ihracat ve
+                    uluslararasılaşma desteklerinin belirlenmesi.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="9900"
+                    >
+                        ₺9.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 11 -->
+
+        <article
+            class="service-card"
+            data-category="tesvik"
+            data-id="11"
+            data-name="İhracat Teşviklerine Uygunluk"
+            data-price="7900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/ihracattesviklerineuygun.png"
+                    alt="İhracat Teşviklerine Uygunluk"
+                >
+
+                <span class="service-category">
+                    Teşvik
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    İhracat Teşviklerine Uygunluk
+                </h3>
+
+                <p>
+                    İşletmenizin mevcut yapısının ve
+                    faaliyetlerinin ilgili teşvik programlarına
+                    uygunluğunun incelenmesi.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="7900"
+                    >
+                        ₺7.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 12 -->
+
+        <article
+            class="service-card"
+            data-category="tesvik"
+            data-id="12"
+            data-name="Teşvik Başvuru Dosyası"
+            data-price="14900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/tesvikbasvurudosya.png"
+                    alt="Teşvik Başvuru Dosyası"
+                >
+
+                <span class="service-category">
+                    Teşvik
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Teşvik Başvuru Dosyası
+                </h3>
+
+                <p>
+                    İlgili destek programlarına yönelik başvuru
+                    dosyalarının profesyonel şekilde hazırlanması.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="14900"
+                    >
+                        ₺14.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 13 -->
+
+        <article
+            class="service-card"
+            data-category="dijital"
+            data-id="13"
+            data-name="B2B Dijital Pazarlama"
+            data-price="24900"
+            data-period="/ aylık"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/btbpazarlama.png"
+                    alt="B2B Dijital Pazarlama"
+                >
+
+                <span class="service-category">
+                    Dijital
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    B2B Dijital Pazarlama
+                </h3>
+
+                <p>
+                    İşletmenizin uluslararası B2B müşteri ve
+                    iş ortaklarına ulaşmasını sağlayan dijital
+                    pazarlama stratejileri.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="24900"
+                        data-period="/ aylık"
+                    >
+                        ₺24.900 / aylık
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 14 -->
+
+        <article
+            class="service-card"
+            data-category="dijital"
+            data-id="14"
+            data-name="E-İhracat Danışmanlığı"
+            data-price="19900"
+            data-period="/ aylık"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/eihracatdanismanligi.png"
+                    alt="E-İhracat Danışmanlığı"
+                >
+
+                <span class="service-category">
+                    Dijital
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    E-İhracat Danışmanlığı
+                </h3>
+
+                <p>
+                    Dijital kanallar ve e-ticaret altyapıları
+                    üzerinden global müşterilere ulaşmaya
+                    yönelik e-ihracat stratejileri.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="19900"
+                        data-period="/ aylık"
+                    >
+                        ₺19.900 / aylık
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 15 -->
+
+        <article
+            class="service-card"
+            data-category="pazar"
+            data-id="15"
+            data-name="İthalat Maliyeti ve Fizibilite"
+            data-price="12900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/ithalatmaliyeti.png"
+                    alt="İthalat Maliyeti ve Fizibilite"
+                >
+
+                <span class="service-category">
+                    Pazar
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    İthalat Maliyeti ve Fizibilite
+                </h3>
+
+                <p>
+                    İthalat operasyonlarının maliyet, risk ve
+                    uygulanabilirlik açısından analiz edilmesi.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="12900"
+                    >
+                        ₺12.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- 16 -->
+
+        <article
+            class="service-card"
+            data-category="lojistik"
+            data-id="16"
+            data-name="Operasyonel Evrak Yönetimi"
+            data-price="6900"
+        >
+
+            <div class="service-image">
+
+                <img
+                    src="images/operasyonelevrak.png"
+                    alt="Operasyonel Evrak Yönetimi"
+                >
+
+                <span class="service-category">
+                    Lojistik
+                </span>
+
+            </div>
+
+            <div class="service-content">
+
+                <h3>
+                    Operasyonel Evrak Yönetimi
+                </h3>
+
+                <p>
+                    Dış ticaret operasyonlarında gerekli
+                    belgelerin düzenlenmesi, kontrolü ve
+                    süreç takibinin yapılması.
+                </p>
+
+                <div class="service-bottom">
+
+                    <div
+                        class="service-price"
+                        data-try-price="6900"
+                    >
+                        ₺6.900
+                    </div>
+
+                    <button
+                        type="button"
+                        class="service-link add-to-cart"
+                    >
+                        Sepete Ekle +
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CTA
+========================================================= -->
+
+<section class="services-cta">
+
+    <div class="services-cta-content">
+
+        <span class="section-label">
+            GLOBERA İLE BÜYÜYÜN
+        </span>
+
+        <h2>
+            İşletmenizi birlikte global pazarlara taşıyalım.
+        </h2>
+
+        <p>
+            İhtiyacınızı paylaşın; işletmenize uygun
+            dış ticaret stratejisini birlikte oluşturalım.
+        </p>
+
+    </div>
+
+
+    <div class="services-cta-buttons">
+
+        <a href="teklif-al.html" class="cta-primary">
+            Teklif Al
+        </a>
+
+        <a href="randevu.html" class="cta-secondary">
+            Randevu Oluştur
+        </a>
+
+        <a href="iletisim.html" class="cta-secondary">
+            İletişime Geç
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="footer-inner">
+
+        <div class="footer-brand">
+
+            <img
+                src="images/globeralogo.png"
+                alt="GLOBERA"
+            >
+
+            <p>
+                Yerelden Küresele, Globera Güvencesiyle.
+                İşletmelerin uluslararası pazarlara güvenle
+                açılmasını sağlayan stratejik dış ticaret
+                danışmanlığı.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>GLOBERA</h4>
+
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="kurucu.html">Kurucu</a>
+            <a href="referanslar.html">Referanslar</a>
+            <a href="portfolio.html">Portföy</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>HİZMETLER</h4>
+
+            <a href="hizmetler.html">Hizmetler</a>
+            <a href="teklif-al.html">Teklif Al</a>
+            <a href="randevu.html">Randevu</a>
+            <a href="sss.html">SSS</a>
+
+        </div>
+
+
+        <div class="footer-column footer-contact">
+
+            <h4>İLETİŞİM</h4>
+
+            <p>ebraratar992@gmail.com</p>
+            <p>0546 662 34 49</p>
+            <p>Samsun / Türkiye</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <span>
+            © 2026 GLOBERA. Tüm hakları saklıdır.
+        </span>
+
+        <span>
+            Yerelden Küresele, Globera Güvencesiyle.
+        </span>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     CART
+========================================================= -->
+
+<div
+    class="globera-cart-overlay"
+    id="cartOverlay"
+></div>
+
+
+<aside
+    class="globera-cart-drawer"
+    id="cartDrawer"
+>
+
+    <div class="cart-header">
+
+        <h3>
+            Hizmet Sepeti
+        </h3>
+
+        <button
+            type="button"
+            class="cart-close"
+            id="cartClose"
+        >
+            ×
+        </button>
+
+    </div>
+
+
+    <div
+        class="cart-body"
+        id="cartBody"
+    ></div>
+
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+
+            <span>
+                Toplam
+            </span>
+
+            <strong id="cartTotal">
+                ₺0
+            </strong>
+
+        </div>
+
+        <button
+            type="button"
+            class="cart-action primary"
+            id="quoteFromCart"
+        >
+            Teklif Talebi Oluştur
+        </button>
+
+        <button
+            type="button"
+            class="cart-action secondary"
+            id="clearCart"
+        >
+            Sepeti Temizle
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- =========================================================
+     SCRIPTS
+     SADECE BİR KEZ
+========================================================= -->
+
+<script src="script.js"></script>
+<script src="language.js"></script>
+<script src="currency.js"></script>
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* =====================================================
+       FILTER
+    ===================================================== */
+
+    const filterButtons =
+        document.querySelectorAll(".filter-btn");
+
+    const serviceCards =
+        document.querySelectorAll(".service-card");
+
+
+    filterButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const filter =
+                this.getAttribute("data-filter");
+
+
+            filterButtons.forEach(function (btn) {
+                btn.classList.remove("active");
+            });
+
+
+            this.classList.add("active");
+
+
+            serviceCards.forEach(function (card) {
+
+                const category =
+                    card.getAttribute("data-category");
+
+
+                if (
+                    filter === "all" ||
+                    category === filter
+                ) {
+
+                    card.classList.remove("hidden");
+
+                } else {
+
+                    card.classList.add("hidden");
+
+                }
+
+            });
+
+        });
+
+    });
+
+
+    /* =====================================================
+       CART
+    ===================================================== */
+
+    const CART_KEY = "globeraCart";
+
+
+    function getCart() {
+
+        try {
+
+            const data =
+                JSON.parse(
+                    localStorage.getItem(CART_KEY)
+                );
+
+            return Array.isArray(data)
+                ? data
+                : [];
+
+        } catch (error) {
+
+            return [];
+
+        }
+
+    }
+
+
+    function saveCart(cart) {
+
+        localStorage.setItem(
+            CART_KEY,
+            JSON.stringify(cart)
+        );
+
+    }
+
+
+    function getCurrentCurrency() {
+
+        if (
+            window.GLOBERA_CURRENCY &&
+            typeof window.GLOBERA_CURRENCY.getCurrency === "function"
+        ) {
+
+            return window.GLOBERA_CURRENCY.getCurrency();
+
+        }
+
+        return "TRY";
+
+    }
+
+
+    function formatPrice(price) {
+
+        const currency =
+            getCurrentCurrency();
+
+
+        if (
+            window.GLOBERA_CURRENCY &&
+            typeof window.GLOBERA_CURRENCY.format === "function"
+        ) {
+
+            return window.GLOBERA_CURRENCY.format(
+                price,
+                currency
+            );
+
+        }
+
+
+        return new Intl.NumberFormat(
+            "tr-TR",
+            {
+                style: "currency",
+                currency: "TRY",
+                maximumFractionDigits: 0
+            }
+        ).format(price);
+
+    }
+
+
+    function updateHeaderCount() {
+
+        const cart = getCart();
+
+        const count =
+            document.getElementById(
+                "headerCartCount"
+            );
+
+
+        if (count) {
+
+            count.textContent =
+                cart.length;
+
+        }
+
+    }
+
+
+    function escapeHtml(text) {
+
+        return String(text)
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#039;");
+
+    }
+
+
+    function renderCart() {
+
+        const cart = getCart();
+
+        const body =
+            document.getElementById(
+                "cartBody"
+            );
+
+        const totalElement =
+            document.getElementById(
+                "cartTotal"
+            );
+
+
+        if (!body) {
+            return;
+        }
+
+
+        if (cart.length === 0) {
+
+            body.innerHTML = `
+
+                <div class="cart-empty">
+
+                    <strong>
+                        Sepetiniz boş
+                    </strong>
+
+                    <span>
+                        Hizmetler sayfasından
+                        ihtiyacınız olan hizmetleri
+                        sepete ekleyebilirsiniz.
+                    </span>
+
+                </div>
+
+            `;
+
+
+            if (totalElement) {
+                totalElement.textContent =
+                    formatPrice(0);
+            }
+
+
+            updateHeaderCount();
+
+            return;
+
+        }
+
+
+        let total = 0;
+
+
+        body.innerHTML =
+            cart.map(function (item) {
+
+                total += Number(item.price);
+
+
+                const displayPrice =
+                    formatPrice(
+                        Number(item.price)
+                    );
+
+
+                return `
+
+                    <div class="cart-item">
+
+                        <div class="cart-item-info">
+
+                            <div class="cart-item-name">
+                                ${escapeHtml(item.name)}
+                            </div>
+
+                            <div class="cart-item-price">
+                                ${displayPrice}
+                                ${
+                                    item.period
+                                        ? " " + escapeHtml(item.period)
+                                        : ""
+                                }
+                            </div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="cart-remove"
+                            data-remove-id="${item.id}"
+                        >
+                            Kaldır
+                        </button>
+
+                    </div>
+
+                `;
+
+            }).join("");
+
+
+        if (totalElement) {
+
+            totalElement.textContent =
+                formatPrice(total);
+
+        }
+
+
+        updateHeaderCount();
+
+
+        body.querySelectorAll(
+            "[data-remove-id]"
+        ).forEach(function (button) {
+
+            button.addEventListener(
+                "click",
+                function () {
+
+                    const id =
+                        this.getAttribute(
+                            "data-remove-id"
+                        );
+
+
+                    const newCart =
+                        getCart().filter(
+                            function (item) {
+
+                                return String(item.id)
+                                    !== String(id);
+
+                            }
+                        );
+
+
+                    saveCart(newCart);
+
+                    renderCart();
+
+                    updateServiceButtons();
+
+                }
+            );
+
+        });
+
+    }
+
+
+    /* =====================================================
+       SERVICE BUTTONS
+    ===================================================== */
+
+    function updateServiceButtons() {
+
+        const cart = getCart();
+
+
+        document
+            .querySelectorAll(".add-to-cart")
+            .forEach(function (button) {
+
+                const card =
+                    button.closest(".service-card");
+
+
+                if (!card) {
+                    return;
+                }
+
+
+                const id =
+                    card.getAttribute("data-id");
+
+
+                const exists =
+                    cart.some(function (item) {
+
+                        return String(item.id)
+                            === String(id);
+
+                    });
+
+
+                if (exists) {
+
+                    button.classList.add("added");
+
+                    button.textContent =
+                        "Sepette ✓";
+
+                } else {
+
+                    button.classList.remove("added");
+
+                    button.textContent =
+                        "Sepete Ekle +";
+
+                }
+
+            });
+
+    }
+
+
+    document
+        .querySelectorAll(".add-to-cart")
+        .forEach(function (button) {
+
+            button.addEventListener(
+                "click",
+                function () {
+
+                    const card =
+                        this.closest(".service-card");
+
+
+                    if (!card) {
+                        return;
+                    }
+
+
+                    const item = {
+
+                        id:
+                            card.getAttribute("data-id"),
+
+                        name:
+                            card.getAttribute("data-name"),
+
+                        price:
+                            Number(
+                                card.getAttribute(
+                                    "data-price"
+                                )
+                            ),
+
+                        period:
+                            card.getAttribute(
+                                "data-period"
+                            ) || ""
+
+                    };
+
+
+                    const cart =
+                        getCart();
+
+
+                    const exists =
+                        cart.some(function (oldItem) {
+
+                            return String(oldItem.id)
+                                === String(item.id);
+
+                        });
+
+
+                    if (exists) {
+
+                        openCart();
+
+                        return;
+
+                    }
+
+
+                    cart.push(item);
+
+                    saveCart(cart);
+
+                    renderCart();
+
+                    updateServiceButtons();
+
+                    openCart();
+
+                }
+            );
+
+        });
+
+
+    /* =====================================================
+       CART OPEN / CLOSE
+    ===================================================== */
+
+    const drawer =
+        document.getElementById(
+            "cartDrawer"
+        );
+
+    const overlay =
+        document.getElementById(
+            "cartOverlay"
+        );
+
+
+    function openCart() {
+
+        if (!drawer || !overlay) {
+            return;
+        }
+
+
+        drawer.classList.add("active");
+
+        overlay.classList.add("active");
+
+        document.body.style.overflow =
+            "hidden";
+
+        renderCart();
+
+    }
+
+
+    function closeCart() {
+
+        if (!drawer || !overlay) {
+            return;
+        }
+
+
+        drawer.classList.remove("active");
+
+        overlay.classList.remove("active");
+
+        document.body.style.overflow =
+            "";
+
+    }
+
+
+    const cartButton =
+        document.querySelector(
+            ".globera-cart-button"
+        );
+
+
+    if (cartButton) {
+
+        cartButton.addEventListener(
+            "click",
+            function (event) {
+
+                event.preventDefault();
+
+                openCart();
+
+            }
+        );
+
+    }
+
+
+    const cartClose =
+        document.getElementById(
+            "cartClose"
+        );
+
+
+    if (cartClose) {
+
+        cartClose.addEventListener(
+            "click",
+            closeCart
+        );
+
+    }
+
+
+    if (overlay) {
+
+        overlay.addEventListener(
+            "click",
+            closeCart
+        );
+
+    }
+
+
+    /* =====================================================
+       CLEAR
+    ===================================================== */
+
+    const clearCartButton =
+        document.getElementById(
+            "clearCart"
+        );
+
+
+    if (clearCartButton) {
+
+        clearCartButton.addEventListener(
+            "click",
+            function () {
+
+                localStorage.removeItem(
+                    CART_KEY
+                );
+
+                renderCart();
+
+                updateServiceButtons();
+
+            }
+        );
+
+    }
+
+
+    /* =====================================================
+       QUOTE
+    ===================================================== */
+
+    const quoteButton =
+        document.getElementById(
+            "quoteFromCart"
+        );
+
+
+    if (quoteButton) {
+
+        quoteButton.addEventListener(
+            "click",
+            function () {
+
+                const cart =
+                    getCart();
+
+
+                if (cart.length === 0) {
+
+                    alert(
+                        "Önce en az bir hizmet seçmelisiniz."
+                    );
+
+                    return;
+
+                }
+
+
+                window.location.href =
+                    "teklif-al.html?fromCart=1";
+
+            }
+        );
+
+    }
+
+
+    /* =====================================================
+       CURRENCY UPDATE
+    ===================================================== */
+
+    document.addEventListener(
+        "globeraCurrencyUpdated",
+        function () {
+
+            renderCart();
+
+        }
+    );
+
+
+    /* =====================================================
+       INITIAL
+    ===================================================== */
+
+    renderCart();
+
+    updateServiceButtons();
+
+});
+
+</script>
+
+</body>
+</html>
